@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HOPHIO · Tallinn transport, live</title>
-<meta name="description" content="HOPHIO shows every tram, trolleybus and bus in Tallinn moving live, tells you when yours comes and when to get off.">
+<title>HOPHIO · All of Estonia, one app</title>
+<meta name="description" content="HOPHIO takes you through every trip in Estonia: when to leave, where to change and when to get off. Buses, trams, trains and ferries.">
 <link rel="icon" href="media/apps/hophio.png">
 <link rel="apple-touch-icon" href="media/apps/hophio.png">
 <!-- Link previews (Telegram, WhatsApp, Messages, Messenger): the address must be absolute. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOPHIO">
 <meta property="og:url" content="https://hophioapp.github.io/">
-<meta property="og:title" content="HOPHIO · Tallinn transport, live">
-<meta property="og:description" content="Every tram, trolleybus and bus in Tallinn moving live. When yours comes, and when to get off.">
+<meta property="og:title" content="HOPHIO · All of Estonia, one app">
+<meta property="og:description" content="From the first stop to the door. HOPHIO takes you through the whole trip.">
 <meta property="og:image" content="https://hophioapp.github.io/media/og/site.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,16 +23,17 @@
 <style>
 /* ---------- tokens (as on the studio landing) ---------- */
 :root{
+  --passed:#cacacc; --passedDot:#b9b9bb;
   --paper:#ffffff; --ink:#000000; --mist:#f2f2f4; --card:#f5f5f7; --stone:#6e6e73; --line:#e2e2e2; --live:#1fbf5b;
   --nav:rgba(255,255,255,.92);
   /* The app's line colours (TransitDesign) */
-  --tram:#fd5f1d; --trolley:#0263d6; --bus:#00e2b4; --busInk:#052921; --county:#8b5cf6; --night:#2443c4; --train:#fd5f1d;
+  --tram:#fd5f1d; --trolley:#0263d6; --bus:#00e2b4; --busInk:#052921; --county:#8b5cf6; --night:#2443c4; --train:#fd5f1d; --ferry:#13a6c4; --inter:#a8662e;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#000000; --ink:#f5f5f7; --mist:#141416; --card:#111113; --stone:#98989d; --line:#26262a; --nav:rgba(0,0,0,.88);
+  --passed:#545457; --passedDot:#67676b; --paper:#000000; --ink:#f5f5f7; --mist:#141416; --card:#111113; --stone:#98989d; --line:#26262a; --nav:rgba(0,0,0,.88);
 }}
 :root[data-theme="dark"]{
-  --paper:#000000; --ink:#f5f5f7; --mist:#141416; --card:#111113; --stone:#98989d; --line:#26262a; --nav:rgba(0,0,0,.88);
+  --passed:#545457; --passedDot:#67676b; --paper:#000000; --ink:#f5f5f7; --mist:#141416; --card:#111113; --stone:#98989d; --line:#26262a; --nav:rgba(0,0,0,.88);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -63,18 +64,25 @@ nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-betw
   background:var(--ink);color:var(--paper);border-radius:999px;padding:18px 30px;font-size:18px;text-decoration:none;letter-spacing:-.01em;
   transition:transform .25s cubic-bezier(.2,.8,.2,1)}
 .btn:hover{transform:scale(1.03)}
+.btn .short{display:none}
+/* The Apple logo sized by the words beside it (same on every screen): a little taller than the capitals */
+.btn svg{width:1.2em;height:1.2em;flex:none;margin-top:-.12em}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:80px}
-.hero h1{font-size:clamp(48px,8.4vw,119px);line-height:.95;letter-spacing:-.055em;font-weight:800}
-.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.17em;margin-bottom:-.1em}
+.hero h1{font-size:clamp(48px,8.4vw,119px);line-height:.95;letter-spacing:-.04em;font-weight:800}
+/* Each line clips only its bottom edge (the words rise in from below it); above and to the
+   sides nothing is cut – Ü dots, Й, a last letter's overhang stay whole (29.11). */
+.hero h1 .ln{display:block;overflow:visible;clip-path:inset(-1em -1em 0 -1em);padding-bottom:.17em;margin-bottom:-.1em}
+/* room above each line for Ü, Õ, Ä dots and Й (the line clips its rise-in animation) */
 /* "Весь транспорт" is the longest first line: a little smaller so it clears the story */
 .hero h1 .ln>span{display:block;transform:translateY(105%);animation:rise 1.1s cubic-bezier(.2,.8,.2,1) forwards}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
 .hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
 @keyframes rise{to{transform:none}}
-.paint{background:linear-gradient(100deg,var(--tram) 0%,#ff9f43 25%,var(--bus) 55%,var(--trolley) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-foot{display:flex;flex-wrap:wrap;gap:28px 40px;align-items:center;margin-top:44px;opacity:0;animation:fade 1s .7s forwards}
+/* the logo's three bars as one gradient over the words themselves (orange → green → blue) */
+.paint{width:fit-content;padding:.3em .12em 0;margin:-.3em -.12em 0;background:linear-gradient(90deg,#e8692c 0%,#3fcb98 50%,#2f6feb 100%);background:linear-gradient(90deg in oklch,#e8692c 0%,#3fcb98 50%,#2f6feb 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-foot{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:44px;opacity:0;animation:fade 1s .7s forwards}
 @keyframes fade{to{opacity:1}}
 .hero-foot p{font-size:clamp(19px,1.6vw,23px);color:var(--stone);max-width:30ch;line-height:1.4}
 .hero-foot p b{color:var(--ink);font-weight:500}
@@ -96,12 +104,14 @@ nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-betw
 .mi .poles{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 .story .icon .mi{width:100%;height:100%}
 /* As in the app: a stop is a ring about three times as wide as the line. */
-.story .stop{position:absolute;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--paper);border:10px solid var(--c);opacity:0}
-.story .stopname{position:absolute;left:calc(50% + 40px);font-weight:700;font-size:27px;letter-spacing:-.03em;line-height:1.1;opacity:0;transform:translateY(-50%);white-space:nowrap}
+.story .trail{position:absolute;background:var(--passed,#cacacc);border-radius:7px;z-index:0}
+.story .stop.gone{border-color:var(--passed,#cacacc);transition:border-color .3s}
+.story .stop{z-index:1;position:absolute;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--paper);border:10px solid var(--c);opacity:0}
+.story .stopname{position:absolute;left:calc(50% + 46px);font-weight:700;font-size:27px;letter-spacing:-.03em;line-height:1.1;opacity:0;transform:translateY(-50%);white-space:nowrap}
 .story .stopname small{display:block;font-weight:500;font-size:17px;color:var(--stone);letter-spacing:-.01em}
-.story .veh{position:absolute;left:50%;top:0;height:54px;padding:0 18px 0 13px;border-radius:27px;background:var(--c);color:var(--ci);border:5px solid var(--paper);
+.story .veh{z-index:3;position:absolute;left:50%;top:0;height:54px;padding:0 18px 0 13px;border-radius:27px;background:var(--c);color:var(--ci);border:5px solid var(--paper);
   display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:25px;transform:translate(-50%,-50%);opacity:0;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
-.story .veh .sym{width:25px;height:25px}
+.story .veh .sym{width:27px;height:27px}
 
 /* ---------- section heads ---------- */
 .sec{padding:150px 0}
@@ -149,11 +159,13 @@ nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-betw
 .fx.tap.in{animation:tap 1.4s ease-out infinite}
 @keyframes tap{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.4);opacity:0}}
 /* the app's pin */
-.appin{position:relative;display:inline-block;width:40px;height:52px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))}
+.appin{position:relative;display:inline-block;width:52px;height:59px}
+/* the app's own pin (CentrePinOverlay, drawn by the same SwiftUI code: media/apps/pin.png, 60×68 pt) */
+.appin img{position:absolute;inset:0;width:100%;height:100%}
 .appin svg{position:absolute;inset:0;width:100%;height:100%}
 .appin .sym{position:absolute;left:50%;top:35%;width:46%;height:46%;transform:translate(-50%,-50%);color:#000}
-.droppin{position:absolute;z-index:3;width:11%;transform:translate(-50%,-88%);pointer-events:none;animation:pindrop 1.7s cubic-bezier(.3,1.4,.5,1) forwards}
-.droppin .appin{width:100%;height:auto;aspect-ratio:40/52}
+.droppin{position:absolute;z-index:3;width:11%;transform:translate(-50%,-94%);pointer-events:none;animation:pindrop 1.7s cubic-bezier(.3,1.4,.5,1) forwards}
+.droppin .appin{width:100%;height:auto;aspect-ratio:60/68}
 @keyframes pindrop{0%{transform:translate(-50%,-260%);opacity:0}25%{transform:translate(-50%,-88%);opacity:1}75%{opacity:1}100%{transform:translate(-50%,-88%);opacity:0}}
 /* "tap the screen" under the phone, until you do */
 .tapme{position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;white-space:nowrap;
@@ -205,13 +217,13 @@ body.bigphone{overflow:hidden}
 .nx h4{font-size:22px;letter-spacing:-.02em}
 .nx p{color:var(--stone);margin-top:6px;font-size:16px;line-height:1.4}
 /* ---------- transport ---------- */
-.modes{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:70px}
-.mode{border-radius:28px;padding:26px 20px 22px;background:var(--card);display:flex;flex-direction:column;gap:46px;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s;cursor:default}
-.mode .ic{width:68px;height:68px;border-radius:20px;background:var(--c);color:var(--ci,#fff);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.mode .ic .mi{width:38px;height:38px}
-.mode h4{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
-.mode p{font-size:15px;color:var(--stone);margin-top:4px}
-.mode:hover{transform:translateY(-6px)}
+.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px}
+.mode{border-radius:22px;padding:14px 16px;background:var(--card);display:flex;flex-direction:row;align-items:center;gap:14px;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s;cursor:default}
+.mode .ic{width:46px;height:46px;flex:none;border-radius:14px;background:var(--c);color:var(--ci,#fff);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.mode .ic .mi{width:26px;height:26px}
+.mode h4{font-size:17px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.mode p{font-size:14px;color:var(--stone);margin-top:2px;line-height:1.3}
+.mode:hover{transform:translateY(-3px)}
 .mode:hover .ic{transform:rotate(-8deg) scale(1.08)}
 .citymap{margin-top:20px;border-radius:32px;background:var(--card);position:relative;overflow:hidden;aspect-ratio:1100/560}
 .citymap svg{position:absolute;inset:0;width:100%;height:100%}
@@ -223,18 +235,18 @@ body.bigphone{overflow:hidden}
 .mapimg.dark{display:none}
 :root[data-theme="dark"] .mapimg.dark{display:block}:root[data-theme="dark"] .mapimg.light{display:none}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mapimg.dark{display:block}:root:not([data-theme="light"]) .mapimg.light{display:none}}
-.feat{position:absolute;display:flex;align-items:center;gap:12px;width:290px;min-height:62px;padding:10px 16px;border-radius:20px;background:var(--paper);border:1px solid var(--line);font-weight:700;font-size:16px;box-shadow:0 14px 30px -14px rgba(0,0,0,.3);transition:transform .35s}
+.feat{position:absolute;display:flex;align-items:center;gap:12px;width:max-content;max-width:44%;min-height:62px;padding:10px 16px;border-radius:20px;background:var(--paper);border:1px solid var(--line);font-weight:700;font-size:16px;box-shadow:0 14px 30px -14px rgba(0,0,0,.3);transition:transform .35s}
 .feat:hover{transform:translateY(-4px) scale(1.03)}
 .feat small{display:block;color:var(--stone);font-weight:500;font-size:13px}
 .feat .sym{width:22px;height:22px}
 .feat .fi{flex:none;width:34px;display:grid;place-items:center}
-.feat .appin{width:24px;height:31px}
+.feat .appin{width:30px;height:34px}
 .feat .badge{display:inline-flex;align-items:center;gap:3px;height:24px;padding:0 8px 0 6px;border-radius:12px;font-weight:800;font-size:13px}
 .feat .badge .sym{width:13px;height:13px}
 
 /* ---------- for everyone ---------- */
-.rows{margin-top:70px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:56px 0;border-bottom:1px solid var(--line);align-items:center}
+.rows{margin-top:56px;display:grid;gap:56px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .row h3{font-size:clamp(32px,3.4vw,48px);letter-spacing:-.04em;font-weight:800;line-height:1.02}
 .row p{font-size:clamp(18px,1.5vw,21px);color:var(--stone);line-height:1.5;max-width:30ch;margin-top:14px}
 /* All four pictures one size, a little squarer */
@@ -249,7 +261,7 @@ body.bigphone{overflow:hidden}
 .vis.big:hover .zoom,.vis.big.pulse .zoom{font-size:27px}
 .aa{position:absolute;right:22px;bottom:18px;color:var(--stone);display:flex;align-items:baseline;gap:4px;font-weight:700}
 /* private */
-.vault{position:relative;width:150px;height:150px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.vault{position:relative;flex:none;aspect-ratio:1;width:150px;height:150px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
 .vault .lk{color:var(--ink);overflow:visible;margin-top:8px}
 /* the lock opens and snaps shut again */
 .vault .shk{transform-origin:44px 30px;animation:lock 3.2s cubic-bezier(.3,1.4,.5,1) infinite}
@@ -257,7 +269,11 @@ body.bigphone{overflow:hidden}
 .tags{position:absolute;inset:0;z-index:2;pointer-events:none}
 .tags span{position:absolute;padding:8px 14px;border-radius:999px;background:var(--paper);font-weight:600;font-size:14px;color:var(--stone);border:1px solid var(--line);white-space:nowrap}
 /* made for iPhone: Lock Screen activity, Dynamic Island, widget */
-.vis.ios{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;gap:14px;padding:22px;align-items:start}
+.vis.ios{display:block;padding:22px 20px}
+.vis.ios .la{position:absolute;inset:0;padding:22px 20px;align-content:center;transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.vis.ios .wbox{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.94);transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.vis.ios.w .la{opacity:0;transform:scale(.96)}
+.vis.ios.w .wbox{opacity:1;transform:none}
 .vis.ios .island{grid-column:1/-1;justify-self:center}
 .vis.ios .lock{align-self:center}
 .island{height:40px;min-width:126px;border-radius:20px;background:#000;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 14px 0 10px;transition:min-width .5s cubic-bezier(.2,.8,.2,1),height .5s,border-radius .5s;font-weight:700;font-size:15px;overflow:hidden}
@@ -280,19 +296,80 @@ body.bigphone{overflow:hidden}
 .widget .r .n{min-width:28px;height:22px;border-radius:11px;display:grid;place-items:center;font-size:13px;color:#fff}
 .widget .r .m{margin-left:auto;font-size:20px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .vis.ios:hover .widget{transform:rotate(-4deg) translateY(-4px)}
+/* Live Activity, drawn as the widget draws it (TripLiveActivity.swift): black card,
+   capsule left (glyph + line), big timer right, a line under it; the island compact
+   (capsule 20 pt + timer) and opened by the alert (capsule 30 pt, timer, two lines). */
+.la{--lc:#fd5f1d;--li:#fff;--law:min(400px,100%);display:grid;grid-template-columns:100%;gap:18px;justify-items:center;width:100%}
+.la .pill{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 12px 0 10px;border-radius:15px;background:var(--lc);color:var(--li);font:700 15px/1 -apple-system,system-ui,sans-serif;white-space:nowrap;transition:background .4s}
+.la .pill .sym{width:15px;height:15px}
+.la .pill.walk{background:#5a5a5e;color:#fff}
+.la .tm{font:700 26px/1 -apple-system,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#fff;letter-spacing:-.02em}
+.dih{position:relative;height:37px;width:100%;z-index:2}
+.di{position:absolute;left:50%;top:0;transform:translateX(-50%);background:#000;color:#fff;border-radius:22px;height:37px;width:250px;padding:0 10px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;
+  transition:width .55s cubic-bezier(.3,1.25,.5,1),height .55s cubic-bezier(.3,1.25,.5,1),border-radius .55s,padding .55s;box-shadow:0 10px 30px -12px rgba(0,0,0,.45);position:relative}
+.di .c{display:flex;align-items:center;justify-content:space-between;width:100%;transition:opacity .2s}
+.di .c .pill{height:20px;padding:0 7px;gap:3px;font-size:12px;border-radius:10px}.di .c .pill .sym{width:12px;height:12px}
+.di .c .tm{font-size:15px}
+.di .x{position:absolute;inset:14px 18px 16px;opacity:0;transition:opacity .25s;display:grid;grid-template-columns:1fr auto;align-content:start;row-gap:10px}
+.di .x .pill{justify-self:start}
+.di .x .tt{grid-column:1/-1;font:700 19px/1.2 -apple-system,system-ui,sans-serif;letter-spacing:-.01em}
+.di .x .tt small{display:block;font-weight:500;font-size:15px;color:#bdbdbd;margin-top:3px}
+.di.open{width:var(--law);height:150px;border-radius:44px}
+.la .lsc{transition:opacity .35s}
+.la.isl .lsc{opacity:.25}
+.di.open .c{opacity:0}.di.open .x{opacity:1;transition-delay:.2s}
+.lsc{width:var(--law);background:#000;color:#fff;border-radius:24px;padding:14px 16px 16px;box-shadow:0 24px 50px -24px rgba(0,0,0,.55);font-family:-apple-system,system-ui,sans-serif}
+.lsc .hd{display:flex;align-items:center;gap:10px}
+.lsc .hd b{font-size:17px;font-weight:700;flex:1;min-width:0;white-space:nowrap;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.lsc .sub{color:#bdbdbd;font-size:15px;margin:6px 0 0;display:flex;align-items:center;gap:6px}
+.lsc .sub .sym{width:14px;height:14px}
+/* the stops line, drawn as LineStripView draws it on the Lock Screen (scale 1.15) */
+.strip{position:relative;height:87px;margin-top:4px}
+.strip>*{position:absolute}
+.strip .bar{height:4.6px;border-radius:2.3px;margin-top:-2.3px}
+.strip .sd{border-radius:50%;transform:translate(-50%,-50%)}
+.strip .nm{transform-origin:0 100%;transform:rotate(-38deg);font-size:13.8px;line-height:1.1;white-space:nowrap;overflow:hidden}
+.strip .nm.fade{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}
+.strip .dash{height:0;border-top:2.3px dashed #8c8c8c;margin-top:-1.15px}
+.strip .fl{width:15px;height:15px;transform:translate(-50%,-50%);color:#fff}.strip .fl .sym{width:15px;height:15px}
+.strip .vh{width:25.3px;height:25.3px;border-radius:50%;transform:translate(-50%,-50%);display:grid;place-items:center;transition:left .8s cubic-bezier(.3,.8,.3,1)}
+.strip .vh .sym{width:12.6px;height:12.6px}
+.smile{display:inline-block;width:1em;height:1em}
+/* closing words: the slogan and the button */
+.slg{border-radius:32px;background:var(--card);padding:64px 28px;display:grid;justify-items:center;text-align:center;gap:18px}
+.slg h2{max-width:11ch;font-size:clamp(40px,5.6vw,80px);line-height:1;letter-spacing:-.05em;font-weight:800;text-wrap:balance}
+.slg p{color:var(--stone);font-size:clamp(18px,1.5vw,21px);max-width:40ch;line-height:1.45}
+/* "Phone in your pocket" / "Your stop is next": the Lock Screen and the island drawn as on the
+   page's iPhone block (one ride), on a 390 × 845 screen scaled into the phone */
+.rla{position:absolute;left:0;top:0;width:390px;height:845px;transform-origin:0 0;background:linear-gradient(180deg,#48484a 0%,#1c1c1e 100%);color:#fff;font-family:-apple-system,system-ui,sans-serif}
+.rla .clk{position:absolute;left:0;right:0;top:120px;text-align:center;font-size:92px;font-weight:600;letter-spacing:-2px;opacity:.92}
+.rla .day{position:absolute;left:0;right:0;top:96px;text-align:center;font-size:20px;font-weight:600;opacity:.85}
+.rla .lsc{position:absolute;left:12px;right:12px;bottom:150px;width:auto}
+.rla .di{z-index:2;position:absolute;left:12px;right:12px;top:11px;width:auto;height:150px;border-radius:44px;transform:none}
+.rla .di .c{opacity:0}.rla .di .x{opacity:1;text-align:left}
+.rla .isl{position:absolute;left:50%;top:11px;width:126px;height:37px;border-radius:20px;background:#000;transform:translateX(-50%)}
 /* languages */
-.words{font-size:clamp(34px,4vw,54px);font-weight:800;letter-spacing:-.04em;height:1.2em;overflow:hidden;position:relative;min-width:60%;text-align:center}
+.words{font-size:clamp(34px,4vw,54px);font-weight:800;letter-spacing:-.04em;height:1.2em;position:relative;width:100%;text-align:center;white-space:nowrap;
+  /* only above and below are clipped (the words rise in); a long word is never cut at the sides (29.11) */
+  clip-path:inset(0 -100vw)}
 .words span{position:absolute;left:0;right:0;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s}
 
 /* ---------- why HOPHIO ---------- */
 .whys{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:70px}
-.why{border-radius:28px;background:var(--card);padding:30px 28px 32px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.why .ic{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;background:var(--c);color:var(--ci,#fff);margin-bottom:26px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.why.wide{grid-column:1/-1}
+.why{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:20px;align-content:start;border-radius:28px;background:var(--card);padding:26px 26px 28px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.why .ic{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;background:var(--c);color:var(--ci,#fff);margin-bottom:0;grid-row:span 2;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .why .ic .sym{width:28px;height:28px}
 .why h4{font-size:23px;font-weight:700;letter-spacing:-.025em;line-height:1.15}
 .why p{color:var(--stone);font-size:17px;margin-top:8px;line-height:1.45}
 .why:hover{transform:translateY(-5px)}
 .why:hover .ic{transform:rotate(-8deg) scale(1.08)}
+/* the app's timetable glyph: closed (dots 2/4/3) → open (one dot), as when you tap it in the dock */
+.calg{position:relative;width:28px;height:28px;display:block}
+.why .ic .calg .sym{position:absolute;inset:0;width:100%;height:100%;transition:opacity .25s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+.calg .sym+.sym{opacity:0;transform:scale(.9)}
+.why:hover .calg .sym:first-child{opacity:0}
+.why:hover .calg .sym+.sym{opacity:1;transform:scale(1.07)}
 
 /* ---------- price ---------- */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:70px;max-width:900px}
@@ -343,7 +420,7 @@ footer .legal a:hover{color:#fff}
   .hero{padding-top:100px;min-height:auto}
   .story{position:relative;right:auto;top:auto!important;transform:none!important;width:min(400px,88vw);margin:40px auto 0}
   .story .stop{width:34px;height:34px;margin:-17px 0 0 -17px;border-width:8px}
-  .story .stopname{font-size:21px;left:calc(50% + 32px)}
+  .story .stopname{font-size:21px;left:calc(50% + 38px)}
   .story .stopname small{font-size:14px}
   .howgrid{grid-template-columns:1fr;gap:28px;margin-top:40px}
   .stage{order:-1;justify-self:stretch;display:flex;justify-content:center;padding:0;margin-bottom:56px}
@@ -366,7 +443,7 @@ footer .legal a:hover{color:#fff}
   .tapme{bottom:-50px;font-size:14px}
   .fx .sym{width:18px;height:18px}
   .fx small{font-size:12px}
-  .row{grid-template-columns:1fr;gap:28px;padding:44px 0}
+  .row{grid-template-columns:1fr;gap:20px}
   .vis{justify-self:stretch;max-width:none;height:300px}
   .vis.ios{grid-template-columns:1fr}
   .vis.ios .widget{display:none}
@@ -379,11 +456,12 @@ footer .legal a:hover{color:#fff}
   .modes{grid-template-columns:repeat(2,1fr)}
   .whys,.plans,.nexts{grid-template-columns:1fr}
   .citymap{aspect-ratio:1/1.05}
-  .feat{font-size:12px;padding:6px 9px;gap:6px;width:calc(50% - 15px);min-height:40px;border-radius:14px}
+  .feat{font-size:11px;padding:6px 8px;gap:4px;width:max-content;max-width:36%;min-height:0;border-radius:12px;flex-direction:column;align-items:flex-start;line-height:1.15}
+  .feat .fi{transform:scale(.8);transform-origin:left center}
   .feat small{display:none}
   .feat .fi{width:auto;min-width:22px}
-  .feat>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .feat .appin{width:18px;height:23px}
+  .feat>div{white-space:normal}
+  .feat .appin{width:23px;height:26px}
   .feat .badge{height:19px;font-size:11px;padding:0 6px 0 4px}
   .lang{padding:8px 8px;font-size:14px}
   .hero h1{font-size:min(14.7vw,61px)}
@@ -395,6 +473,128 @@ footer .legal a:hover{color:#fff}
   .hero-foot{animation:none;opacity:1}
   .rv{opacity:1;transform:none;transition:none}
   .fx.in,.vault .shk,.hot.on,.tapme i::after{animation:none}
+}
+
+/* ---------- 1.1 draft: one ride, five moments ---------- */
+.ride2{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:56px;position:relative}
+.ride2::before{content:"";position:absolute;left:3%;right:3%;top:15px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--live),var(--tram) 35%,var(--tram) 78%,var(--ink))}
+.step2{position:relative;min-width:0}
+.dot2{width:34px;height:34px;border-radius:50%;background:var(--paper);border:4px solid var(--tram);display:grid;place-items:center;font-weight:800;font-size:14px;position:relative}
+.step2:first-child .dot2{border-color:var(--live)}.step2:last-child .dot2{border-color:var(--ink)}
+.step2 h3{font-size:19px;font-weight:700;margin-top:18px;letter-spacing:-.02em}
+.step2 p{color:var(--stone);font-size:15px;margin:6px 0 16px}
+.ph2{max-width:200px;aspect-ratio:9/19.5;border-radius:30px;background:#111;padding:6px}
+.slot2{width:100%;height:100%;border-radius:24px;background:var(--card);display:flex;flex-direction:column;justify-content:center;text-align:center;padding:16px;color:var(--stone);font-size:13px}
+.slot2 b{color:var(--ink);font-size:14px;margin-bottom:4px}
+.oops2{margin-top:40px;background:var(--card);border-radius:24px;padding:22px 26px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.oops2 b{font-size:18px}.oops2 span{color:var(--stone)}
+.eemap{margin-top:24px;border-radius:32px;background:var(--card);padding:24px}
+.eemap svg{width:100%;height:auto;display:block}
+.eemap .counties path{fill:var(--mist);stroke:var(--line);stroke-width:1.4}
+.eemap .lines polyline{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.eemap .lines .train{stroke:var(--train)}.eemap .lines .inter{stroke:var(--inter);stroke-dasharray:1 9}.eemap .lines .ferry{stroke:var(--ferry);stroke-dasharray:6 7}.eemap .lines .county{stroke:var(--county)}
+.eemap .city{fill:var(--paper);stroke:var(--ink);stroke-width:3}
+.eemap .lbl text{font-size:20px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:5px}
+.livecap{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-top:56px}
+@media (max-width:900px){.ride2{grid-template-columns:repeat(2,minmax(0,1fr))}.ride2::before{display:none}.modes{grid-template-columns:repeat(2,1fr)!important}}
+@media (max-width:480px){.ride2{grid-template-columns:1fr}.ph2{max-width:240px}}
+
+/* ---------- 1.1 draft: the trip as the app draws it (RouteAlternativesView LegRow + ridingRow) × 1.6 ---------- */
+.ride3{--k:1.6;--c:#fd5f1d;--pale:var(--passed);--dock:var(--paper);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:72px;align-items:center;margin-top:56px}
+.rail{position:relative;max-width:560px;font-family:-apple-system,"SF Pro Text",system-ui,sans-serif}
+.lr{display:flex;gap:calc(17px*var(--k));position:relative}
+.lr.step{cursor:pointer}
+.lg{width:calc(24px*var(--k));flex:none;position:relative}
+.lg i{position:absolute;left:50%;transform:translateX(-50%);width:calc(5px*var(--k));background:var(--c)}
+.lg .lt{top:0;height:calc(5px*var(--k) + 17px*var(--k)*.65)}
+.lg .lb{top:calc(5px*var(--k) + 17px*var(--k)*.65);bottom:0}
+.paleline{position:absolute;left:calc(12px*var(--k));width:calc(5px*var(--k) + 2px);transform:translateX(-50%);background:var(--pale);top:0;height:0;z-index:1;pointer-events:none}
+.ld{z-index:2}
+.step:first-child .lt{background:transparent!important}
+.ld{position:absolute;top:calc(5px*var(--k) + 17px*var(--k)*.65);left:50%;transform:translate(-50%,-50%);width:calc(12px*var(--k));height:calc(12px*var(--k));border-radius:50%;
+  background:var(--dock);box-shadow:inset 0 0 0 calc(3px*var(--k)) var(--c);transition:box-shadow .12s}
+.lr.passed .ld,.lr.leaving .ld{box-shadow:inset 0 0 0 calc(3px*var(--k)) var(--pale)}
+.lr.exit .ld{width:calc(14px*var(--k));height:calc(14px*var(--k));background:var(--c);box-shadow:none}
+.lr.exit .lb{display:none}
+.lc{padding-block:calc(5px*var(--k));min-width:0;flex:1;align-self:center}
+.lt1{font-size:calc(17px*var(--k));line-height:1.3;color:var(--ink);transition:color .45s}
+.lr.cur .lt1{font-weight:600}
+.lr.passed .lt1{color:var(--stone)}
+.ldesc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.ldesc p{overflow:hidden;margin:0;font-size:calc(15px*var(--k));color:var(--stone);line-height:1.35}
+.lr.cur .ldesc{grid-template-rows:1fr}
+/* the vehicle on the line: the app's LineBadge (compact): glyph 11, number 14 bold, 22 high, min 34 wide */
+.railveh{position:absolute;z-index:3;left:calc(12px*var(--k));top:0;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:calc(4px*var(--k));
+  height:calc(22px*var(--k));min-width:calc(34px*var(--k));padding:0 calc(7px*var(--k));border-radius:999px;background:var(--c);color:#fff;box-shadow:0 0 0 calc(2.5px*var(--k)) var(--paper),0 calc(6px*var(--k)) calc(16px*var(--k)) rgba(0,0,0,.18)}
+.railveh .sym{width:calc(15px*var(--k));height:calc(15px*var(--k))}
+.railveh b{font-size:calc(14px*var(--k));font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+/* 29.11 (Sergei): the rider, not a tram — the app's own smiley (RiderSmiley) and "H" on the
+   line's orange (Sergei: orange, as the line); the same room above, below and before the face (4 px at 22 px tall). */
+.railveh.rider{padding:0 calc(6px*var(--k)) 0 calc(4px*var(--k));gap:calc(3px*var(--k));min-width:0}
+.railveh.rider .face{width:calc(14px*var(--k));height:calc(14px*var(--k));display:block;flex:none}
+.rphone .ph2{width:min(280px,70vw);max-width:none;border-radius:44px;padding:9px}
+/* The screen is exactly the simulator's (1206 × 2622 px): the picture fills it edge to edge,
+   nothing stretched or cut by the frame; the frame's height follows the screen. */
+.rphone .ph2{aspect-ratio:auto;height:auto}
+.rphone .slot2{aspect-ratio:1206/2622;height:auto;padding:0;border-radius:36px;position:relative;overflow:hidden}
+.rphone #rimg{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+@media (max-width:900px){
+  /* Phone: the screen on top and bigger; below it a window that shows only the moment the
+     tram is at – the rest fades out above and below, and the line glides up with the tram. */
+  .ride3{grid-template-columns:1fr;gap:28px;--k:1.2}
+  .rphone{order:-1;display:flex;justify-content:center;position:relative;z-index:1}
+  .rphone .ph2{box-shadow:0 18px 30px -10px rgba(0,0,0,.28)}.rphone .ph2{width:clamp(220px,calc((100lvh - 360px) / 2.17),min(330px,82vw));border-radius:38px;padding:8px}.rphone .slot2{border-radius:31px}
+  .railwin{position:relative;z-index:0;height:270px;overflow:hidden;padding-left:26px;margin-left:-6px;margin-top:-92px;padding-top:0;-webkit-mask-image:linear-gradient(transparent 0,#000 22%,#000 72%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 22%,#000 72%,transparent 100%)}
+  .rail{will-change:transform}
+}
+
+/* ---------- 1.1 draft: Apple's map as the app shows it (MKMapSnapshotter, flat + muted, Web Mercator)
+   moved as whole layers (smooth), the app's marks drawn on a canvas at their real sizes ---------- */
+.eestage{position:relative;margin-top:28px;border-radius:32px;background:var(--card);overflow:hidden;aspect-ratio:1100/560}
+.eestage.sq{aspect-ratio:1/1}
+.eeimgs{position:absolute;inset:0;overflow:hidden}
+.eeimgs img{position:absolute;display:block;max-width:none;transform-origin:0 0}
+.eeimgs img.dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .eeimgs img.dark{display:block}:root:not([data-theme="light"]) .eeimgs img.light{display:none}}
+:root[data-theme="dark"] .eeimgs img.dark{display:block}:root[data-theme="dark"] .eeimgs img.light{display:none}
+#eecv{position:absolute;inset:0;width:100%;height:100%;transition:opacity .6s}
+.eestage .citymap{position:absolute;inset:0;margin:0;border-radius:0;aspect-ratio:auto;opacity:0;transition:opacity .6s}
+.eestage.city #eecv{opacity:0}.eestage.city .citymap{opacity:1}
+
+/* arriving in the city: the cards come last */
+#citymap .feat{opacity:0;transform:scale(.86)}
+#citymap.arrive .feat{animation:jelly .75s var(--fd,2.6s) both}
+#citymap.arrive .feat:nth-of-type(1){--fd:2.5s}#citymap.arrive .feat:nth-of-type(2){--fd:3.05s}#citymap.arrive .feat:nth-of-type(3){--fd:2.8s}#citymap.arrive .feat:nth-of-type(4){--fd:3.4s}
+@keyframes jelly{0%{opacity:0;transform:scale(.86)}35%{opacity:1;transform:scale(1.06,1.04)}55%{transform:scale(.98,1.01)}75%{transform:scale(1.015,.995)}100%{opacity:1;transform:scale(1)}}
+/* wide screens: each picture only as tall as what it shows */
+@media (min-width:601px){
+  .vis.big{height:240px}.vis.priv{height:236px}.vis.lang{height:170px}.vis.ios{height:330px}
+  .vis.ios .widget{transform:scale(1.3)}.vis.ios:hover .widget{transform:scale(1.3) rotate(-4deg)}
+}
+/* phone: the pictures in "Simple for everyone" only as tall as what they show */
+@media (max-width:600px){
+  .vis{height:auto;min-height:0;padding:26px 20px}
+  .vis.big{height:170px}.vis.priv{height:210px}.vis.lang{height:120px}.vis.ios{height:300px}
+  .vis.priv .vault{margin-left:auto!important;width:108px;height:108px}.vis.priv .vault .lk{width:48px;height:48px}
+}
+/* phone: transport in two columns (icon over the words), the reasons with the icon beside the words */
+@media (max-width:600px){
+  .modes{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+  .mode{flex-direction:row;align-items:flex-start;gap:10px;padding:12px}
+  .mode>div:last-child{min-width:0}
+  .mode .ic{width:30px;height:30px;border-radius:9px}.mode .ic .mi{width:18px;height:18px}
+  .mode h4{font-size:15px;line-height:1.2;padding-top:6px}.mode p{font-size:13px;margin-top:3px}
+  .nexts{gap:10px}
+  .nx{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;align-content:start;padding:18px}
+  .nx .ic{width:44px;height:44px;border-radius:13px;grid-row:span 2}.nx .ic .sym{width:23px;height:23px}
+  .nx h4{font-size:19px}.nx p{font-size:15px;margin-top:4px}
+  .btn .long{display:none}.btn .short{display:inline}
+  .whys{gap:10px}
+  .why{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;padding:18px}
+  .why .ic{width:44px;height:44px;border-radius:13px;margin:0;grid-row:span 2}
+  .why .ic .sym{width:23px;height:23px}
+  .calg{width:23px;height:23px}   /* the calendar pair sat in a 28-px box, off-centre (29.11) */
+  .why h4{font-size:19px}.why p{font-size:15px;margin-top:4px}
 }
 </style>
 </head>
@@ -413,16 +613,46 @@ footer .legal a:hover{color:#fff}
 <header class="hero wrap" id="top">
   <div style="position:relative;z-index:2">
     <h1 id="h1"></h1>
-    <div class="status" style="opacity:0;animation:fade 1s .5s forwards"><span class="dot"></span><span id="status"></span></div>
+    <div class="status" style="opacity:0;animation:fade 1s .5s forwards"><span id="status"></span></div>
     <div class="hero-foot">
       <p id="lead"></p>
-      <a class="btn" href="#how" data-t="cta"></a>
+      <a class="btn" id="storeBtn" href="https://apps.apple.com/app/id6837457685" target="_blank" rel="noopener"></a>
     </div>
   </div>
   <div class="story" id="story" aria-hidden="true"></div>
 </header>
 
 <section class="sec" id="how">
+  <div class="wrap">
+    <h2 class="sec-h rv" data-t="howHead"></h2>
+    <p class="sec-p rv" data-t="howText"></p>
+    <div class="ride3">
+      <div class="railwin" id="railwin"><div class="rail" id="rail">
+        <div class="lr step" data-i="0"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s0h"></div><div class="ldesc"><p data-t="s0p"></p></div></div></div>
+        <div class="lr step" data-i="1"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s1h"></div><div class="ldesc"><p data-t="s1p"></p></div></div></div>
+        <div class="lr step" data-i="2"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s2h"></div><div class="ldesc"><p data-t="s2p"></p></div></div></div>
+        <div class="lr step" data-i="3"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="sPinH"></div><div class="ldesc"><p data-t="sPinP"></p></div></div></div>
+        <div class="lr step" data-i="4"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s3h"></div><div class="ldesc"><p data-t="s3p"></p></div></div></div>
+        <div class="lr step" data-i="5"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s4h"></div><div class="ldesc"><p data-t="s4p"></p></div></div></div>
+        <div class="lr step" data-i="6"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s5h"></div><div class="ldesc"><p data-t="s5p"></p></div></div></div>
+        <div class="lr step" data-i="7"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
+          <div class="lc"><div class="lt1" data-t="s6h"></div><div class="ldesc"><p data-t="s6p"></p></div></div></div>
+        <i class="paleline" id="paleline"></i>
+        <span class="railveh rider" id="veh" aria-hidden="true"></span>
+      </div></div>
+      <div class="rphone"><div class="ph2"><div class="slot2"><b data-t="shot"></b><span id="rshot"></span><img id="rimg" alt="" hidden><div class="rla" id="rla" hidden></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how-old" hidden style="display:none">
   <div class="wrap">
     <h2 class="sec-h rv" data-t="howHead"></h2>
     <p class="sec-p rv" data-t="howText"></p>
@@ -446,7 +676,8 @@ footer .legal a:hover{color:#fff}
     <h2 class="sec-h rv" data-t="trHead"></h2>
     <p class="sec-p rv" data-t="trText"></p>
     <div class="modes" id="modes"></div>
-    <div class="citymap rv" id="citymap"></div>
+    <div class="eestage rv" id="eestage"><div class="eeimgs" id="eeimgs"></div><canvas id="eecv"></canvas><div class="citymap" id="citymap"></div></div>
+    <p class="sec-p" data-t="offline" style="margin-top:18px"></p>
   </div>
 </section>
 
@@ -473,6 +704,10 @@ footer .legal a:hover{color:#fff}
     <div class="nexts" id="nexts"></div>
   </div>
 </section>
+<section class="sec slogan" id="slogan" style="padding-top:40px">
+  <div class="wrap"><div class="slg rv"><h2 data-t="slgH"></h2><p data-t="slgP"></p>
+    <a class="btn" id="storeBtn2" href="https://apps.apple.com/app/id6837457685" target="_blank" rel="noopener"></a></div></div>
+</section>
 <section class="sec apps-sec" id="apps">
   <div class="wrap">
     <h2 class="sec-h rv" data-t="appsHead"></h2>
@@ -493,11 +728,13 @@ const MODE = {
   county:  { sym: "bus.doubledecker.fill", c: "var(--county)", ci: "#fff" },
   night:   { sym: "moon.stars.fill", c: "var(--night)", ci: "#fff" },
   train:   { sym: "hophio.train", c: "var(--tram)", ci: "#fff" },
+  inter:   { sym: "bus.fill", c: "var(--inter)", ci: "#fff" },
+  ferry:   { sym: "ferry.fill", c: "var(--ferry)", ci: "#fff" },
 };
 /* The trolleybus is Apple's bus with two poles on top, as in the app. */
-const POLES = `<svg class="poles" viewBox="0 0 100 100" aria-hidden="true"><path d="M40 6 L26 -16 M58 6 L44 -16" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>`;
+const POLES = `<svg class="poles" viewBox="0 0 100 100" aria-hidden="true"><path d="M36.8 1 L26 -16 M54.8 1 L44 -16" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>`;
 /* The app's dropped pin: MapKit's marker balloon, system yellow, black "mappin" glyph. */
-const APPIN = `<span class="appin"><svg viewBox="0 0 40 52"><path d="M20 51C17 45 7 38 4 30A18 18 0 1 1 36 30C33 38 23 45 20 51Z" fill="#ffcc00"/></svg>${'<span class="sym" style="--s:url(\'media/sym/mappin.png\')"></span>'}</span>`;
+const APPIN = `<span class="appin"><img src="media/apps/pin.png" alt=""></span>`;
 /* The rider face from the app (RiderSmiley): head, smile, two eyes; the left one (as you
    look) is the one that winks. Drawn in a unit square. */
 const FACE = `<svg class="face" viewBox="0 0 1 1"><circle cx=".5" cy=".5" r=".45" fill="none" stroke="currentColor" stroke-width=".1"/>
@@ -571,6 +808,7 @@ const T = {
     legal: ["Privacy Policy", "Terms of Use", "Support"],
     foot: "HOPHIO is an independent app, not an official app of Tallinn or its transport operator.",
     data: "Timetables: the official open GTFS data. Live positions: Tallinn's public feed.",
+    la: [["Go to “Vabriku”", "3 min · there at 12:53"], ["You’re at “Vabriku”", "T4 is coming · 2 stops away"], ["Get off: “Kelmiküla”", "Next stop is yours"]],
     story: [["Telliskivi", "now"], ["Balti jaam", "2 min"], ["Viru", "6 min"]],
   },
   et: {
@@ -595,7 +833,7 @@ const T = {
     status: "<b>Beetaversioon</b> iPhone'is", cta: "Vaata, kuidas see töötab",
     howHead: "Kuidas see töötab.", howText: "See mängib ise. Või puuduta telefoni ja proovi ise.",
     steps: [
-      ["Linn elavalt", "Iga sõiduk liigub sujuvalt oma liinil, reaalajas. Mitte täpid, mis hüppavad iga 20 sekundi järel."],
+      ["Linn reaalajas", "Iga sõiduk liigub sujuvalt oma liinil, reaalajas. Mitte täpid, mis hüppavad iga 20 sekundi järel."],
       ["Millal see tuleb", "Puuduta peatust: järgmised väljumised minutites. Veel üks puudutus näitab, kus su tramm praegu on."],
       ["Teekond pika vajutusega", "Hoia sõrme kaardil ükskõik kus. Nööpnõel kukub ja teekonnad on valmis."],
       ["Alusta, telefon taskusse", "HOPHIO juhatab peatusesse, märkab, et oled peal, ja ütleb, millal väljuda."],
@@ -614,53 +852,71 @@ const T = {
     legal: ["Privaatsuspoliitika", "Kasutustingimused", "Tugi"],
     foot: "HOPHIO on sõltumatu rakendus, mitte Tallinna linna ega vedaja ametlik rakendus.",
     data: "Sõiduplaanid: ametlikud avatud GTFS-andmed. Asukohad: Tallinna avalik voog.",
+    la: [["Mine peatusse „Vabriku“", "3 min · kohal 12:53"], ["Oled peatuses „Vabriku“", "T4 tuleb · veel 2 peatust"], ["Välju: „Kelmiküla“", "Järgmine peatus on sinu oma"]],
     story: [["Telliskivi", "kohe"], ["Balti jaam", "2 min"], ["Viru", "6 min"]],
   },
   ru: {
     navPrice: "Цена", whyHead: "Почему HOPHIO.", whyText: "Что оно умеет, чего не умеют другие транспортные приложения.",
-    whys: [["Движется как в жизни", "Транспорт плавно едет по линии между обновлениями, и видно, где твой на самом деле."],
-      ["Скажет, когда выходить", "Телефон завибрирует перед твоей остановкой. Смотри в окно, а не в экран."],
+    whys: [["Движется как в жизни", "Транспорт плавно едет по линии между обновлениями, и видно, где ваш на самом деле."],
+      ["Скажет, когда выходить", "Телефон завибрирует перед вашей остановкой. Смотрите в окно, а не в экран."],
       ["На экране блокировки", "Минуты до остановки в Dynamic Island и на экране блокировки, не открывая приложение."],
-      ["Работает без интернета", "Расписание хранится в телефоне. Нет связи, а время всё равно есть."],
+      ["Работает без интернета", "Расписание хранится в телефоне. Нет связи – расписание всё равно на месте."],
       ["Весь Таллин", "Городские трамваи, троллейбусы и автобусы, уездные автобусы и поезда, из официальных открытых данных."],
       ["Расписание на любой день", "Любая линия, любая остановка, по часам: сегодня, завтра или в следующую субботу."],
-      ["«Еду, буду в…»", "Отправь, на каком ты трамвае и когда будешь. Тебя видят вживую."],
-      ["Виджет", "Твои поездки и остановки рядом на главном экране, минуты идут сами."],
-      ["Без ступенек", "Маршруты для коляски или инвалидного кресла и только те виды транспорта, которые тебе нравятся."]],
+      ["«Еду, буду в…»", "Отправьте, на каком вы транспорте и когда будете."],
+      ["Виджет", "Ваши поездки и остановки рядом на главном экране, минуты идут сами."],
+      ["Без ступенек", "Маршруты для коляски или инвалидного кресла и только те виды транспорта, которые вам нравятся."]],
     nextHead: "Что дальше.", nextText: "Сейчас Таллин и Харьюмаа. Дальше хотим добавить другие города Эстонии, где есть открытые данные о транспорте, чтобы по всей стране можно было ездить с одним приложением.",
-    nexts: [["map.fill", "Другие города", "Тарту, Пярну, Нарва и другие"], ["hophio.train", "Поезда вживую", "Расписание уже есть, хотим добавить движение"], ["globe", "Больше языков", "Когда HOPHIO придёт в новые места"]], closeBig: "Свернуть", tapHint: "Нажми на экран и попробуй", bye: "Спасибо, что прокатились с нами.", byeS: "Хорошей дороги!",
+    nexts: [["map.fill", "Другие города", "Тарту, Пярну, Нарва и другие"], ["hophio.train", "Поезда вживую", "Расписание уже есть, хотим добавить движение"], ["globe", "Больше языков", "Когда HOPHIO придёт в новые места"]], closeBig: "Свернуть", tapHint: "Нажмите на экран и попробуйте", bye: "Спасибо, что прокатились с нами.", byeS: "Хорошей дороги!",
     priceHead: "Бесплатно. Или 0,99 € за первый год.", priceText: "Всё работает бесплатно. HOPHIO Plus убирает рекламу и помогает приложению расти.",
     plans: [["Бесплатно", "0 €", "", ["Все функции", "Живая карта и отправления", "Ведение поездки и напоминание выйти", "С рекламой"]], ["HOPHIO Plus", "0,99 €", "первый год", ["Всё из бесплатной версии", "Без рекламы", "Поддержка небольшого независимого приложения", "Отмена в любой момент"]]],
     review: "На проверке",
     navHow: "Как это работает", navTransport: "Транспорт", navFamily: "Просто", navApps: "Приложения",
     h1: ["Транспорт", "Таллина", "вживую."],
-    lead: "Каждый трамвай, троллейбус и автобус движется по карте. <b>Когда приедет твой и когда выходить.</b>",
+    lead: "Каждый трамвай, троллейбус и автобус движется по карте. <b>Когда приедет ваш и когда выходить.</b>",
     status: "<b>Бета-версия</b> на iPhone", cta: "Как это работает",
     howHead: "Как это работает.", howText: "Оно показывает само. Или нажми на телефон и попробуй сам.",
     steps: [
       ["Город вживую", "Каждый транспорт плавно едет по своей линии, вживую. Не точки, которые прыгают раз в 20 секунд."],
-      ["Когда приедет", "Нажми на остановку: ближайшие отправления в минутах. Ещё касание, и видно, где сейчас твой трамвай."],
-      ["Маршрут долгим нажатием", "Подержи палец в любом месте карты. Падает пин, и пути туда уже готовы."],
-      ["Поехали, телефон в карман", "HOPHIO проведёт к остановке, заметит, что ты сел, и скажет, когда выходить."],
+      ["Когда приедет", "Нажмите на остановку: ближайшие отправления в минутах. Ещё касание, и видно, где сейчас ваш трамвай."],
+      ["Маршрут долгим нажатием", "Подержите палец в любом месте карты. Падает пин, и пути туда уже готовы."],
+      ["Поехали, телефон в карман", "HOPHIO проведёт к остановке, заметит, что вы сели, и скажет, когда выходить."],
       ["Мои поездки", "Ежедневный трамвай в одно касание: открывается ближайший рейс, остаётся выбрать, где выйти."],
-      ["Рядом со мной", "Вышел на улицу, а ближайшие остановки и их рейсы уже перед тобой."],
+      ["Рядом со мной", "Вышли на улицу, а ближайшие остановки и их рейсы уже перед вами."],
     ],
-    fx: { live: "Вживую", liveS: "каждые несколько секунд", next: "Kopli", nextS: "через 7 мин", tap: "Нажми линию", drop: "Долгое нажатие", dropS: "ставит пин", plus: "+15 мин", walk: "2 мин пешком", walkS: "до Hipodroom", exit: "Выходить через 2", exitS: "мы подскажем", ride: "Моя поездка", rideS: "3 · 11 мин", near: "1 мин пешком", nearS: "Viru", term: "6 перронов", termS: "одно табло" },
+    fx: { live: "Вживую", liveS: "каждые несколько секунд", next: "Kopli", nextS: "через 7 мин", tap: "Нажмите на линию", drop: "Долгое нажатие", dropS: "ставит пин", plus: "+15 мин", walk: "2 мин пешком", walkS: "до Hipodroom", exit: "Выходить через 2", exitS: "мы подскажем", ride: "Моя поездка", rideS: "3 · 11 мин", near: "1 мин пешком", nearS: "Viru", term: "6 перронов", termS: "одно табло" },
     trHead: "Весь транспорт Таллина.", trText: "Все виды на одной карте, в цветах самого Таллина. Городские и уездные линии, ночные автобусы и поезда.",
     modes: { tram: ["Трамвай", "Линии T1–T6"], trolley: ["Троллейбус", "Линии 72, 81, 83–85"], bus: ["Автобус", "Все городские линии"], county: ["Уездный автобус", "Харьюмаа"], night: ["Ночной автобус", "Линии 91–96 от Balti jaam"], train: ["Поезд", "Elron, вокруг Таллина"] },
     feats: { pin: ["Пин в любом месте", "маршруты за секунду"], star: ["Мои поездки", "одно касание"], bell: ["Напомнит выйти", "телефон завибрирует перед остановкой"], swap: ["Пересадки", "самый короткий путь пешком"], where: "Настоящие линии вокруг Viru keskus, из открытых расписаний" },
     famHead: "Просто для всех.", famText: "Простые слова и большие кнопки: мама, студент и турист поймут всё с первого взгляда.",
-    rows: [["Крупно и понятно.", "Крупный текст и большие кнопки, легко читать на ходу. Растёт вместе с размером текста iPhone."], ["Приватно.", "Без аккаунта и регистрации. Геопозиция остаётся в телефоне."], ["Сделано для iPhone.", "Экран блокировки, Dynamic Island и виджет: твоя поездка, не открывая приложение."], ["На твоём языке.", "Сейчас эстонский, английский и русский, переключай когда угодно. Новые языки добавятся, когда HOPHIO придёт в новые места."]],
+    rows: [["Крупно и понятно.", "Крупный текст и большие кнопки, легко читать на ходу. Растёт вместе с размером текста iPhone."], ["Приватно.", "Без аккаунта и регистрации. Геопозиция остаётся в телефоне."], ["Сделано для iPhone.", "Экран блокировки, Dynamic Island и виджет: ваша поездка, не открывая приложение."], ["На вашем языке.", "Сейчас эстонский, английский и русский, переключайте когда угодно. Новые языки добавятся, когда HOPHIO придёт в новые места."]],
     priv: ["Без аккаунта", "Без слежки", "Геопозиция в телефоне"], words: ["Остановка", "Peatus", "Stop"],
     appsHead: "Наши приложения.", appsText: "HOPHIO и другие приложения того же автора.", store: "Смотреть в App Store", soon: "Скоро", dev: "В разработке",
     apps: { hophio: "Транспорт Таллина вживую. Бета-версия для iPhone.", lyhio: "Фото-сюрпризы: стираешь слой и открываешь снимок. Можно отправить в iMessage.", pevvela: "Музыка синхронно на нескольких устройствах рядом.", runhio: "Нарисуй бегуна и обгони друзей.", racehio: "Нарисуй машину, она станет 3D, и гоняй с друзьями.", stayhio: "Игра для компании: кто первым выйдет из приложения, тот проиграл." },
     legal: ["Политика конфиденциальности", "Условия использования", "Поддержка"],
     foot: "HOPHIO – независимое приложение, не официальное приложение Таллина или перевозчика.",
     data: "Расписания: официальные открытые данные GTFS. Позиции транспорта: публичный поток Таллина.",
+    la: [["Идите к «Vabriku»", "3 мин · на месте в 12:53"], ["Вы на «Vabriku»", "T4 подъезжает · ещё 2 ост."], ["Выходите: «Kelmiküla»", "Следующая – ваша"]],
     story: [["Telliskivi", "сейчас"], ["Balti jaam", "2 мин"], ["Viru", "6 мин"]],
   },
 };
 
+/* 1.1 draft texts (all of Estonia), over the 1.0 ones. */
+Object.assign(T.ru, {"howText": "От карты до двери, и расписание на любой день.", "s0h": "Ваш транспорт на карте", "s0p": "Где он сейчас: в Таллине вживую, в других городах – по расписанию.", "s0shot": "карта", "s6h": "Расписание на любой день", "s6p": "Любая линия, любая остановка, по часам: сегодня, завтра или в следующую субботу.", "s6shot": "расписание"});
+Object.assign(T.ru, {"oopsWhyH": "Сбились с пути? Новый путь уже готов", "slgH": "Меньше поиска. Больше движения.", "slgP": "Ваш проводник в общественном транспорте по всей Эстонии, от первой остановки до двери.", "h1": ["Вся Эстония", "Одно приложение"], "lead": "От первой остановки до двери. <b>HOPHIO ведёт всю поездку: когда выйти из дома, где пересесть и когда выходить.</b>", "status": "<b>В App Store</b> для iPhone", "cta": "Как это работает", "howHead": "Как это работает.", "shot": "Скриншот", "s1h": "Куда едем?", "s1p": "Адрес, место или точка на карте. Варианты готовы за пару секунд.", "s1shot": "поиск «Куда едем?»", "s2h": "Лучший путь", "s2p": "«Рекомендуем» – меньше пересадок и без лишнего ожидания. Рядом честно: «Быстрее всего», «Раньше на месте».", "s2shot": "карточки вариантов", "s3h": "Поехали", "s3p": "Подскажет, когда выйти из дома, и проведёт до остановки.", "s3shot": "пешком к остановке", "s4h": "Телефон в карман", "s4p": "Сам поймёт, что вы сели. Остановки до выхода – на экране блокировки и в Dynamic Island.", "s4shot": "экран блокировки", "s5h": "Выходите на следующей", "s5p": "Вибрация заранее. Дальше – пешком до двери.", "s5shot": "Dynamic Island", "oopsH": "Что-то пошло не так?", "oopsP": "Опоздали, сели не туда, проехали остановку – HOPHIO сам найдёт путь отсюда. Без кнопок и вопросов.", "trHead": "Вся Эстония на одной карте.", "trText": "Города, уезды и острова. Восемь видов транспорта, каждый в своём цвете, как в приложении.", "offline": "Скачайте свою область, и расписания работают без интернета.", "liveCap": "А в Таллине транспорт ещё и движется по карте вживую.", "modes": {"tram": ["Трамвай", "Таллин"], "trolley": ["Троллейбус", "Таллин"], "bus": ["Городской автобус", "Таллин, Тарту, Пярну, Нарва и другие"], "county": ["Уездный автобус", "Все 15 уездов"], "night": ["Ночной автобус", "Таллин"], "train": ["Поезд", "Elron по всей стране"], "inter": ["Междугородний автобус", "Между городами, Рига, Вильнюс"], "ferry": ["Паром", "Сааремаа, Хийумаа и малые острова"]}, "nextHead": "Что дальше.", "nextText": "Сейчас вся Эстония. Дальше хотим соседние страны, чтобы с одним приложением ездить и за границей.", "nexts": [["globe", "Хельсинки", "Паром и финский транспорт в одном приложении"], ["hophio.train", "Поезда вживую", "Расписание уже есть, хотим добавить движение"], ["globe", "Больше языков", "Когда HOPHIO придёт в новые места"]], "foot": "HOPHIO – независимое приложение, не официальное приложение государства Эстонии, городов или перевозчиков.", "data": "Расписания: официальные открытые данные GTFS Эстонии. Местоположение транспорта в Таллине: публичный поток города."});
+T.ru.whys[4] = ["Вся Эстония", "Городские и уездные автобусы, междугородние, поезда и паромы – из официальных открытых данных."]; T.ru.whys[6] = ["«Еду, буду в 18:40»", "Отправьте, на каком вы транспорте и когда будете. Получатель увидит поездку, а в HOPHIO – как едет сам транспорт."]; T.ru.apps.hophio = "Транспорт всей Эстонии в одном приложении.";
+Object.assign(T.en, {"howText": "From the map to the door, and the timetable for any day.", "s0h": "See your transport", "s0p": "Where it is right now: live in Tallinn, by the timetable in other towns.", "s0shot": "the map", "s6h": "Timetable for any day", "s6p": "Any line, any stop, hour by hour: today, tomorrow or next Saturday.", "s6shot": "timetable"});
+Object.assign(T.en, {"oopsWhyH": "Lost your way? A new one is ready", "slgH": "Less searching. More moving.", "slgP": "Your guide on public transport across Estonia, from the first stop to your door.", "h1": ["All of Estonia", "One app"], "lead": "From the first stop to your door. <b>HOPHIO takes you through the whole trip: when to leave, where to change and when to get off.</b>", "status": "<b>On the App Store</b> for iPhone", "cta": "See how it works", "howHead": "How it works.", "shot": "Screenshot", "s1h": "Where to?", "s1p": "An address, a place or a point on the map. The ways are ready in a couple of seconds.", "s1shot": "“Where to?” search", "s2h": "The best way", "s2p": "“Recommended” has fewer changes and no needless waiting. Next to it, honestly: “Fastest”, “Arrives first”.", "s2shot": "the options", "s3h": "Go", "s3p": "It tells you when to leave home and walks you to the stop.", "s3shot": "walking to the stop", "s4h": "Phone in your pocket", "s4p": "It notices you got on. The stops to yours on the Lock Screen and in the Dynamic Island.", "s4shot": "Lock Screen", "s5h": "Your stop is next", "s5p": "A buzz in good time. Then on foot to the door.", "s5shot": "Dynamic Island", "oopsH": "Something went wrong?", "oopsP": "Late, wrong bus, rode past your stop: HOPHIO finds the way from where you are. No buttons, no questions.", "trHead": "All of Estonia on one map.", "trText": "Cities, counties and islands. Eight kinds of transport, each in its own colour, as in the app.", "offline": "Download your area and the timetables work without internet.", "liveCap": "And in Tallinn, every vehicle moves on the map live.", "modes": {"tram": ["Tram", "Tallinn"], "trolley": ["Trolleybus", "Tallinn"], "bus": ["City bus", "Tallinn, Tartu, Pärnu, Narva and more"], "county": ["County bus", "All 15 counties"], "night": ["Night bus", "Tallinn"], "train": ["Train", "Elron, all over the country"], "inter": ["Intercity coach", "Between towns, Riga, Vilnius"], "ferry": ["Ferry", "Saaremaa, Hiiumaa and small islands"]}, "nextHead": "What's next.", "nextText": "Now all of Estonia. Next we want the neighbours, so one app takes you abroad too.", "nexts": [["globe", "Helsinki", "The ferry and Finnish transport in one app"], ["hophio.train", "Live trains", "The timetable is in, we want to add live positions"], ["globe", "More languages", "As HOPHIO comes to new places"]], "foot": "HOPHIO is an independent app, not an official app of the Estonian state, its cities or transport operators.", "data": "Timetables: Estonia's official open GTFS data. Vehicle positions in Tallinn: the city's public feed."});
+T.en.whys[4] = ["All of Estonia", "City and county buses, coaches, trains and ferries, from the official open data."]; T.en.whys[6] = ["“On my way, there at 18:40”", "Send which tram or bus you're on and when you'll arrive. They see the ride, and in HOPHIO the vehicle itself coming in."]; T.en.apps.hophio = "All of Estonia's public transport in one app.";
+Object.assign(T.et, {"howText": "Kaardist ukseni ja sõiduplaan iga päeva kohta.", "s0h": "Näed oma transporti", "s0p": "Kus see praegu on: Tallinnas reaalajas, teistes linnades sõiduplaani järgi.", "s0shot": "kaart", "s6h": "Sõiduplaan iga päeva kohta", "s6p": "Iga liin, iga peatus, tunni kaupa: täna, homme või järgmisel laupäeval.", "s6shot": "sõiduplaan"});
+Object.assign(T.et, {"oopsWhyH": "Eksisid? Uus tee on kohe olemas", "slgH": "Vähem otsimist. Rohkem liikumist.", "slgP": "Sinu teejuht ühistranspordis üle Eesti, esimesest peatusest ukseni.", "h1": ["Kogu Eesti", "Üks rakendus"], "lead": "Esimesest peatusest ukseni. <b>HOPHIO juhatab kogu sõidu: millal kodust välja minna, kus ümber istuda ja millal maha minna.</b>", "status": "<b>App Store’is</b> iPhone’ile", "cta": "Kuidas see töötab", "howHead": "Kuidas see töötab.", "shot": "Kuvatõmmis", "s1h": "Kuhu sõidame?", "s1p": "Aadress, koht või punkt kaardil. Teekonnad on paari sekundiga valmis.", "s1shot": "otsing „Kuhu sõidame?“", "s2h": "Parim tee", "s2p": "„Soovitame“ – vähem ümberistumisi ja asjatut ootamist. Kõrval ausalt: „Kiireim“, „Varem kohal“.", "s2shot": "valikud", "s3h": "Lähme", "s3p": "Ütleb, millal kodust välja minna, ja juhatab peatusesse.", "s3shot": "jalgsi peatusesse", "s4h": "Telefon taskusse", "s4p": "Märkab ise, et istusid peale. Peatused väljumiseni lukustuskuval ja Dynamic Islandis.", "s4shot": "lukustuskuva", "s5h": "Järgmine on sinu", "s5p": "Värin aegsasti. Edasi jalgsi ukseni.", "s5shot": "Dynamic Island", "oopsH": "Midagi läks valesti?", "oopsP": "Hilinesid, istusid valesse, sõitsid peatusest mööda – HOPHIO leiab ise tee siit edasi. Ilma nuppude ja küsimusteta.", "trHead": "Kogu Eesti ühel kaardil.", "trText": "Linnad, maakonnad ja saared. Kaheksa liiki transporti, igaüks oma värvis, nagu rakenduses.", "offline": "Laadi alla oma piirkond ja sõiduplaanid töötavad ilma internetita.", "liveCap": "Tallinnas liigub kogu transport kaardil ka reaalajas.", "modes": {"tram": ["Tramm", "Tallinn"], "trolley": ["Troll", "Tallinn"], "bus": ["Linnabuss", "Tallinn, Tartu, Pärnu, Narva ja teised"], "county": ["Maakonnabuss", "Kõik 15 maakonda"], "night": ["Öine buss", "Tallinn"], "train": ["Rong", "Elron üle Eesti"], "inter": ["Kaugliinibuss", "Linnade vahel, Riia, Vilnius"], "ferry": ["Praam", "Saaremaa, Hiiumaa ja väikesaared"]}, "nextHead": "Mis edasi.", "nextText": "Nüüd kogu Eesti. Edasi tahame naabreid, et ühe rakendusega saaks sõita ka välismaal.", "nexts": [["globe", "Helsingi", "Praam ja Soome transport ühes rakenduses"], ["hophio.train", "Rongid reaalajas", "Sõiduplaan on olemas, tahame lisada liikumise"], ["globe", "Rohkem keeli", "Kui HOPHIO jõuab uutesse kohtadesse"]], "foot": "HOPHIO on sõltumatu rakendus, mitte Eesti riigi, linnade ega vedajate ametlik rakendus.", "data": "Sõiduplaanid: Eesti ametlikud GTFS avaandmed. Sõidukite asukohad Tallinnas: linna avalik voog."});
+T.et.whys[4] = ["Kogu Eesti", "Linna- ja maakonnabussid, kaugliinid, rongid ja praamid ametlikest avaandmetest."]; T.et.whys[6] = ["„Sõidan, olen kell 18:40“", "Saada, mis transpordiga sõidad ja millal kohal oled. Saaja näeb sõitu, HOPHIO-s ka sõidukit ennast."]; T.et.apps.hophio = "Kogu Eesti ühistransport ühes rakenduses.";
+
+T.ru.sPinH = "Пин в любом месте"; T.ru.sPinP = "Подержите палец на карте – встанет пин, и варианты туда уже готовы. Даже там, где нет адреса."; T.ru.sPinShot = "пин на карте";
+T.ru.storeCta = "Скачать в App Store"; T.en.sPinH = "Pin anywhere"; T.en.sPinP = "Hold your finger on the map – a pin drops and the ways there are ready. Even where there is no address."; T.en.sPinShot = "a pin on the map";
+T.en.storeCta = "Download on the App Store"; T.et.sPinH = "Nööpnõel kuhu tahes"; T.et.sPinP = "Hoia sõrme kaardil – nööpnõel kukub ja teekonnad sinna on valmis. Ka seal, kus aadressi pole."; T.et.sPinShot = "nööpnõel kaardil";
+T.et.storeCta = "Laadi alla App Store’ist";
+T.ru.nextLbl = "Следующая: "; T.en.nextLbl = "Next: "; T.et.nextLbl = "Järgmine: ";
 const $ = (id) => document.getElementById(id);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const APPLE = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5z"/></svg>';
@@ -681,7 +937,24 @@ if (!T[lang]) { const n = (navigator.language || "en").slice(0, 2).toLowerCase()
 })();
 
 /* ---------- hero story: icon → circle → line → turns → stops along it ---------- */
-const STORY_MODES = ["tram", "bus", "trolley"];
+/* Stops of each kind's ride in the hero (minutes from the first stop). Real places on
+   such lines; a ferry has only its two harbours (29.11). */
+const STORY_STOPS = {
+  tram: [["Telliskivi", 0], ["Balti jaam", 2], ["Viru", 6]],
+  bus: [["Hobujaama", 0], ["Kadriorg", 5], ["Pirita", 14]],
+  trolley: [["Balti jaam", 0], ["Kristiine", 7], ["Mustamäe", 16]],
+  train: [["Tallinn", 0], ["Tapa", 52], ["Tartu", 124]],
+  ferry: [["Virtsu", 0], ["Kuivastu", 28]],
+  inter: [["Tallinn", 0], ["Märjamaa", 50], ["Pärnu", 125]],
+  county: [["Keila", 0], ["Saue", 12], ["Tallinn", 35]]
+};
+function storyWhen(min) {
+  const w = { en: ["now", "min", "h"], et: ["kohe", "min", "t"], ru: ["сейчас", "мин", "ч"] }[lang] || ["now", "min", "h"];
+  if (!min) return w[0];
+  const h = Math.floor(min / 60), m = min % 60;
+  return h ? `${h} ${w[2]}${m ? " " + m + " " + w[1] : ""}` : `${m} ${w[1]}`;
+}
+const STORY_MODES = ["tram", "bus", "train", "trolley", "ferry", "inter", "county"];
 let storyRun = 0;
 /* The title never runs into the animation (desktop) or onto a fourth line (phone): the
    longest line sets the size if the usual size is too big for the room. */
@@ -699,11 +972,12 @@ function fitTitle() {
 }
 function placeStory() {
   fitTitle();
-  // The story's middle (where its line turns) on the middle of the title's second line.
-  const box = $("story"), ln = document.querySelectorAll("#h1 .ln")[1];
-  if (!ln || innerWidth < 980) { box.style.top = ""; box.style.transform = ""; return; }
-  const hero = $("top").getBoundingClientRect(), r = ln.getBoundingClientRect();
-  box.style.top = (r.top - hero.top + r.height / 2 - box.offsetHeight / 2) + "px";
+  // The story centred on the text block: from the top of the title to the last line of
+  // the words under it ("…when to get off"), 29.11.
+  const box = $("story"), h1 = $("h1"), para = document.querySelector(".hero-foot p");
+  if (!h1 || !para || innerWidth < 980) { box.style.top = ""; box.style.transform = ""; return; }
+  const hero = $("top").getBoundingClientRect(), a = h1.getBoundingClientRect().top, b = para.getBoundingClientRect().bottom;
+  box.style.top = ((a + b) / 2 - hero.top - box.offsetHeight / 2) + "px";
   box.style.transform = "none";
 }
 addEventListener("resize", placeStory);
@@ -712,13 +986,16 @@ async function story() {
   const box = $("story");
   const k = STORY_MODES[storyRun++ % STORY_MODES.length], m = MODE[k];
   const t = T[lang];
+  // Each kind its own stops (a ferry only its two harbours), spread over the same line.
+  const SS = STORY_STOPS[k] || STORY_STOPS.tram, N = SS.length;
+  const POS = SS.map((_, i) => N === 1 ? 50 : 22 + i * 56 / (N - 1));
   box.style.setProperty("--c", m.c); box.style.setProperty("--ci", m.ci);
   box.innerHTML = `
     <svg class="ring" viewBox="0 0 520 520"><circle cx="260" cy="260" r="150" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
     <div class="shape" style="opacity:0"></div>
     <div class="icon">${modeIcon(k)}</div>
-    ${[0, 1, 2].map((i) => `<div class="stop" style="top:${22 + i * 28}%"></div><div class="stopname" style="top:${22 + i * 28}%">${t.story[i][0]}<small>${t.story[i][1]}</small></div>`).join("")}
-    <div class="veh">${S(m.sym)}${k === "tram" ? "2" : k === "bus" ? "36" : "3"}</div>`;
+    ${SS.map((st, i) => `<div class="stop" style="top:${POS[i]}%"></div><div class="stopname" style="top:${POS[i]}%">${st[0]}<small>${storyWhen(st[1])}</small></div>`).join("")}
+    <div class="veh">${S(m.sym)}${({ tram: "2", bus: "36", trolley: "3", train: "E35", ferry: "VK", inter: "211", county: "120" })[k] || ""}</div>`;
   const icon = box.querySelector(".icon"), ring = box.querySelector(".ring circle"), shape = box.querySelector(".shape");
   // Sizes from the box: the icon sits inside the ring with room around it (as the stop
   // marks in the app), the round badge is as wide as the ring.
@@ -750,15 +1027,42 @@ async function story() {
   // 4. it turns upright
   await A(shape, [{ transform: "rotate(0deg)" }, { transform: "rotate(90deg)" }], { duration: 700 });
   // 5. the stops appear one by one, the vehicle drives down the line
-  for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < N; i++) {
     A(stops[i], [{ transform: "scale(0)", opacity: 0 }, { transform: "scale(1)", opacity: 1 }], { duration: 380, easing: "cubic-bezier(.3,1.6,.5,1)" });
     await A(names[i], [{ transform: "translate(-12px,-50%)", opacity: 0 }, { transform: "translate(0,-50%)", opacity: 1 }], { duration: 380 });
   }
   veh.style.left = "50%";
-  await veh.animate([{ top: "8%", opacity: 0 }, { top: "14%", opacity: 1, offset: .1 }, { top: "78%", opacity: 1, offset: .9 }, { top: "84%", opacity: 0 }],
-    { duration: 4200, easing: "cubic-bezier(.45,0,.55,1)", fill: "forwards" }).finished;
-  await new Promise((r) => setTimeout(r, 300));
-  await box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 500, fill: "forwards" }).finished;
+  // 1.1 draft: as in the app, the way behind the vehicle goes grey, and each stop it leaves.
+  const lr = shape.getBoundingClientRect(), br = box.getBoundingClientRect();
+  const trail = document.createElement("div"); trail.className = "trail";
+  Object.assign(trail.style, { left: (lr.left - br.left - 1) + "px", width: (lr.width + 2) + "px", top: (lr.top - br.top) + "px", height: "0px" });
+  box.insertBefore(trail, stops[0]);
+  await new Promise((done) => {
+    const t0 = performance.now(), D = 4200, e = (u) => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+    (function f(now) {
+      const u = Math.min(1, (now - t0) / D);
+      const top = u < .1 ? 8 + 6 * (u / .1) : u < .9 ? 14 + 64 * e((u - .1) / .8) : 78 + 6 * ((u - .9) / .1);
+      veh.style.top = top + "%"; veh.style.opacity = u < .1 ? u / .1 : u > .9 ? (1 - u) / .1 : 1;
+      const y = br.height * top / 100;
+      // grey right behind it; once it has gone, the whole line (no coloured stub left below)
+      trail.style.height = (u > .9 ? lr.height : Math.max(0, y - (lr.top - br.top))) + "px";
+      // All grey now: only the grey line is left to go. (Hidden by an animation of its own:
+      // the badge's earlier animation holds its opacity at 1, so a style change did nothing
+      // and the coloured line showed under the grey one as it ran off, 29.11.)
+      if (u > .9 && !shape.dataset.off) { shape.dataset.off = 1; shape.animate([{ opacity: 0 }], { duration: 120, fill: "forwards" }); }
+      stops.forEach((st, i) => st.classList.toggle("gone", top > POS[i] + 2));
+      u < 1 ? requestAnimationFrame(f) : done();
+    })(t0);
+  });
+  // The way out, with some swing: the grey line runs off downwards after it, each stop shrinks
+  // away as the line's top passes it, the names fold down – and the next one starts at once.
+  shape.animate([{ opacity: 0 }], { duration: 0, fill: "forwards" });
+  const T0 = lr.top - br.top, H0 = lr.height, OUTMS = 650;
+  trail.animate([{ top: T0 + "px", height: H0 + "px" }, { top: (T0 + H0) + "px", height: "0px" }], { duration: OUTMS, easing: "cubic-bezier(.55,0,.75,.4)", fill: "forwards" });
+  stops.forEach((st, i) => { const f = (POS[i] / 100 * br.height - T0) / H0;
+    st.animate([{ transform: "scale(1)" }, { transform: "scale(0)" }], { duration: 260, delay: Math.max(0, f * OUTMS * .8), easing: "cubic-bezier(.5,0,.75,0)", fill: "forwards" }); });
+  names.forEach((nm, i) => nm.animate([{ transform: "translate(0,-50%)", opacity: 1 }, { transform: "translate(0,-10%)", opacity: 0 }], { duration: 320, delay: 60 + i * 90, easing: "cubic-bezier(.5,0,.75,0)", fill: "forwards" }));
+  await new Promise((r) => setTimeout(r, OUTMS + 80));
   box.getAnimations().forEach((a) => a.cancel());
   story();
 }
@@ -970,7 +1274,7 @@ async function cityMap() {
       ${others.map((l, k) => `<path id="vo${k}" d="${path(l.pts)}" fill="none" stroke="none"/>`).join("")}
       ${places}${stopMarks}
       ${others.map((l, k) => capsule(l, `vo${k}`, (k * .37) % 1, false)).join("")}
-      ${[0, 1].map((k) => capsule(t4, `vm${k}`, .05 + k * .3, true) + capsule(t4, `vm${k}`, .55 + k * .3, true)).join("")}
+      ${[0, 1].map((k) => capsule(t4, `vm${k}`, .05 + k * .3, false) + capsule(t4, `vm${k}`, .55 + k * .3, false)).join("")}
     </svg>
     <div class="feat" style="left:3%;top:7%"><span class="fi">${APPIN}</span><div>${f.pin[0]}<small>${f.pin[1]}</small></div></div>
     <div class="feat" style="right:3%;top:7%"><span class="fi">${badge("tram", "4")}</span><div>${f.star[0]}<small>${f.star[1]}</small></div></div>
@@ -979,6 +1283,17 @@ async function cityMap() {
   // The trams stop at the T4 stops; the others at any known stop on their way.
   const allStops = [...[...stopAt.values()].map((v) => v.q), ...Object.values(d.labels).flat().map(([la, lo]) => P(la, lo))];
   mapMotion(allStops);
+  // 1.1 draft: the arrival order (see #citymap.arrive)
+  const svgEl = document.querySelector("#citymap svg"), vm0 = document.getElementById("vm0");
+  if (vm0) vm0.setAttribute("pathLength", "1");
+  if (svgEl) {
+    [...svgEl.querySelectorAll(":scope>circle, :scope>text")].forEach((el) => {
+      // a stop pops in when the line being drawn gets to it (left → right along T4)
+      const b = el.getBBox(), f = Math.max(0, Math.min(1, b.x / 1100));
+      el.style.setProperty("--pd", (0.3 + f * 1.9).toFixed(2) + "s");
+    });
+    [...svgEl.querySelectorAll(".veh")].forEach((g, k) => g.style.setProperty("--vd", (1.4 + k * 0.28).toFixed(2) + "s"));
+  }
 }
 
 /* Vehicles drive like in the app: speed up, slow down, wait at a stop, drive on. */
@@ -1037,15 +1352,17 @@ function mapMotion(allStops) {
 function rowVisual(i) {
   const t = T[lang];
   if (i === 0) return `<div class="vis big" id="bigVis"><div class="zoom">${badge("tram", "2").replace('class="badge"', 'class="badge"')}<span class="to">Kopli</span><span class="min">3 min</span></div><span class="aa"><small>A</small><span style="font-size:26px">A</span></span></div>`;
-  if (i === 1) return `<div class="vis priv"><div class="tags">${t.priv.map((p, n) => `<span style="left:7%;top:${24 + n * 20}%">${p}</span>`).join("")}</div><div class="vault" style="margin-left:42%"><svg class="lk" viewBox="0 0 64 64" width="66" height="66"><path class="shk" d="M20 30V20a12 12 0 0 1 24 0v10" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><rect x="12" y="28" width="40" height="30" rx="8" fill="currentColor"/><circle cx="32" cy="41" r="4.5" fill="var(--paper)"/><rect x="30" y="42" width="4" height="8" rx="2" fill="var(--paper)"/></svg></div></div>`;
-  if (i === 2) return `<div class="vis ios">
-      <div class="island"><span class="l"><span class="chip">${S("bus.fill")}54</span></span><span class="r" id="isl">3 min</span></div>
-      <div class="lock"><div class="top"><div>Jalami<small>Bus 54 · 4 stops</small></div><div class="big" id="lockMin">24:56</div></div>
-        <div class="track"><i id="lockP"></i><b style="left:30%"></b><b style="left:55%"></b><b style="left:80%"></b></div></div>
-      <div class="widget"><div class="h">${S("tram.fill")}Volta</div>
+  if (i === 1) return `<div class="vis priv"><div class="tags">${t.priv.map((p, n) => `<span style="left:7%;top:${20 + n * 20}%">${p}</span>`).join("")}</div><div class="vault" style="margin-left:42%"><svg class="lk" viewBox="0 0 64 64" width="66" height="66"><path class="shk" d="M20 30V20a12 12 0 0 1 24 0v10" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><rect x="12" y="28" width="40" height="30" rx="8" fill="currentColor"/><circle cx="32" cy="41" r="4.5" fill="var(--paper)"/><rect x="30" y="42" width="4" height="8" rx="2" fill="var(--paper)"/></svg></div></div>`;
+  if (i === 2) return `<div class="vis ios" id="iosv"><div class="la" id="la">
+      <div class="dih"><div class="di" id="di"><div class="c"><span class="pill" id="diPill"></span><span class="tm" id="diTm"></span></div>
+        <div class="x"><span class="pill" id="dxPill"></span><span class="tm" id="dxTm"></span><div class="tt" id="dxT"></div></div></div></div>
+      <div class="lsc"><div class="hd"><span class="pill" id="lsPill"></span><b id="lsT"></b><span class="tm" id="lsTm"></span></div>
+        <p class="sub" id="lsS"></p>
+        <div class="strip" id="lsStrip"></div></div>
+      </div><div class="wbox"><div class="widget"><div class="h">${S("tram.fill")}Volta</div>
         <div class="r"><span class="n" style="background:var(--tram)">2</span>Kopli<span class="m" id="w1">3</span></div>
         <div class="r"><span class="n" style="background:var(--tram)">4</span>Ülemiste<span class="m">9</span></div>
-        <div class="r"><span class="n" style="background:var(--bus);color:var(--busInk)">36</span>Viru<span class="m">12</span></div></div>
+        <div class="r"><span class="n" style="background:var(--bus);color:var(--busInk)">36</span>Viru<span class="m">12</span></div></div></div>
     </div>`;
   return `<div class="vis lang"><div class="words" id="words">${t.words.map((w, n) => `<span style="transform:translateY(${n * 110}%);opacity:${n ? 0 : 1}">${w}</span>`).join("")}</div></div>`;
 }
@@ -1061,6 +1378,92 @@ setInterval(() => {
   const p = $("lockP"); if (p) p.style.width = (100 - lockS / (24 * 60 + 56) * 70) + "%";
 }, 1000);
 
+/* ---------- Live Activity: three moments of one ride, the island opening on each ---------- */
+const SMILE = `<svg class="smile" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="7" cy="8" r="1.3" fill="currentColor"/><circle cx="13" cy="8" r="1.3" fill="currentColor"/><path d="M6.2 11.6q3.8 3.6 7.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
+/* LineStripView (Shared/LineStrip.swift) at the Lock Screen's scale 1.15: the line 4 pt, the
+   way behind the vehicle grey, ahead in the line's colour (darkened while the vehicle is still
+   coming to you); dots ON the line – passed 9 grey, yours 15 with a light ring, the rest 11;
+   names tilted 38°, starting just left of their dot; a dashed walk and a flag to where you
+   are going; the vehicle a circle with its glyph (29.11: the site had its own look). */
+const LA_STRIPS = [
+  { stops: [["Balti jaam", "passed"], ["Telliskivi", "next"], ["Kelmiküla", ""], ["Vabriku", "board"]], p: .25, coming: true },
+  { stops: [["Balti jaam", "passed"], ["Telliskivi", "next"], ["Kelmiküla", ""], ["Vabriku", "board"]], p: .8, coming: true },
+  { stops: [["Telliskivi", "passed"], ["Kelmiküla", "alight"]], p: .7, coming: false }
+];
+function drawStrip(k, el = $("lsStrip")) {
+  if (!el) return;
+  const sc = 1.15, W = el.clientWidth || 360, Y = 62 + 6 * sc, st = LA_STRIPS[k], n = st.stops.length;
+  const tint = "#fd5f1d", mix = (a) => `color-mix(in srgb, ${tint} ${a * 100}%, #000)`, grey = "#737373";
+  const dest = "Telliskivi 60/1", x0 = W * .07, x1 = W * .78, fx = W * .9;
+  const xs = st.stops.map((_, i) => x0 + (x1 - x0) * i / (n - 1));
+  const mk = xs[0] + (xs[1] - xs[0]) * st.p, last = xs[n - 1];
+  const room = (x) => Math.max(44 * sc, Math.min(84, (W - x) / Math.cos(38 * Math.PI / 180)));
+  let h = `<i class="bar" style="left:0;width:${mk}px;top:${Y}px;background:${grey}"></i>`
+    + `<i class="bar" style="left:${mk}px;width:${last - mk}px;top:${Y}px;background:${st.coming ? mix(.4) : tint}"></i>`;
+  st.stops.forEach(([name, kind], i) => {
+    const big = kind === "board" || kind === "alight", d = (kind === "passed" ? 9 : big ? 15 : 11) * sc;
+    const bg = kind === "passed" ? grey : big ? tint : (st.coming ? mix(.45) : tint);
+    h += `<i class="sd" style="left:${xs[i]}px;top:${Y}px;width:${d}px;height:${d}px;background:${bg};${big ? `box-shadow:inset 0 0 0 ${2 * sc}px #e6e6e6` : ""}"></i>`;
+    const bold = kind === "next" || big;
+    h += `<span class="nm" style="left:${xs[i] - 3}px;top:${Y - 8 * sc - 14}px;max-width:${room(xs[i])}px;font-weight:${bold ? 700 : 600};color:${kind === "passed" ? "rgba(255,255,255,.5)" : "#fff"}">${name}</span>`;
+  });
+  h += `<i class="dash" style="left:${last + 9 * sc}px;width:${fx - 6 * sc - last - 9 * sc}px;top:${Y}px"></i>`
+    + `<span class="fl" style="left:${fx + 2 * sc}px;top:${Y - 2 * sc}px">${S("flag.checkered")}</span>`
+    + `<span class="nm" style="left:${fx - 3}px;top:${Y - 8 * sc - 14}px;max-width:${room(fx)}px;font-weight:700;color:#fff">${dest}</span>`
+    + `<span class="vh" style="left:${mk}px;top:${Y}px;background:${tint};color:#fff">${S("tram.fill")}</span>`;
+  el.innerHTML = h;
+  // only a name that does not fit fades out at its end (FadingName)
+  el.querySelectorAll(".nm").forEach((n) => n.classList.toggle("fade", n.scrollWidth > n.clientWidth + 1));
+}
+let laI = 0;
+function drawPocket(box, k) {
+  // 4: the Lock Screen with the ride's card (the tram coming); 5: the island opened by the
+  // "next stop is yours" alert over the Home Screen wallpaper.
+  const L = T[lang].la, slot = box.parentNode, sc = slot.clientWidth / 390;
+  box.style.transform = `scale(${sc})`; box.style.height = (slot.clientHeight / sc) + "px"; box.hidden = false;
+  const day = new Date(2026, 0, 3).toLocaleDateString(lang, { weekday: "long", day: "numeric", month: "long" });
+  if (k === 4) {
+    box.innerHTML = `<div class="isl"></div><div class="day">${day}</div><div class="clk">9:41</div>
+      <div class="la"><div class="lsc"><div class="hd"><span class="pill">${S("tram.fill")}T4</span><b>${L[1][0]}</b><span class="tm">2:06</span></div>
+      <p class="sub">${L[1][1]}</p><div class="strip"></div></div></div>`;
+    drawStrip(1, box.querySelector(".strip"));
+  } else {
+    // the same Lock Screen, time and date where they always are: the opened island just
+    // lies over them, nothing moves
+    box.innerHTML = `<div class="day">${day}</div><div class="clk">9:41</div><div class="la"><div class="di open"><div class="c"></div><div class="x"><span class="pill">${SMILE}T4</span><span class="tm">0:48</span><div class="tt">${L[2][0]}<small>${L[2][1]}</small></div></div></div></div>`;
+  }
+}
+function laStep() {
+  const box = $("la"); if (!box) return;
+  const turn = laI++ % 4;
+  $("iosv").classList.toggle("w", turn === 3);   // the Home Screen widget, between rides
+  if (turn === 3) {
+    // A short turn, and alive: the minutes count down as on the Home Screen (29.11: it
+    // stood still for 5.6 s and looked like an empty pause).
+    const ms = [...box.parentNode.querySelectorAll(".widget .m")], v0 = [3, 9, 12];
+    ms.forEach((m, i) => m.textContent = v0[i]);
+    [900, 1900].forEach((d, n) => setTimeout(() => ms.forEach((m, i) => m.textContent = v0[i] - n - 1), d));
+    return 3000;
+  }
+  const L = T[lang].la, k = turn, st = L[k];
+  const pill = k === 0 ? `<span class="pill walk">${S("figure.walk.departure")}</span>`
+    : k === 1 ? `<span class="pill">${S("tram.fill")}T4</span>` : `<span class="pill">${SMILE}T4</span>`;
+  const put = (id, html) => { const e = $(id); if (e) e.outerHTML = html.replace('class="pill', `id="${id}" class="pill`); };
+  ["diPill", "dxPill", "lsPill"].forEach((id) => put(id, pill));
+  const tm = ["3:12", "2:06", "0:48"][k];
+  $("diTm").textContent = tm; $("dxTm").textContent = tm; $("lsTm").textContent = tm;
+  $("dxT").innerHTML = `${st[0]}<small>${st[1]}</small>`;
+  $("lsT").textContent = st[0];
+  $("lsS").innerHTML = (k === 0 ? S("figure.walk") : "") + st[1];
+  drawStrip(k);
+  // the island: small first, then opened by the alert, small again
+  const di = $("di"); di.classList.remove("open");
+  if (!reduce) {
+    setTimeout(() => { di.classList.add("open"); box.classList.add("isl"); }, 1400);
+    setTimeout(() => { di.classList.remove("open"); box.classList.remove("isl"); }, 3600);
+  }
+}
+(function laLoop() { setTimeout(() => laLoop(laStep() || 5600), arguments[0] || 5600); })();
 /* ---------- words ---------- */
 /* The thanks capsule: the app's rider badge, winking every 3 s. */
 setInterval(() => { const c = $("ridecap"); if (!c || reduce) return; c.classList.add("wink"); setTimeout(() => c.classList.remove("wink"), 380); }, 3000);
@@ -1093,10 +1496,12 @@ document.addEventListener("click", (e) => {
   if (logoTaps.length >= 6) { logoTaps = []; e.preventDefault(); ownerScreen(); }
 });
 function render() {
+  ["storeBtn", "storeBtn2"].forEach((id) => { const b = document.getElementById(id); if (b) b.innerHTML = APPLE + `<span class="long">${(T[lang] || T.en).storeCta || "App Store"}</span><span class="short">App Store</span>`; });
+  setTimeout(() => window.railPlace && window.railPlace(), 60);   // 1.1 draft: texts changed size
   const t = T[lang];
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach((el) => { const k = el.dataset.t; if (typeof t[k] === "string") el.textContent = t[k]; });
-  $("h1").innerHTML = t.h1.map((l, i) => `<span class="ln"><span${i === 2 ? ' class="paint"' : ""}>${l}</span></span>`).join("");
+  $("h1").innerHTML = t.h1.map((l, i) => `<span class="ln"><span${i === t.h1.length - 1 ? ' class="paint"' : ""}>${l}</span></span>`).join("");
   $("lead").innerHTML = t.lead; $("status").innerHTML = t.status;
   $("langs").innerHTML = ["et", "en", "ru"].map((l) => `<button class="lang" type="button" aria-pressed="${l === lang}" data-lang="${l}">${l.toUpperCase()}</button>`).join("");
   document.querySelectorAll(".lang").forEach((b) => b.onclick = () => {
@@ -1106,10 +1511,11 @@ function render() {
   loadShots(); buildCards();
   $("modes").innerHTML = Object.keys(MODE).map((k) => `<div class="mode rv"><div class="ic" style="--c:${MODE[k].c};--ci:${MODE[k].ci}">${modeIcon(k)}</div><div><h4>${t.modes[k][0]}</h4><p>${t.modes[k][1]}</p></div></div>`).join("");
   cityMap();
-  const WHY = [["dot.radiowaves.left.and.right", "var(--bus)", "var(--busInk)"], ["bell.fill", "var(--tram)", "#fff"], ["lock.iphone", "var(--ink)", "var(--paper)"], ["wifi", "var(--trolley)", "#fff"], ["tram.fill", "var(--county)", "#fff"], ["calendar", "#ff3b30", "#fff"], ["square.and.arrow.up", "var(--bus)", "var(--busInk)"], ["apps.iphone", "var(--trolley)", "#fff"], ["wheelchair.svg", "#0a84ff", "#fff"]];
+  const WHY = [["dot.radiowaves.left.and.right", "var(--bus)", "var(--busInk)"], ["bell.fill", "var(--tram)", "#fff"], ["lock.iphone", "var(--ink)", "var(--paper)"], ["wifi", "var(--trolley)", "#fff"], ["tram.fill", "var(--county)", "#fff"], ["hophio.calendar", "#ff3b30", "#fff"], ["square.and.arrow.up", "var(--bus)", "var(--busInk)"], ["apps.iphone", "var(--trolley)", "#fff"], ["wheelchair.svg", "#0a84ff", "#fff"], ["location.fill", "var(--tram)", "#fff"]];
   // Six that the page says nowhere else (exit alert, Lock Screen and widget have their own places).
-  const KEEP = [0, 3, 4, 5, 6, 8];
-  $("whys").innerHTML = t.whys.map((w, i) => [w, i]).filter(([, i]) => KEEP.includes(i)).map(([[h, p], i]) => `<div class="why rv"><div class="ic" style="--c:${WHY[i][1]};--ci:${WHY[i][2]}">${S(WHY[i][0])}</div><h4>${h}</h4><p>${p}</p></div>`).join("");
+  const KEEP = [9, 0, 3, 4, 5, 6, 8];
+  t.whys[9] = [t.oopsWhyH, t.oopsP];   // "Lost your way?", moved here from under "How it works" (29.11); on hover its arrow turns into the app's route icon
+  $("whys").innerHTML = KEEP.map((i) => [t.whys[i], i]).map(([[h, p], i]) => `<div class="why rv${i === 9 ? " wide" : ""}"><div class="ic" style="--c:${WHY[i][1]};--ci:${WHY[i][2]}">${WHY[i][0] === "hophio.calendar" ? `<span class="calg">${S("hophio.calendar")}${S("hophio.calendar.open")}</span>` : i === 9 ? `<span class="calg">${S("location.fill")}${S("hophio.route.svg")}</span>` : S(WHY[i][0])}</div><h4>${h}</h4><p>${p}</p></div>`).join("");
   $("ridecap").innerHTML = FACE + "HOPHIO";
   $("legal").innerHTML = ["privacy", "terms", "support"].map((k, i) => `<a href="${k}/?lang=${lang}">${t.legal[i]}</a>`).join("") +
     `<a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a>`;
@@ -1117,6 +1523,7 @@ function render() {
   $("plans").innerHTML = t.plans.map(([n, pr, per, items], i) => `<div class="plan rv${i ? " plus" : ""}"><div class="nm">${i ? `<img src="media/apps/hophio.png" alt="" width="30" height="30" style="border-radius:8px">` : ""}${n}</div>
       <div class="pr">${pr}${per ? `<small>${per}</small>` : ""}</div><ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul></div>`).join("");
   $("rows").innerHTML = t.rows.map(([h, p], i) => `<div class="row rv"><div><h3>${h}</h3><p>${p}</p></div>${rowVisual(i)}</div>`).join("");
+  setTimeout(() => { laI = Math.max(0, laI - 1); laStep(); }, 0);
   renderApps(t);
   observeReveal();
 }
@@ -1149,6 +1556,217 @@ fetch("apps.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).th
 // Open at the top (a reload kept the old place and cut the title on phones).
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 if (!location.hash) scrollTo(0, 0);
+
+/* ---------- 1.1 draft: a tram rides down the five moments, as on the app's map ---------- */
+/* One clock for everything: the tram's position drives the pale line behind it, and a stop
+   opens only when the tram stands on it – no gap between the tram and its line. */
+(function () {
+  const rail = document.getElementById("rail"); if (!rail) return;
+  { const v = document.getElementById("veh"); if (v && !v.innerHTML.trim()) v.innerHTML = FACE + "<b>H</b>"; }
+  const steps = [...rail.querySelectorAll(".step")], veh = document.getElementById("veh"), pale = document.getElementById("paleline");
+  const shots = ["s0shot", "s1shot", "s2shot", "sPinShot", "s3shot", "s4shot", "s5shot", "s6shot"];
+  steps[steps.length - 1].classList.add("exit");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i = 0, y = 0, timer = null, anim = 0;
+  const dotY = (k) => { const rr = rail.getBoundingClientRect(), d = steps[k].querySelector(".ld").getBoundingClientRect(); return d.top + d.height / 2 - rr.top; };
+  const win = document.getElementById("railwin"), small = matchMedia("(max-width: 900px)");
+  function draw() {
+    veh.style.top = y + "px"; const top = dotY(0); pale.style.top = top + "px"; pale.style.height = Math.max(0, y - top) + "px";
+    // A stop turns grey the moment the tram has gone past it, and back to colour the moment
+    // the tram rides back above it: dots and line change together, never ahead (29.11).
+    steps.forEach((r, n) => r.classList.toggle("passed", y > dotY(n) + 2));
+    // phone: the window follows the tram (its stop a little above the window's middle)
+    rail.style.transform = small.matches ? `translateY(${-(y - win.clientHeight * .5)}px)` : "";   // phone: the window starts under the phone, so the stop sits at its middle
+  }
+  function setStep(k) {
+    // which stop is open; whether a stop is passed follows the tram itself (see draw)
+    steps.forEach((r, n) => { r.classList.toggle("cur", n === k); r.classList.remove("leaving"); });
+    const t = T[lang] || T.en; document.getElementById("rshot").textContent = t[shots[k]] || "";
+    // The real screen from the simulator (Tools/video/shots.sh → site-draft/shots-to-site.sh),
+    // in the page's language and theme; the caption stays where a set is not taken yet.
+    const im = document.getElementById("rimg"), name = ["live-city-2", "search-typing", "search-options", "pin-routes", "trip-walk", "la-full", "la-move", "tt-hours"][k];
+    const set = (typeof lang === "string" ? lang : "en") + "-" + (typeof siteDark === "function" && siteDark() ? "dark" : "light");
+    im.onload = () => { im.hidden = false; }; im.onerror = () => { im.hidden = true; };
+    const rla = document.getElementById("rla");
+    if (k === 5 || k === 6) { im.hidden = true; im.removeAttribute("src"); drawPocket(rla, k - 1); }   // the pin step (3) came in before them (29.11)
+    else { rla.hidden = true; im.hidden = true; im.src = `media/s/${set}/${name}.jpg`; }
+  }
+  function hold(k, ms) { const id = ++anim, t0 = performance.now(); (function f(now) { if (id !== anim) return; y = dotY(k); draw(); if (now - t0 < ms) requestAnimationFrame(f); })(t0); }
+  function goTo(k, wrap) {
+    clearTimeout(timer);
+    if (reduce) { setStep(k); i = k; y = dotY(k); draw(); return; }
+    // Only the show starting over (last moment → first) fades and comes in again; a moment
+    // tapped above the tram is ridden to, up the line, like any other (29.11).
+    if (wrap) {
+      win.animate([{ opacity: 1 }, { opacity: 0, offset: .45 }, { opacity: 0, transform: "translateY(24px)", offset: .5 }, { opacity: 1, transform: "none" }], { duration: 900, easing: "ease-in-out" });
+      setTimeout(() => { setStep(k); i = k; hold(k, 700); }, 420); schedule(); return;
+    }
+    setStep(k);   // the text folds and opens while it rides, not after: one smooth move
+    const id = ++anim, from = y, to0 = dotY(k), t0 = performance.now(), dur = Math.min(1600, 500 + Math.abs(to0 - from) * 6);
+    const ease = (u) => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+    (function f(now) {
+      if (id !== anim) return;
+      const u = Math.min(1, (now - t0) / dur), to = dotY(k);   // where the stop is now
+      y = from + (to - from) * ease(u); draw();
+      if (u < 1) return requestAnimationFrame(f);
+      i = k; hold(k, 200); schedule();
+    })(t0);
+  }
+  function schedule() { clearTimeout(timer); if (!reduce) timer = setTimeout(() => goTo(i === steps.length - 1 ? 0 : i + 1, i === steps.length - 1), i === steps.length - 1 ? 5200 : 4600); }
+  steps.forEach((r, n) => r.addEventListener("click", () => goTo(n)));
+  window.addEventListener("resize", () => { y = dotY(i); draw(); });
+  setTimeout(() => { setStep(0); hold(0, 700); schedule(); }, 300);
+  window.railPlace = () => { setStep(i); hold(i, 700); };
+})();
+
+/* ---------- 1.1 draft: the map plays on one clock. Towns pop in here and there, each line is
+   drawn as its towns come up, its stations drop in as the line reaches them; then a real zoom
+   (Apple's map, level by level, moved as whole layers) into the centre of Tallinn: Tallinn's
+   stops pop in, T4 is drawn on the way, vehicles drive – and the live city map takes over.
+   Every mark keeps its size while zooming, as on the app's map. ---------- */
+(async function () {
+  const st = document.getElementById("eestage"), box = document.getElementById("eeimgs"), cv = document.getElementById("eecv");
+  if (!st || !cv) return;
+  let D; try { D = await (await fetch("media/ee/ee-data.json")).json(); } catch (e) { return; }
+  const Zend = D.Zend, [cx0, cy0, cw0, ch0] = D.city, ccx = cx0 + cw0 / 2, ccy = cy0 + ch0 / 2;
+  // the map levels as plain images in a box of 1100 × 560 units
+  // Phone: a square frame with its own square snapshots (the same width of map, more of
+  // it above and below), so the country and the city are bigger (29.11).
+  // Portrait phone: a square frame with its own square snapshots; anything wider (landscape,
+  // tablet, desktop) the wide one. Follows the screen live: the page may first be laid out
+  // wider than the phone (inside an app's frame), so it is not decided once at load (29.11).
+  const MQ = matchMedia("(max-width:600px) and (orientation:portrait)"), WIDE = D.levels;
+  let SQ = false, imgs = [];
+  function setFrame() {
+    SQ = MQ.matches; st.classList.toggle("sq", SQ);
+    D.levels = SQ ? WIDE.map((l) => { const [x, y, w, h] = l.r; return { ...l, r: [x, y + h / 2 - w / 2, w, w], i: l.i + "-sq" }; }) : WIDE;
+    box.innerHTML = "";
+    imgs = D.levels.map((l) => ["light", "dark"].map((th) => {
+      const im = new Image(); im.className = th; im.src = `${l.i}-${th}.jpg`; im.alt = "";
+      box.appendChild(im); return im;
+    }));
+  }
+  setFrame();
+  MQ.addEventListener("change", () => { setFrame(); size(); });
+  const ctx = cv.getContext("2d");
+  const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim() || "#fff";
+  const pop = (u) => u <= 0 ? 0 : u >= 1 ? 1 : (u < .6 ? 1.28 * (u / .6) : 1.28 - .28 * ((u - .6) / .4));
+  const ease = (u) => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const TOWN = 65, LINE0 = 300, LDUR = 1500, LGAP = 220;
+  const drawEnd = LINE0 + (D.lines.length - 1) * LGAP + LDUR;
+  const Z0 = drawEnd + 500, ZDUR = 7400, CITY = Z0 + ZDUR, HOLD = 10000, OUT = 4400, LOOP = CITY + HOLD + OUT;
+  // vehicles on the city lines (viru.json): each drives at a steady pace, as many as the lines
+  const vlines = D.vl.map((l) => { const c = [0]; for (let i = 1; i < l.pts.length; i++) c.push(c[i - 1] + Math.hypot(l.pts[i][0] - l.pts[i - 1][0], l.pts[i][1] - l.pts[i - 1][1])); return { ...l, cum: c, L: c[c.length - 1] }; });
+  const MC = { "900": "#fd5f1d", "800": "#0263d6", "3": "#00bc95" };
+  const t4 = vlines.find((l) => l.n === "T4" && true);
+  function at(l, s) { let i = 1; while (i < l.cum.length - 1 && l.cum[i] < s) i++; const a = l.pts[i - 1], b = l.pts[i], u = (s - l.cum[i - 1]) / ((l.cum[i] - l.cum[i - 1]) || 1); return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, Math.atan2(b[0] - a[0], a[1] - b[1])]; }
+  let W = 1, H = 1, dpr = 1;
+  function size() { const r = cv.getBoundingClientRect(); dpr = Math.min(2, devicePixelRatio || 1); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; }
+  size(); addEventListener("resize", size);
+  function frame(ms) {
+    if (Math.abs(cv.getBoundingClientRect().width - W) > .5) size();   // same width for map and marks, always
+    // the camera
+    let z = 1;
+    if (ms > Z0 && ms <= CITY) { const u = (ms - Z0) / ZDUR; z = Math.pow(Zend, 1 - Math.pow(1 - u, 2.4)); }
+    else if (ms > CITY && ms <= CITY + HOLD) z = Zend;
+    else if (ms > CITY + HOLD) { const u = clamp((ms - CITY - HOLD) / OUT); z = Math.pow(Zend, 1 - (u * u * (3 - 2 * u))); }   // a soft start and a soft landing
+    const t = (1 - 1 / z) / (1 - 1 / Zend);
+    // Phone (square): the country fills the frame's width, centred on Estonia (not on the
+    // wide frame's middle with the Gulf and Finland above); the extra zoom fades out on the
+    // way in, so Tallinn lands exactly as on the wide map.
+    // Start: Estonia fills the frame (it was small with the sea around it). End: the city
+    // map that takes over fills a square frame by its height, so the zoom ends there too
+    // and nothing jumps when it fades in (29.11).
+    const u = W / 1100, hh = H / u / 2;
+    const KS = SQ ? 1.375 : 1.1, KE = Math.max(1, (H / W) * (1100 / 560));
+    const K = KS * (1 - t) + KE * t, CX = 565, CY = SQ ? 225 : 252;
+    const s = z * K;
+    let vx = CX + (ccx - CX) * t - 550 / s, vy = CY + (ccy - CY) * t - hh / s;
+    // Never past the edge of the whole-country snapshot: zoomed right out, the view reached
+    // 2–3 units above it and the card's grey showed as a strip along the top (29.11).
+    { const [bx, by, bw, bh] = D.levels[0].r;
+      vx = Math.min(Math.max(vx, bx), bx + bw - 1100 / s); vy = Math.min(Math.max(vy, by), by + bh - 2 * hh / s); }
+    // each snapshot where its own rect falls; shown only while it is sharp enough (≤ ~2.2×)
+    // and only once it covers the whole frame (no edge); the one above fades in over it
+    D.levels.forEach((l, i) => {
+      const next = D.levels[i + 1], over = next ? clamp((z / next.z - 1) / .4) : 0;
+      const o = (l.z <= 1 ? 1 : clamp((z / l.z - 1) / .4)) * (over >= 1 ? 0 : 1);
+      imgs[i].forEach((im) => {
+        im.style.visibility = o > 0 ? "visible" : "hidden"; im.style.opacity = o;
+        if (o <= 0) return;
+        const [x, y, w, h] = l.r, k2 = s * u;
+        im.style.width = (w * k2) + "px"; im.style.height = (h * k2) + "px";
+        im.style.transform = `translate(${(x - vx) * k2}px,${(y - vy) * k2}px)`;
+      });
+    });
+    st.classList.toggle("city", ms > CITY - 250 && ms < CITY + HOLD);
+    const cm = document.getElementById("citymap"); if (cm) cm.classList.toggle("arrive", ms > CITY - 250 && ms < CITY + HOLD + 300);
+    // the marks: page px from map units
+    const X = (x) => (x - vx) * s * u, Y = (y) => (y - vy) * s * u, k = u * 1;   // k: one app point
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    const paper = css("--paper"), ink = css("--ink");
+    const ring = (x, y, d, w, stroke, fill, sc) => { if (sc <= 0) return; const r = (d / 2 - w / 2) * k * sc; ctx.beginPath(); ctx.arc(x, y, Math.max(.1, r), 0, 7); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = w * k * sc; ctx.strokeStyle = stroke; ctx.stroke(); };
+    const back = ms > CITY + HOLD ? 1 - clamp((ms - CITY - HOLD) / 500) : 1;   // flying back: an empty map
+    const far = clamp((70 - z) / 45) * back;     // the country's marks go as the city comes
+    // lines (5 pt), drawn up to their head
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    D.lines.forEach((l, n) => {
+      const p = ease(clamp((ms - LINE0 - n * LGAP) / LDUR)); if (p <= 0) return;
+      const end = p * l.cum[l.cum.length - 1]; ctx.globalAlpha = clamp((260 - z) / 120) * back;
+      ctx.beginPath(); ctx.moveTo(X(l.pts[0][0]), Y(l.pts[0][1]));
+      for (let i = 1; i < l.pts.length; i++) {
+        if (l.cum[i] <= end) ctx.lineTo(X(l.pts[i][0]), Y(l.pts[i][1]));
+        else { const a = l.pts[i - 1], b = l.pts[i], f = (end - l.cum[i - 1]) / (l.cum[i] - l.cum[i - 1]); ctx.lineTo(X(a[0] + (b[0] - a[0]) * f), Y(a[1] + (b[1] - a[1]) * f)); break; }
+      }
+      ctx.lineWidth = 5 * k; ctx.strokeStyle = l.c; ctx.stroke();
+    });
+    ctx.globalAlpha = far;
+    // stations (8 pt ring, 2 pt): drop in as the line's head passes
+    D.stations.forEach(([x, y, n, f, c]) => ring(X(x), Y(y), 8, 2, c, paper, pop((ms - (LINE0 + n * LGAP + LDUR * f)) / 300)));
+    // towns (12 pt ring, 2.5 pt): pop in here and there
+    D.towns.forEach(([x, y, o]) => ring(X(x), Y(y), 12, 2.5, ink, paper, pop((ms - o * TOWN) / 380)));
+    // Tallinn's stops (the app's far look: a solid dot of the kind's colour) pop in on the way
+    const zin = ms > Z0 && ms <= CITY + HOLD;
+    D.stops.forEach(([x, y, c], i) => {
+      const zi = 7 * Math.pow(45, i / D.stops.length), a = zin ? pop((z / zi - 1) / .6) : clamp((z - zi) / zi);
+      if (a <= 0) return; ctx.globalAlpha = clamp((Zend * .9 - z) / (Zend * .5)) * back; ring(X(x), Y(y), 7, 3.5, c, c, a);
+    });
+    // T4, drawn on the way in (5 pt)
+    const tp = clamp(Math.log(z / 25) / Math.log(Zend / 25));
+    if (tp > 0) {
+      ctx.globalAlpha = back; const tpe = zin ? tp : 1, end = tpe * t4.L;
+      ctx.beginPath(); ctx.moveTo(X(t4.pts[0][0]), Y(t4.pts[0][1]));
+      for (let i = 1; i < t4.pts.length && t4.cum[i - 1] < end; i++) { const f = Math.min(1, (end - t4.cum[i - 1]) / (t4.cum[i] - t4.cum[i - 1])), a = t4.pts[i - 1], b = t4.pts[i]; ctx.lineTo(X(a[0] + (b[0] - a[0]) * f), Y(a[1] + (b[1] - a[1]) * f)); }
+      ctx.lineWidth = 5 * k * 1.2; ctx.strokeStyle = "#fd5f1d"; ctx.stroke();
+      // its stops pop in as the line reaches them (the app's stop: 11 pt ring, 2.5 pt, ×1.2)
+      (D.t4stops || []).forEach(([x, y, f]) => ring(X(x), Y(y), 11 * 1.2, 2.5 * 1.2, "#fd5f1d", paper, pop((tpe - f) / .08)));
+    }
+    // vehicles: the app's capsule (11 pt bold, arrow, white edge), all the same size
+    const va = clamp(Math.log(z / 60) / Math.log(3)) * back;
+    if (va > 0) vlines.forEach((l, i) => {
+      const sp = l.L / 14000, s0 = ((ms * sp) + l.L * ((i * .37) % 1)) % l.L, [x, y, ang] = at(l, s0);
+      const fs = 11 * k * 1.2, h = Math.round(fs * 1.2) + Math.round(fs * .2) * 2, aw = Math.round(fs * .72), gap = Math.round(fs * .2), hp = Math.max(Math.round(h * .42), 5);
+      ctx.font = `700 ${fs}px -apple-system,"SF Pro Text",system-ui,sans-serif`;
+      const w = Math.max(h, hp * 2 + aw + gap + ctx.measureText(l.n).width), px = X(x), py = Y(y);
+      ctx.globalAlpha = va * pop(clamp((z / 60 - 1 - (i % 5) * .25) / .5));
+      ctx.beginPath(); ctx.roundRect(px - w / 2, py - h / 2, w, h, h / 2); ctx.fillStyle = MC[l.t] || "#00bc95"; ctx.fill(); ctx.lineWidth = 1.2 * k; ctx.strokeStyle = "#fff"; ctx.stroke();
+      const ax = px - w / 2 + hp + aw / 2, r = aw / 2; ctx.save(); ctx.translate(ax, py); ctx.rotate(ang);
+      ctx.beginPath(); ctx.moveTo(0, -r); ctx.lineTo(r * .78, r * .86); ctx.lineTo(0, r * .45); ctx.lineTo(-r * .78, r * .86); ctx.closePath(); ctx.fillStyle = "#fff"; ctx.fill(); ctx.restore();
+      ctx.fillStyle = "#fff"; ctx.textBaseline = "middle"; ctx.fillText(l.n, ax + aw / 2 + gap, py + 1);
+    });
+    ctx.globalAlpha = 1;
+  }
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { frame(drawEnd + 600); return; }
+  let t0 = 0, elapsed = 0, running = false;
+  function tick(now) { if (!running) return; elapsed = now - t0; frame(elapsed % LOOP); requestAnimationFrame(tick); }
+  frame(0);
+  new IntersectionObserver((es) => {
+    const on = es.some((e) => e.isIntersecting);
+    if (on && !running) { running = true; t0 = performance.now() - elapsed; requestAnimationFrame(tick); }
+    if (!on) running = false;
+  }, { threshold: .1 }).observe(st);
+})();
 </script>
 </body>
 </html>
