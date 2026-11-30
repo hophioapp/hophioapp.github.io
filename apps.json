@@ -59,7 +59,7 @@
     {
       "id": "racehio",
       "name": "Racehio",
-      "status": "review",
+      "appStoreId": "6831014746",
       "icon": "https://hophioapp.github.io/media/apps/racehio.png",
       "about": {
         "en": "Draw a car, it turns into 3D, and race it with friends.",
