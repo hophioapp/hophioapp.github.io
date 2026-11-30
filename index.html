@@ -763,7 +763,7 @@ let APPS = [
   { id: "pevvela", name: "Pevvela", url: "https://apps.apple.com/app/id6801178052" },
   { id: "runhio", name: "Runhio", url: "https://apps.apple.com/app/id6825453792" },
   { id: "stayhio", name: "Stayhio", url: "https://apps.apple.com/ee/app/stayhio/id6819387575" },
-  { id: "racehio", name: "Racehio", url: "", status: "review" },
+  { id: "racehio", name: "Racehio", url: "https://apps.apple.com/ee/app/racehio/id6831014746" },
 ];
 
 const T = {
@@ -1528,7 +1528,8 @@ function render() {
   observeReveal();
 }
 function renderApps(t) {
-  $("appList").innerHTML = APPS.map((a) => {
+  // This page is HOPHIO itself: its own card is left out of "other apps" (apps.json keeps it for the other apps).
+  $("appList").innerHTML = APPS.filter((a) => a.id !== "hophio").map((a) => {
     const inner = `<img class="ico" src="${a.icon || `media/apps/${a.id}.png`}" alt="${a.name}" width="112" height="112" loading="lazy"><h4>${a.name}</h4><p>${t.apps[a.id]}</p>`;
     return a.url ? `<a class="app rv" href="${a.url}" target="_blank" rel="noopener">${inner}<span class="store">${APPLE}${t.store}</span></a>`
                  : `<div class="app soon rv${a.status === "dev" ? " dev" : ""}">${inner}<span class="store soon">${a.status === "dev" ? '<span class="dot"></span>' + t.dev : APPLE + (a.status === "review" ? t.review : t.soon)}</span></div>`;
