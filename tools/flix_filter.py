@@ -14,6 +14,9 @@ What changes on the way:
   stops, as for other feeds without shapes.
 - pickup_type / drop_off_type and stop_timezone stay: the app needs them (where one may
   board or get off; which country a stop is in).
+- No boarding at a harbour right before the sea (02.12): the coach waits there for its ship
+  (Tallinn Harbour 06:00–07:30) and drives on board; the timetable's 07:30 is the ship, not
+  a door one can still reach. Getting off there stays.
 
 Usage: flix_filter.py <gtfs_generic_eu.zip> <out.zip>
 """
@@ -59,6 +62,16 @@ def write(zout, name, header, data):
     w.writerow(header)
     w.writerows(data)
     zout.writestr(name, buf.getvalue())
+
+
+def sea_hop(a, b):
+    """Two harbour stops more than 30 km apart: the next stretch is on a ship."""
+    if not a or not b or "harbour" not in a["stop_name"].lower() or "harbour" not in b["stop_name"].lower():
+        return False
+    import math
+    la1, lo1, la2, lo2 = (math.radians(float(x)) for x in (a["stop_lat"], a["stop_lon"], b["stop_lat"], b["stop_lon"]))
+    d = 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+    return d > 30
 
 
 def main(src, dst):
@@ -120,11 +133,14 @@ def main(src, dst):
             out_trips.append([trip["route_id"], new_tid, new_svc, trip.get("trip_headsign", ""), trip.get("block_id", "")])
             for d in sorted(ds):
                 out_cal.append([new_svc, d.strftime("%Y%m%d"), 1])
-            for r in st:
+            for i, r in enumerate(st):
+                pick = r.get("pickup_type") or "0"
+                if i + 1 < len(st) and sea_hop(stops.get(r["stop_id"]), stops.get(st[i + 1]["stop_id"])):
+                    pick = "1"
                 a = seconds(r["arrival_time"] or r["departure_time"]) + shift
                 b = seconds(r["departure_time"] or r["arrival_time"]) + shift
                 out_times.append([new_tid, r["stop_id"], hms(a), hms(b), r["stop_sequence"],
-                                  r.get("pickup_type") or "0", r.get("drop_off_type") or "0"])
+                                  pick, r.get("drop_off_type") or "0"])
                 used_stops.add(r["stop_id"])
             used_routes.add(trip["route_id"])
 
