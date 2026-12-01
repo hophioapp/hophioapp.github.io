@@ -1,0 +1,952 @@
+{
+  "feeds": [
+    {
+      "id": "tln",
+      "url": "https://transport.tallinn.ee/data/gtfs.zip",
+      "publisher": "Tallinna Linnavalitsus / Tallinna Linnatranspordi AS",
+      "attribution": "Timetables: Tallinn City Government open data (transport.tallinn.ee)",
+      "cityOperatorNameHints": [
+        "Tallinn",
+        "TLT"
+      ],
+      "maxAgeDays": 1,
+      "required": true,
+      "approximateMegabytes": 2.6
+    },
+    {
+      "id": "harju",
+      "url": "https://eu-gtfs.remix.com/harjumaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "maxAgeDays": 7,
+      "approximateMegabytes": 9.3
+    },
+    {
+      "id": "elron",
+      "url": "https://eu-gtfs.remix.com/elron.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium) · Elron",
+      "attribution": "Train timetables: Estonian public transport register open data",
+      "maxAgeDays": 7,
+      "defaultEnabled": false,
+      "approximateMegabytes": 1.3,
+      "layer": "train"
+    },
+    {
+      "id": "tartu",
+      "url": "https://eu-gtfs.remix.com/tartu.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "City timetables: Estonian public transport register open data",
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "approximateMegabytes": 1.8
+    },
+    {
+      "id": "parnu",
+      "url": "https://eu-gtfs.remix.com/parnu.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "City timetables: Estonian public transport register open data",
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "approximateMegabytes": 1.3
+    },
+    {
+      "id": "narva",
+      "url": "https://eu-gtfs.remix.com/narva.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "City timetables: Estonian public transport register open data",
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "approximateMegabytes": 0.7
+    },
+    {
+      "id": "kohtla_jarve",
+      "url": "https://eu-gtfs.remix.com/kohtla_jarve.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "City timetables: Estonian public transport register open data",
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "approximateMegabytes": 0.6
+    },
+    {
+      "id": "rakvere",
+      "url": "https://eu-gtfs.remix.com/rakvere.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "City timetables: Estonian public transport register open data",
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "approximateMegabytes": 0.1
+    },
+    {
+      "id": "tartumaa",
+      "url": "https://eu-gtfs.remix.com/tartumaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 4.3
+    },
+    {
+      "id": "parnumaa",
+      "url": "https://eu-gtfs.remix.com/parnumaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 3.8
+    },
+    {
+      "id": "ida_viru",
+      "url": "https://eu-gtfs.remix.com/ida_viru.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 3.6
+    },
+    {
+      "id": "laane_virumaa",
+      "url": "https://eu-gtfs.remix.com/laane_virumaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 2.5
+    },
+    {
+      "id": "viljandimaa",
+      "url": "https://eu-gtfs.remix.com/viljandimaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 3.3
+    },
+    {
+      "id": "vorumaa",
+      "url": "https://eu-gtfs.remix.com/vorumaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 2.7
+    },
+    {
+      "id": "polvamaa",
+      "url": "https://eu-gtfs.remix.com/polvamaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 3.1
+    },
+    {
+      "id": "valgamaa",
+      "url": "https://eu-gtfs.remix.com/valgamaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 2.4
+    },
+    {
+      "id": "jogevamaa",
+      "url": "https://eu-gtfs.remix.com/jogevamaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 2.6
+    },
+    {
+      "id": "jarvamaa",
+      "url": "https://eu-gtfs.remix.com/jarvamaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 2.6
+    },
+    {
+      "id": "raplamaa",
+      "url": "https://eu-gtfs.remix.com/raplamaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 1.7
+    },
+    {
+      "id": "saaremaa",
+      "url": "https://eu-gtfs.remix.com/saaremaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 2.3
+    },
+    {
+      "id": "hiiumaa",
+      "url": "https://eu-gtfs.remix.com/hiiumaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 1.6
+    },
+    {
+      "id": "laanemaa",
+      "url": "https://eu-gtfs.remix.com/laanemaa.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "County timetables: Estonian public transport register open data",
+      "approximateMegabytes": 1.5
+    },
+    {
+      "id": "tslaevad",
+      "url": "https://eu-gtfs.remix.com/tslaevad.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium) · TS Laevad",
+      "attribution": "Ferry timetables: Estonian public transport register open data",
+      "defaultEnabled": true,
+      "approximateMegabytes": 0.4,
+      "layer": "ferry"
+    },
+    {
+      "id": "kaugliinid",
+      "url": "https://eu-gtfs.remix.com/kaugliinid.zip",
+      "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+      "attribution": "Intercity timetables: Estonian public transport register open data",
+      "defaultEnabled": false,
+      "approximateMegabytes": 6.0,
+      "layer": "intercity"
+    },
+    {
+      "id": "flix",
+      "url": "https://hophioapp.github.io/feeds/flix-ee.zip",
+      "publisher": "FlixMobility Tech GmbH (FlixBus)",
+      "attribution": "International coaches: FlixBus open timetable (ODbL), trips through Estonia",
+      "maxAgeDays": 7,
+      "defaultEnabled": false,
+      "approximateMegabytes": 0.1,
+      "layer": "intercity"
+    },
+    {
+      "id": "fi-etela-karjala",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-karjala.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-etela-savo",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-savo.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.2,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kainuu",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kainuu.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kanta-hame",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kanta-hame.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.5,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-keski-suomi",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-keski-suomi.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kymenlaakso",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kymenlaakso.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.7,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-lappi",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-lappi.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pirkanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pirkanmaa.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 5.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjanmaa.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.6,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-karjala",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-karjala.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.5,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-pohjanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-pohjanmaa.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-savo",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-savo.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-paijat-hame",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-paijat-hame.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.7,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-satakunta",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-satakunta.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-uusimaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-uusimaa.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 24.0,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-varsinais-suomi",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-varsinais-suomi.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 6.5,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-trains",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-trains.zip",
+      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.5,
+      "country": "FI",
+      "timezone": "Europe/Helsinki",
+      "layer": "train"
+    },
+    {
+      "id": "no-agder",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-agder.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.2,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-akershus",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-akershus.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 4.8,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-buskerud",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-buskerud.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-finnmark",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-finnmark.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-innlandet",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-innlandet.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-more-og-romsdal",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-more-og-romsdal.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.0,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-nordland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-nordland.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-oslo",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-oslo.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 5.5,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-rogaland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-rogaland.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.6,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-telemark",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-telemark.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-troms",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-troms.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.0,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-trondelag",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-trondelag.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 3.8,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-vestfold",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-vestfold.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-vestland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-vestland.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 6.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-intercity",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-intercity.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.9,
+      "country": "NO",
+      "timezone": "Europe/Oslo",
+      "layer": "intercity"
+    },
+    {
+      "id": "no-trains",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-trains.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.0,
+      "country": "NO",
+      "timezone": "Europe/Oslo",
+      "layer": "train"
+    },
+    {
+      "id": "no-ostfold",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-ostfold.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.2,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "se-blekinge",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-blekinge.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-dalarna",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-dalarna.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.7,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-gotland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-gotland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-gavleborg",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-gavleborg.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-halland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-halland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-jamtland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-jamtland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-jonkoping",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-jonkoping.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-kalmar",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-kalmar.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.2,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-kronoberg",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-kronoberg.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-norrbotten",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-norrbotten.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.2,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-skane",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-skane.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 11.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-stockholm",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-stockholm.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 26.6,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-sodermanland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-sodermanland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-uppsala",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-uppsala.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 4.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-varmland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-varmland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vasterbotten",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vasterbotten.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vasternorrland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vasternorrland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.7,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vastmanland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vastmanland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vastra-gotaland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vastra-gotaland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 21.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-intercity",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-intercity.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.2,
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "layer": "intercity"
+    },
+    {
+      "id": "se-trains",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-trains.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.5,
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "layer": "train"
+    },
+    {
+      "id": "se-orebro",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-orebro.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.1,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-ostergotland",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-ostergotland.zip",
+      "publisher": "Trafiklab / Samtrafiken (CC0)",
+      "attribution": "Trafiklab / Samtrafiken (CC0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 3.5,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "ferry-tallinn-helsinki",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/ferry-tallinn-helsinki.zip",
+      "publisher": "Tallink (booking timetables)",
+      "attribution": "Ferries Tallinn – Helsinki: Tallink timetables",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.1,
+      "country": "EE",
+      "timezone": "Europe/Tallinn"
+    }
+  ]
+}

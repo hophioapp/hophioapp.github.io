@@ -1,0 +1,2080 @@
+{
+  "regions": [
+    {
+      "id": "tallinn",
+      "names": {
+        "en": "Tallinn and Harju County",
+        "ru": "Таллин и Харьюмаа",
+        "et": "Tallinn ja Harjumaa",
+        "fi": "Tallinn ja Harjumaa",
+        "sv": "Tallinn ja Harjumaa",
+        "nb": "Tallinn ja Harjumaa"
+      },
+      "center": {
+        "lat": 59.437,
+        "lon": 24.754
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.064,
+          "lon": 24.069
+        },
+        "northEast": {
+          "lat": 59.588,
+          "lon": 25.675
+        }
+      },
+      "feeds": [
+        "tln",
+        "harju",
+        "ferry-tallinn-helsinki"
+      ]
+    },
+    {
+      "id": "tartu",
+      "names": {
+        "en": "Tartu and Tartu County",
+        "ru": "Тарту и Тартумаа",
+        "et": "Tartu ja Tartumaa",
+        "fi": "Tartu ja Tartumaa",
+        "sv": "Tartu ja Tartumaa",
+        "nb": "Tartu ja Tartumaa"
+      },
+      "center": {
+        "lat": 58.378,
+        "lon": 26.729
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.078,
+          "lon": 25.958
+        },
+        "northEast": {
+          "lat": 58.762,
+          "lon": 27.457
+        }
+      },
+      "feeds": [
+        "tartu",
+        "tartumaa"
+      ]
+    },
+    {
+      "id": "parnu",
+      "names": {
+        "en": "Pärnu and Pärnu County",
+        "ru": "Пярну и Пярнумаа",
+        "et": "Pärnu ja Pärnumaa",
+        "fi": "Pärnu ja Pärnumaa",
+        "sv": "Pärnu ja Pärnumaa",
+        "nb": "Pärnu ja Pärnumaa"
+      },
+      "center": {
+        "lat": 58.385,
+        "lon": 24.497
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.957,
+          "lon": 23.572
+        },
+        "northEast": {
+          "lat": 59.157,
+          "lon": 26.195
+        }
+      },
+      "feeds": [
+        "parnu",
+        "parnumaa"
+      ]
+    },
+    {
+      "id": "ida_viru",
+      "names": {
+        "en": "Ida-Viru County",
+        "ru": "Ида-Вирумаа",
+        "et": "Ida-Virumaa",
+        "fi": "Ida-Virumaa",
+        "sv": "Ida-Virumaa",
+        "nb": "Ida-Virumaa"
+      },
+      "center": {
+        "lat": 59.365,
+        "lon": 27.419
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.96,
+          "lon": 26.528
+        },
+        "northEast": {
+          "lat": 59.477,
+          "lon": 28.244
+        }
+      },
+      "feeds": [
+        "narva",
+        "kohtla_jarve",
+        "ida_viru"
+      ]
+    },
+    {
+      "id": "laane_viru",
+      "names": {
+        "en": "Rakvere and Lääne-Viru County",
+        "ru": "Раквере и Ляэне-Вирумаа",
+        "et": "Rakvere ja Lääne-Virumaa",
+        "fi": "Rakvere ja Lääne-Virumaa",
+        "sv": "Rakvere ja Lääne-Virumaa",
+        "nb": "Rakvere ja Lääne-Virumaa"
+      },
+      "center": {
+        "lat": 59.347,
+        "lon": 26.356
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.913,
+          "lon": 25.581
+        },
+        "northEast": {
+          "lat": 59.605,
+          "lon": 27.008
+        }
+      },
+      "feeds": [
+        "rakvere",
+        "laane_virumaa"
+      ]
+    },
+    {
+      "id": "viljandi",
+      "names": {
+        "en": "Viljandi County",
+        "ru": "Вильяндимаа",
+        "et": "Viljandimaa",
+        "fi": "Viljandimaa",
+        "sv": "Viljandimaa",
+        "nb": "Viljandimaa"
+      },
+      "center": {
+        "lat": 58.364,
+        "lon": 25.597
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.021,
+          "lon": 24.917
+        },
+        "northEast": {
+          "lat": 58.668,
+          "lon": 26.076
+        }
+      },
+      "feeds": [
+        "viljandimaa"
+      ]
+    },
+    {
+      "id": "voru",
+      "names": {
+        "en": "Võru County",
+        "ru": "Вырумаа",
+        "et": "Võrumaa",
+        "fi": "Võrumaa",
+        "sv": "Võrumaa",
+        "nb": "Võrumaa"
+      },
+      "center": {
+        "lat": 57.834,
+        "lon": 27.019
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.563,
+          "lon": 26.473
+        },
+        "northEast": {
+          "lat": 58.101,
+          "lon": 27.631
+        }
+      },
+      "feeds": [
+        "vorumaa"
+      ]
+    },
+    {
+      "id": "polva",
+      "names": {
+        "en": "Põlva County",
+        "ru": "Пылвамаа",
+        "et": "Põlvamaa",
+        "fi": "Põlvamaa",
+        "sv": "Põlvamaa",
+        "nb": "Põlvamaa"
+      },
+      "center": {
+        "lat": 58.06,
+        "lon": 27.07
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.78,
+          "lon": 26.562
+        },
+        "northEast": {
+          "lat": 58.395,
+          "lon": 27.709
+        }
+      },
+      "feeds": [
+        "polvamaa"
+      ]
+    },
+    {
+      "id": "valga",
+      "names": {
+        "en": "Valga County",
+        "ru": "Валгамаа",
+        "et": "Valgamaa",
+        "fi": "Valgamaa",
+        "sv": "Valgamaa",
+        "nb": "Valgamaa"
+      },
+      "center": {
+        "lat": 57.777,
+        "lon": 26.047
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.586,
+          "lon": 25.133
+        },
+        "northEast": {
+          "lat": 58.389,
+          "lon": 26.871
+        }
+      },
+      "feeds": [
+        "valgamaa"
+      ]
+    },
+    {
+      "id": "jogeva",
+      "names": {
+        "en": "Jõgeva County",
+        "ru": "Йыгевамаа",
+        "et": "Jõgevamaa",
+        "fi": "Jõgevamaa",
+        "sv": "Jõgevamaa",
+        "nb": "Jõgevamaa"
+      },
+      "center": {
+        "lat": 58.746,
+        "lon": 26.394
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.369,
+          "lon": 24.728
+        },
+        "northEast": {
+          "lat": 59.352,
+          "lon": 27.143
+        }
+      },
+      "feeds": [
+        "jogevamaa"
+      ]
+    },
+    {
+      "id": "jarva",
+      "names": {
+        "en": "Järva County",
+        "ru": "Ярвамаа",
+        "et": "Järvamaa",
+        "fi": "Järvamaa",
+        "sv": "Järvamaa",
+        "nb": "Järvamaa"
+      },
+      "center": {
+        "lat": 58.886,
+        "lon": 25.557
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.61,
+          "lon": 25.214
+        },
+        "northEast": {
+          "lat": 59.276,
+          "lon": 26.243
+        }
+      },
+      "feeds": [
+        "jarvamaa"
+      ]
+    },
+    {
+      "id": "rapla",
+      "names": {
+        "en": "Rapla County",
+        "ru": "Рапламаа",
+        "et": "Raplamaa",
+        "fi": "Raplamaa",
+        "sv": "Raplamaa",
+        "nb": "Raplamaa"
+      },
+      "center": {
+        "lat": 59.007,
+        "lon": 24.793
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.706,
+          "lon": 24.165
+        },
+        "northEast": {
+          "lat": 59.422,
+          "lon": 25.222
+        }
+      },
+      "feeds": [
+        "raplamaa"
+      ]
+    },
+    {
+      "id": "saare",
+      "names": {
+        "en": "Saare County",
+        "ru": "Сааремаа",
+        "et": "Saaremaa",
+        "fi": "Saaremaa",
+        "sv": "Saaremaa",
+        "nb": "Saaremaa"
+      },
+      "center": {
+        "lat": 58.253,
+        "lon": 22.485
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.946,
+          "lon": 21.948
+        },
+        "northEast": {
+          "lat": 58.651,
+          "lon": 23.323
+        }
+      },
+      "feeds": [
+        "saaremaa"
+      ]
+    },
+    {
+      "id": "hiiu",
+      "names": {
+        "en": "Hiiu County",
+        "ru": "Хийумаа",
+        "et": "Hiiumaa",
+        "fi": "Hiiumaa",
+        "sv": "Hiiumaa",
+        "nb": "Hiiumaa"
+      },
+      "center": {
+        "lat": 58.997,
+        "lon": 22.75
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.668,
+          "lon": 22.091
+        },
+        "northEast": {
+          "lat": 59.038,
+          "lon": 23.081
+        }
+      },
+      "feeds": [
+        "hiiumaa"
+      ]
+    },
+    {
+      "id": "laane",
+      "names": {
+        "en": "Lääne County",
+        "ru": "Ляэнемаа",
+        "et": "Läänemaa",
+        "fi": "Läänemaa",
+        "sv": "Läänemaa",
+        "nb": "Läänemaa"
+      },
+      "center": {
+        "lat": 58.943,
+        "lon": 23.538
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.399,
+          "lon": 23.256
+        },
+        "northEast": {
+          "lat": 59.419,
+          "lon": 25.616
+        }
+      },
+      "feeds": [
+        "laanemaa"
+      ]
+    },
+    {
+      "id": "fi-etela-karjala",
+      "names": {
+        "en": "South Karelia (Lappeenranta)",
+        "ru": "Южная Карелия (Лаппеэнранта)",
+        "et": "Lõuna-Karjala (Lappeenranta)",
+        "fi": "Etelä-Karjala",
+        "sv": "Etelä-Karjala",
+        "nb": "Etelä-Karjala"
+      },
+      "center": {
+        "lat": 61.07,
+        "lon": 28.331
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 60.704,
+          "lon": 27.933
+        },
+        "northEast": {
+          "lat": 61.26,
+          "lon": 28.97
+        }
+      },
+      "feeds": [
+        "fi-etela-karjala",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-etela-savo",
+      "names": {
+        "en": "South Savo (Mikkeli)",
+        "ru": "Южное Саво (Миккели)",
+        "et": "Lõuna-Savo (Mikkeli)",
+        "fi": "Etelä-Savo",
+        "sv": "Etelä-Savo",
+        "nb": "Etelä-Savo"
+      },
+      "center": {
+        "lat": 61.692,
+        "lon": 27.267
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.342,
+          "lon": 26.523
+        },
+        "northEast": {
+          "lat": 62.138,
+          "lon": 28.207
+        }
+      },
+      "feeds": [
+        "fi-etela-savo",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kainuu",
+      "names": {
+        "en": "Kainuu (Kajaani)",
+        "ru": "Кайнуу (Каяани)",
+        "et": "Kainuu (Kajaani)",
+        "fi": "Kainuu",
+        "sv": "Kainuu",
+        "nb": "Kainuu"
+      },
+      "center": {
+        "lat": 64.218,
+        "lon": 27.746
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 63.999,
+          "lon": 26.85
+        },
+        "northEast": {
+          "lat": 64.346,
+          "lon": 28.89
+        }
+      },
+      "feeds": [
+        "fi-kainuu",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kanta-hame",
+      "names": {
+        "en": "Kanta-Häme (Hämeenlinna)",
+        "ru": "Канта-Хяме (Хямеэнлинна)",
+        "et": "Kanta-Häme (Hämeenlinna)",
+        "fi": "Kanta-Häme",
+        "sv": "Kanta-Häme",
+        "nb": "Kanta-Häme"
+      },
+      "center": {
+        "lat": 61.004,
+        "lon": 24.497
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 60.714,
+          "lon": 24.022
+        },
+        "northEast": {
+          "lat": 61.255,
+          "lon": 25.089
+        }
+      },
+      "feeds": [
+        "fi-kanta-hame",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-keski-suomi",
+      "names": {
+        "en": "Central Finland (Jyväskylä)",
+        "ru": "Центральная Финляндия (Ювяскюля)",
+        "et": "Kesk-Soome (Jyväskylä)",
+        "fi": "Keski-Suomi",
+        "sv": "Keski-Suomi",
+        "nb": "Keski-Suomi"
+      },
+      "center": {
+        "lat": 62.269,
+        "lon": 25.754
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.893,
+          "lon": 25.163
+        },
+        "northEast": {
+          "lat": 62.81,
+          "lon": 26.508
+        }
+      },
+      "feeds": [
+        "fi-keski-suomi",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kymenlaakso",
+      "names": {
+        "en": "Kymenlaakso (Kotka, Kouvola)",
+        "ru": "Кюменлааксо (Котка, Коувола)",
+        "et": "Kymenlaakso (Kotka, Kouvola)",
+        "fi": "Kymenlaakso",
+        "sv": "Kymenlaakso",
+        "nb": "Kymenlaakso"
+      },
+      "center": {
+        "lat": 60.7,
+        "lon": 26.836
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 60.421,
+          "lon": 26.368
+        },
+        "northEast": {
+          "lat": 61.181,
+          "lon": 27.365
+        }
+      },
+      "feeds": [
+        "fi-kymenlaakso",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-lappi",
+      "names": {
+        "en": "Lapland (Rovaniemi)",
+        "ru": "Лапландия (Рованиеми)",
+        "et": "Lapimaa (Rovaniemi)",
+        "fi": "Lappi",
+        "sv": "Lappi",
+        "nb": "Lappi"
+      },
+      "center": {
+        "lat": 66.501,
+        "lon": 25.714
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 66.35,
+          "lon": 25.344
+        },
+        "northEast": {
+          "lat": 66.565,
+          "lon": 25.969
+        }
+      },
+      "feeds": [
+        "fi-lappi",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pirkanmaa",
+      "names": {
+        "en": "Pirkanmaa (Tampere)",
+        "ru": "Пирканмаа (Тампере)",
+        "et": "Pirkanmaa (Tampere)",
+        "fi": "Pirkanmaa",
+        "sv": "Pirkanmaa",
+        "nb": "Pirkanmaa"
+      },
+      "center": {
+        "lat": 61.488,
+        "lon": 23.805
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.137,
+          "lon": 23.226
+        },
+        "northEast": {
+          "lat": 61.86,
+          "lon": 25.164
+        }
+      },
+      "feeds": [
+        "fi-pirkanmaa",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjanmaa",
+      "names": {
+        "en": "Ostrobothnia (Vaasa)",
+        "ru": "Остроботния (Вааса)",
+        "et": "Pohjanmaa (Vaasa)",
+        "fi": "Pohjanmaa",
+        "sv": "Pohjanmaa",
+        "nb": "Pohjanmaa"
+      },
+      "center": {
+        "lat": 63.091,
+        "lon": 21.648
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 62.97,
+          "lon": 21.49
+        },
+        "northEast": {
+          "lat": 63.17,
+          "lon": 22.171
+        }
+      },
+      "feeds": [
+        "fi-pohjanmaa",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-karjala",
+      "names": {
+        "en": "North Karelia (Joensuu)",
+        "ru": "Северная Карелия (Йоэнсуу)",
+        "et": "Põhja-Karjala (Joensuu)",
+        "fi": "Pohjois-Karjala",
+        "sv": "Pohjois-Karjala",
+        "nb": "Pohjois-Karjala"
+      },
+      "center": {
+        "lat": 62.618,
+        "lon": 29.829
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 62.085,
+          "lon": 28.939
+        },
+        "northEast": {
+          "lat": 63.33,
+          "lon": 30.965
+        }
+      },
+      "feeds": [
+        "fi-pohjois-karjala",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-pohjanmaa",
+      "names": {
+        "en": "North Ostrobothnia (Oulu)",
+        "ru": "Северная Остроботния (Оулу)",
+        "et": "Põhja-Pohjanmaa (Oulu)",
+        "fi": "Pohjois-Pohjanmaa",
+        "sv": "Pohjois-Pohjanmaa",
+        "nb": "Pohjois-Pohjanmaa"
+      },
+      "center": {
+        "lat": 65.013,
+        "lon": 25.513
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 64.744,
+          "lon": 24.702
+        },
+        "northEast": {
+          "lat": 65.385,
+          "lon": 26.132
+        }
+      },
+      "feeds": [
+        "fi-pohjois-pohjanmaa",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-savo",
+      "names": {
+        "en": "North Savo (Kuopio)",
+        "ru": "Северное Саво (Куопио)",
+        "et": "Põhja-Savo (Kuopio)",
+        "fi": "Pohjois-Savo",
+        "sv": "Pohjois-Savo",
+        "nb": "Pohjois-Savo"
+      },
+      "center": {
+        "lat": 62.919,
+        "lon": 27.672
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 62.614,
+          "lon": 26.403
+        },
+        "northEast": {
+          "lat": 63.337,
+          "lon": 28.464
+        }
+      },
+      "feeds": [
+        "fi-pohjois-savo",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-paijat-hame",
+      "names": {
+        "en": "Päijät-Häme (Lahti)",
+        "ru": "Пяйят-Хяме (Лахти)",
+        "et": "Päijät-Häme (Lahti)",
+        "fi": "Päijät-Häme",
+        "sv": "Päijät-Häme",
+        "nb": "Päijät-Häme"
+      },
+      "center": {
+        "lat": 60.985,
+        "lon": 25.658
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 60.684,
+          "lon": 24.983
+        },
+        "northEast": {
+          "lat": 61.364,
+          "lon": 26.101
+        }
+      },
+      "feeds": [
+        "fi-paijat-hame",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-satakunta",
+      "names": {
+        "en": "Satakunta (Pori)",
+        "ru": "Сатакунта (Пори)",
+        "et": "Satakunta (Pori)",
+        "fi": "Satakunta",
+        "sv": "Satakunta",
+        "nb": "Satakunta"
+      },
+      "center": {
+        "lat": 61.496,
+        "lon": 21.786
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.38,
+          "lon": 21.393
+        },
+        "northEast": {
+          "lat": 61.692,
+          "lon": 22.61
+        }
+      },
+      "feeds": [
+        "fi-satakunta",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-uusimaa",
+      "names": {
+        "en": "Uusimaa (Helsinki)",
+        "ru": "Уусимаа (Хельсинки)",
+        "et": "Uusimaa (Helsingi)",
+        "fi": "Uusimaa",
+        "sv": "Uusimaa",
+        "nb": "Uusimaa"
+      },
+      "center": {
+        "lat": 60.233,
+        "lon": 24.921
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.958,
+          "lon": 23.215
+        },
+        "northEast": {
+          "lat": 60.622,
+          "lon": 25.531
+        }
+      },
+      "feeds": [
+        "fi-uusimaa",
+        "fi-trains",
+        "ferry-tallinn-helsinki"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-varsinais-suomi",
+      "names": {
+        "en": "Southwest Finland (Turku)",
+        "ru": "Исконная Финляндия (Турку)",
+        "et": "Varsinais-Suomi (Turu)",
+        "fi": "Varsinais-Suomi",
+        "sv": "Varsinais-Suomi",
+        "nb": "Varsinais-Suomi"
+      },
+      "center": {
+        "lat": 60.445,
+        "lon": 22.34
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 60.047,
+          "lon": 21.408
+        },
+        "northEast": {
+          "lat": 60.697,
+          "lon": 23.619
+        }
+      },
+      "feeds": [
+        "fi-varsinais-suomi",
+        "fi-trains"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "no-agder",
+      "names": {
+        "en": "Agder (Kristiansand)",
+        "ru": "Агдер (Кристиансанн)",
+        "et": "Agder (Kristiansand)",
+        "nb": "Agder",
+        "fi": "Agder",
+        "sv": "Agder"
+      },
+      "center": {
+        "lat": 58.345,
+        "lon": 8.0
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.995,
+          "lon": 6.505
+        },
+        "northEast": {
+          "lat": 59.505,
+          "lon": 9.271
+        }
+      },
+      "feeds": [
+        "no-agder",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-akershus",
+      "names": {
+        "en": "Akershus",
+        "ru": "Акерсхус",
+        "et": "Akershus",
+        "nb": "Akershus",
+        "fi": "Akershus",
+        "sv": "Akershus"
+      },
+      "center": {
+        "lat": 59.933,
+        "lon": 10.949
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.458,
+          "lon": 10.258
+        },
+        "northEast": {
+          "lat": 60.501,
+          "lon": 11.824
+        }
+      },
+      "feeds": [
+        "no-akershus",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-buskerud",
+      "names": {
+        "en": "Buskerud (Drammen)",
+        "ru": "Бускеруд (Драммен)",
+        "et": "Buskerud (Drammen)",
+        "nb": "Buskerud",
+        "fi": "Buskerud",
+        "sv": "Buskerud"
+      },
+      "center": {
+        "lat": 60.001,
+        "lon": 9.908
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.422,
+          "lon": 7.411
+        },
+        "northEast": {
+          "lat": 61.425,
+          "lon": 10.438
+        }
+      },
+      "feeds": [
+        "no-buskerud",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-finnmark",
+      "names": {
+        "en": "Finnmark",
+        "ru": "Финнмарк",
+        "et": "Finnmark",
+        "nb": "Finnmark",
+        "fi": "Finnmark",
+        "sv": "Finnmark"
+      },
+      "center": {
+        "lat": 70.083,
+        "lon": 24.967
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 68.956,
+          "lon": 21.013
+        },
+        "northEast": {
+          "lat": 71.059,
+          "lon": 31.058
+        }
+      },
+      "feeds": [
+        "no-finnmark",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-innlandet",
+      "names": {
+        "en": "Innlandet",
+        "ru": "Иннландет",
+        "et": "Innlandet",
+        "nb": "Innlandet",
+        "fi": "Innlandet",
+        "sv": "Innlandet"
+      },
+      "center": {
+        "lat": 60.892,
+        "lon": 10.675
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.939,
+          "lon": 8.139
+        },
+        "northEast": {
+          "lat": 62.591,
+          "lon": 12.581
+        }
+      },
+      "feeds": [
+        "no-innlandet",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-more-og-romsdal",
+      "names": {
+        "en": "Møre og Romsdal (Ålesund)",
+        "ru": "Мёре-ог-Ромсдал (Олесунн)",
+        "et": "Møre og Romsdal (Ålesund)",
+        "nb": "Møre og Romsdal",
+        "fi": "Møre og Romsdal",
+        "sv": "Møre og Romsdal"
+      },
+      "center": {
+        "lat": 62.628,
+        "lon": 7.107
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.898,
+          "lon": 5.43
+        },
+        "northEast": {
+          "lat": 63.684,
+          "lon": 9.861
+        }
+      },
+      "feeds": [
+        "no-more-og-romsdal",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-nordland",
+      "names": {
+        "en": "Nordland (Bodø)",
+        "ru": "Нурланн (Будё)",
+        "et": "Nordland (Bodø)",
+        "nb": "Nordland",
+        "fi": "Nordland",
+        "sv": "Nordland"
+      },
+      "center": {
+        "lat": 67.276,
+        "lon": 14.439
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 64.849,
+          "lon": 11.917
+        },
+        "northEast": {
+          "lat": 69.331,
+          "lon": 17.731
+        }
+      },
+      "feeds": [
+        "no-nordland",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-oslo",
+      "names": {
+        "en": "Oslo",
+        "ru": "Осло",
+        "et": "Oslo",
+        "nb": "Oslo",
+        "fi": "Oslo",
+        "sv": "Oslo"
+      },
+      "center": {
+        "lat": 59.926,
+        "lon": 10.785
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.707,
+          "lon": 10.518
+        },
+        "northEast": {
+          "lat": 60.054,
+          "lon": 11.066
+        }
+      },
+      "feeds": [
+        "no-oslo",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-rogaland",
+      "names": {
+        "en": "Rogaland (Stavanger)",
+        "ru": "Ругаланн (Ставангер)",
+        "et": "Rogaland (Stavanger)",
+        "nb": "Rogaland",
+        "fi": "Rogaland",
+        "sv": "Rogaland"
+      },
+      "center": {
+        "lat": 58.976,
+        "lon": 5.725
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.335,
+          "lon": 5.163
+        },
+        "northEast": {
+          "lat": 59.693,
+          "lon": 6.698
+        }
+      },
+      "feeds": [
+        "no-rogaland",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-telemark",
+      "names": {
+        "en": "Telemark",
+        "ru": "Телемарк",
+        "et": "Telemark",
+        "nb": "Telemark",
+        "fi": "Telemark",
+        "sv": "Telemark"
+      },
+      "center": {
+        "lat": 59.239,
+        "lon": 9.237
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.777,
+          "lon": 7.567
+        },
+        "northEast": {
+          "lat": 60.094,
+          "lon": 9.838
+        }
+      },
+      "feeds": [
+        "no-telemark",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-troms",
+      "names": {
+        "en": "Troms (Tromsø)",
+        "ru": "Тромс (Тромсё)",
+        "et": "Troms (Tromsø)",
+        "nb": "Troms",
+        "fi": "Troms",
+        "sv": "Troms"
+      },
+      "center": {
+        "lat": 69.328,
+        "lon": 18.752
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 68.471,
+          "lon": 15.977
+        },
+        "northEast": {
+          "lat": 70.253,
+          "lon": 23.189
+        }
+      },
+      "feeds": [
+        "no-troms",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-trondelag",
+      "names": {
+        "en": "Trøndelag (Trondheim)",
+        "ru": "Трёнделаг (Тронхейм)",
+        "et": "Trøndelag (Trondheim)",
+        "nb": "Trøndelag",
+        "fi": "Trøndelag",
+        "sv": "Trøndelag"
+      },
+      "center": {
+        "lat": 63.592,
+        "lon": 10.859
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 62.502,
+          "lon": 7.535
+        },
+        "northEast": {
+          "lat": 66.6,
+          "lon": 13.777
+        }
+      },
+      "feeds": [
+        "no-trondelag",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-vestfold",
+      "names": {
+        "en": "Vestfold",
+        "ru": "Вестфолл",
+        "et": "Vestfold",
+        "nb": "Vestfold",
+        "fi": "Vestfold",
+        "sv": "Vestfold"
+      },
+      "center": {
+        "lat": 59.256,
+        "lon": 10.235
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.96,
+          "lon": 9.833
+        },
+        "northEast": {
+          "lat": 59.726,
+          "lon": 10.526
+        }
+      },
+      "feeds": [
+        "no-vestfold",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-vestland",
+      "names": {
+        "en": "Vestland (Bergen)",
+        "ru": "Вестланн (Берген)",
+        "et": "Vestland (Bergen)",
+        "nb": "Vestland",
+        "fi": "Vestland",
+        "sv": "Vestland"
+      },
+      "center": {
+        "lat": 60.596,
+        "lon": 5.465
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.481,
+          "lon": 4.712
+        },
+        "northEast": {
+          "lat": 62.113,
+          "lon": 7.74
+        }
+      },
+      "feeds": [
+        "no-vestland",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "no-ostfold",
+      "names": {
+        "en": "Østfold",
+        "ru": "Эстфолл",
+        "et": "Østfold",
+        "nb": "Østfold",
+        "fi": "Østfold",
+        "sv": "Østfold"
+      },
+      "center": {
+        "lat": 59.284,
+        "lon": 11.088
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.926,
+          "lon": 10.601
+        },
+        "northEast": {
+          "lat": 59.731,
+          "lon": 11.728
+        }
+      },
+      "feeds": [
+        "no-ostfold",
+        "no-trains",
+        "no-intercity"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
+      "id": "se-blekinge",
+      "names": {
+        "en": "Blekinge (Karlskrona)",
+        "ru": "Блекинге (Карлскруна)",
+        "et": "Blekinge (Karlskrona)",
+        "sv": "Blekinge län",
+        "fi": "Blekinge län",
+        "nb": "Blekinge län"
+      },
+      "center": {
+        "lat": 56.205,
+        "lon": 15.317
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 55.99,
+          "lon": 14.296
+        },
+        "northEast": {
+          "lat": 56.684,
+          "lon": 16.441
+        }
+      },
+      "feeds": [
+        "se-blekinge",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-dalarna",
+      "names": {
+        "en": "Dalarna",
+        "ru": "Даларна",
+        "et": "Dalarna",
+        "sv": "Dalarnas län",
+        "fi": "Dalarnas län",
+        "nb": "Dalarnas län"
+      },
+      "center": {
+        "lat": 60.564,
+        "lon": 15.312
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.984,
+          "lon": 12.377
+        },
+        "northEast": {
+          "lat": 61.882,
+          "lon": 16.485
+        }
+      },
+      "feeds": [
+        "se-dalarna",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-gotland",
+      "names": {
+        "en": "Gotland",
+        "ru": "Готланд",
+        "et": "Gotland",
+        "sv": "Gotlands län",
+        "fi": "Gotlands län",
+        "nb": "Gotlands län"
+      },
+      "center": {
+        "lat": 57.595,
+        "lon": 18.366
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.02,
+          "lon": 18.094
+        },
+        "northEast": {
+          "lat": 57.882,
+          "lon": 19.086
+        }
+      },
+      "feeds": [
+        "se-gotland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-gavleborg",
+      "names": {
+        "en": "Gävleborg (Gävle)",
+        "ru": "Евлеборг (Евле)",
+        "et": "Gävleborg (Gävle)",
+        "sv": "Gävleborgs län",
+        "fi": "Gävleborgs län",
+        "nb": "Gävleborgs län"
+      },
+      "center": {
+        "lat": 61.301,
+        "lon": 16.794
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 60.293,
+          "lon": 14.613
+        },
+        "northEast": {
+          "lat": 62.147,
+          "lon": 17.422
+        }
+      },
+      "feeds": [
+        "se-gavleborg",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-halland",
+      "names": {
+        "en": "Halland",
+        "ru": "Халланд",
+        "et": "Halland",
+        "sv": "Hallands län",
+        "fi": "Hallands län",
+        "nb": "Hallands län"
+      },
+      "center": {
+        "lat": 57.027,
+        "lon": 12.526
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 56.407,
+          "lon": 11.812
+        },
+        "northEast": {
+          "lat": 57.681,
+          "lon": 13.566
+        }
+      },
+      "feeds": [
+        "se-halland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-jamtland",
+      "names": {
+        "en": "Jämtland (Östersund)",
+        "ru": "Емтланд (Эстерсунд)",
+        "et": "Jämtland (Östersund)",
+        "sv": "Jämtlands län",
+        "fi": "Jämtlands län",
+        "nb": "Jämtlands län"
+      },
+      "center": {
+        "lat": 63.174,
+        "lon": 14.62
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.95,
+          "lon": 12.246
+        },
+        "northEast": {
+          "lat": 64.752,
+          "lon": 18.401
+        }
+      },
+      "feeds": [
+        "se-jamtland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-jonkoping",
+      "names": {
+        "en": "Jönköping",
+        "ru": "Йёнчёпинг",
+        "et": "Jönköping",
+        "sv": "Jönköpings län",
+        "fi": "Jönköpings län",
+        "nb": "Jönköpings län"
+      },
+      "center": {
+        "lat": 57.653,
+        "lon": 14.456
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 56.969,
+          "lon": 13.213
+        },
+        "northEast": {
+          "lat": 58.159,
+          "lon": 15.774
+        }
+      },
+      "feeds": [
+        "se-jonkoping",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-kalmar",
+      "names": {
+        "en": "Kalmar",
+        "ru": "Кальмар",
+        "et": "Kalmar",
+        "sv": "Kalmar län",
+        "fi": "Kalmar län",
+        "nb": "Kalmar län"
+      },
+      "center": {
+        "lat": 56.997,
+        "lon": 16.228
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 56.27,
+          "lon": 14.857
+        },
+        "northEast": {
+          "lat": 58.098,
+          "lon": 17.075
+        }
+      },
+      "feeds": [
+        "se-kalmar",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-kronoberg",
+      "names": {
+        "en": "Kronoberg (Växjö)",
+        "ru": "Крунуберг (Векшё)",
+        "et": "Kronoberg (Växjö)",
+        "sv": "Kronobergs län",
+        "fi": "Kronobergs län",
+        "nb": "Kronobergs län"
+      },
+      "center": {
+        "lat": 56.832,
+        "lon": 14.738
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 56.189,
+          "lon": 12.912
+        },
+        "northEast": {
+          "lat": 57.199,
+          "lon": 15.747
+        }
+      },
+      "feeds": [
+        "se-kronoberg",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-norrbotten",
+      "names": {
+        "en": "Norrbotten (Luleå)",
+        "ru": "Норрботтен (Лулео)",
+        "et": "Norrbotten (Luleå)",
+        "sv": "Norrbottens län",
+        "fi": "Norrbottens län",
+        "nb": "Norrbottens län"
+      },
+      "center": {
+        "lat": 65.811,
+        "lon": 21.756
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 64.041,
+          "lon": 17.179
+        },
+        "northEast": {
+          "lat": 68.446,
+          "lon": 24.166
+        }
+      },
+      "feeds": [
+        "se-norrbotten",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-skane",
+      "names": {
+        "en": "Skåne (Malmö)",
+        "ru": "Сконе (Мальмё)",
+        "et": "Skåne (Malmö)",
+        "sv": "Skåne län",
+        "fi": "Skåne län",
+        "nb": "Skåne län"
+      },
+      "center": {
+        "lat": 55.84,
+        "lon": 13.167
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 54.056,
+          "lon": 11.942
+        },
+        "northEast": {
+          "lat": 56.496,
+          "lon": 14.553
+        }
+      },
+      "feeds": [
+        "se-skane",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-stockholm",
+      "names": {
+        "en": "Stockholm",
+        "ru": "Стокгольм",
+        "et": "Stockholm",
+        "sv": "Stockholms län",
+        "fi": "Stockholms län",
+        "nb": "Stockholms län"
+      },
+      "center": {
+        "lat": 59.357,
+        "lon": 18.058
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.872,
+          "lon": 17.293
+        },
+        "northEast": {
+          "lat": 60.135,
+          "lon": 19.079
+        }
+      },
+      "feeds": [
+        "se-stockholm",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-sodermanland",
+      "names": {
+        "en": "Södermanland",
+        "ru": "Сёдерманланд",
+        "et": "Södermanland",
+        "sv": "Södermanlands län",
+        "fi": "Södermanlands län",
+        "nb": "Södermanlands län"
+      },
+      "center": {
+        "lat": 59.08,
+        "lon": 16.711
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.642,
+          "lon": 15.717
+        },
+        "northEast": {
+          "lat": 59.582,
+          "lon": 17.67
+        }
+      },
+      "feeds": [
+        "se-sodermanland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-uppsala",
+      "names": {
+        "en": "Uppsala",
+        "ru": "Уппсала",
+        "et": "Uppsala",
+        "sv": "Uppsala län",
+        "fi": "Uppsala län",
+        "nb": "Uppsala län"
+      },
+      "center": {
+        "lat": 59.934,
+        "lon": 17.611
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.473,
+          "lon": 16.855
+        },
+        "northEast": {
+          "lat": 60.757,
+          "lon": 18.569
+        }
+      },
+      "feeds": [
+        "se-uppsala",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-varmland",
+      "names": {
+        "en": "Värmland (Karlstad)",
+        "ru": "Вермланд (Карлстад)",
+        "et": "Värmland (Karlstad)",
+        "sv": "Värmlands län",
+        "fi": "Värmlands län",
+        "nb": "Värmlands län"
+      },
+      "center": {
+        "lat": 59.528,
+        "lon": 13.439
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.966,
+          "lon": 11.802
+        },
+        "northEast": {
+          "lat": 60.918,
+          "lon": 14.542
+        }
+      },
+      "feeds": [
+        "se-varmland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vasterbotten",
+      "names": {
+        "en": "Västerbotten (Umeå)",
+        "ru": "Вестерботтен (Умео)",
+        "et": "Västerbotten (Umeå)",
+        "sv": "Västerbottens län",
+        "fi": "Västerbottens län",
+        "nb": "Västerbottens län"
+      },
+      "center": {
+        "lat": 64.39,
+        "lon": 20.002
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 63.521,
+          "lon": 15.004
+        },
+        "northEast": {
+          "lat": 65.888,
+          "lon": 21.347
+        }
+      },
+      "feeds": [
+        "se-vasterbotten",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vasternorrland",
+      "names": {
+        "en": "Västernorrland (Sundsvall)",
+        "ru": "Вестерноррланд (Сундсвалль)",
+        "et": "Västernorrland (Sundsvall)",
+        "sv": "Västernorrlands län",
+        "fi": "Västernorrlands län",
+        "nb": "Västernorrlands län"
+      },
+      "center": {
+        "lat": 62.612,
+        "lon": 17.38
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 62.168,
+          "lon": 15.072
+        },
+        "northEast": {
+          "lat": 63.825,
+          "lon": 19.169
+        }
+      },
+      "feeds": [
+        "se-vasternorrland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vastmanland",
+      "names": {
+        "en": "Västmanland (Västerås)",
+        "ru": "Вестманланд (Вестерос)",
+        "et": "Västmanland (Västerås)",
+        "sv": "Västmanlands län",
+        "fi": "Västmanlands län",
+        "nb": "Västmanlands län"
+      },
+      "center": {
+        "lat": 59.824,
+        "lon": 16.498
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.354,
+          "lon": 15.517
+        },
+        "northEast": {
+          "lat": 60.225,
+          "lon": 17.617
+        }
+      },
+      "feeds": [
+        "se-vastmanland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-vastra-gotaland",
+      "names": {
+        "en": "Västra Götaland (Gothenburg)",
+        "ru": "Вестра-Гёталанд (Гётеборг)",
+        "et": "Västra Götaland (Göteborg)",
+        "sv": "Västra Götalands län",
+        "fi": "Västra Götalands län",
+        "nb": "Västra Götalands län"
+      },
+      "center": {
+        "lat": 58.107,
+        "lon": 12.25
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.316,
+          "lon": 11.146
+        },
+        "northEast": {
+          "lat": 59.141,
+          "lon": 14.377
+        }
+      },
+      "feeds": [
+        "se-vastra-gotaland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-orebro",
+      "names": {
+        "en": "Örebro",
+        "ru": "Эребру",
+        "et": "Örebro",
+        "sv": "Örebro län",
+        "fi": "Örebro län",
+        "nb": "Örebro län"
+      },
+      "center": {
+        "lat": 59.305,
+        "lon": 15.136
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 58.8,
+          "lon": 14.265
+        },
+        "northEast": {
+          "lat": 60.094,
+          "lon": 15.784
+        }
+      },
+      "feeds": [
+        "se-orebro",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    },
+    {
+      "id": "se-ostergotland",
+      "names": {
+        "en": "Östergötland (Linköping)",
+        "ru": "Эстергётланд (Линчёпинг)",
+        "et": "Östergötland (Linköping)",
+        "sv": "Östergötlands län",
+        "fi": "Östergötlands län",
+        "nb": "Östergötlands län"
+      },
+      "center": {
+        "lat": 58.441,
+        "lon": 15.669
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 57.801,
+          "lon": 14.623
+        },
+        "northEast": {
+          "lat": 59.038,
+          "lon": 16.896
+        }
+      },
+      "feeds": [
+        "se-ostergotland",
+        "se-trains",
+        "se-intercity"
+      ],
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
+    }
+  ]
+}
