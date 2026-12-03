@@ -208,10 +208,36 @@
       "layer": "intercity"
     },
     {
+      "id": "fi-ahvenanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-ahvenanmaa.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.6,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
       "id": "fi-etela-karjala",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-karjala.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.9,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-etela-pohjanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-pohjanmaa.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
       "approximateMegabytes": 0.4,
       "cityOperatorNameHints": [
@@ -223,47 +249,8 @@
     {
       "id": "fi-etela-savo",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-savo.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "maxAgeDays": 2,
-      "approximateMegabytes": 0.2,
-      "cityOperatorNameHints": [
-        "*"
-      ],
-      "country": "FI",
-      "timezone": "Europe/Helsinki"
-    },
-    {
-      "id": "fi-kainuu",
-      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kainuu.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "maxAgeDays": 2,
-      "approximateMegabytes": 0.1,
-      "cityOperatorNameHints": [
-        "*"
-      ],
-      "country": "FI",
-      "timezone": "Europe/Helsinki"
-    },
-    {
-      "id": "fi-kanta-hame",
-      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kanta-hame.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "maxAgeDays": 2,
-      "approximateMegabytes": 0.5,
-      "cityOperatorNameHints": [
-        "*"
-      ],
-      "country": "FI",
-      "timezone": "Europe/Helsinki"
-    },
-    {
-      "id": "fi-keski-suomi",
-      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-keski-suomi.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
       "approximateMegabytes": 1.3,
       "cityOperatorNameHints": [
@@ -273,12 +260,64 @@
       "timezone": "Europe/Helsinki"
     },
     {
+      "id": "fi-kainuu",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kainuu.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-kanta-hame",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kanta-hame.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 1.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-keski-pohjanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-keski-pohjanmaa.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-keski-suomi",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-keski-suomi.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.5,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
       "id": "fi-kymenlaakso",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kymenlaakso.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.7,
+      "approximateMegabytes": 1.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -288,10 +327,10 @@
     {
       "id": "fi-lappi",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-lappi.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.1,
+      "approximateMegabytes": 1.3,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -301,10 +340,10 @@
     {
       "id": "fi-pirkanmaa",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pirkanmaa.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 5.3,
+      "approximateMegabytes": 6.7,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -314,10 +353,10 @@
     {
       "id": "fi-pohjanmaa",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjanmaa.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.6,
+      "approximateMegabytes": 1.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -327,34 +366,8 @@
     {
       "id": "fi-pohjois-karjala",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-karjala.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "maxAgeDays": 2,
-      "approximateMegabytes": 0.5,
-      "cityOperatorNameHints": [
-        "*"
-      ],
-      "country": "FI",
-      "timezone": "Europe/Helsinki"
-    },
-    {
-      "id": "fi-pohjois-pohjanmaa",
-      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-pohjanmaa.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "maxAgeDays": 2,
-      "approximateMegabytes": 2.3,
-      "cityOperatorNameHints": [
-        "*"
-      ],
-      "country": "FI",
-      "timezone": "Europe/Helsinki"
-    },
-    {
-      "id": "fi-pohjois-savo",
-      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-savo.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
       "approximateMegabytes": 1.1,
       "cityOperatorNameHints": [
@@ -364,12 +377,38 @@
       "timezone": "Europe/Helsinki"
     },
     {
+      "id": "fi-pohjois-pohjanmaa",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-pohjanmaa.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 3.8,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-pohjois-savo",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-savo.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 2.4,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
       "id": "fi-paijat-hame",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-paijat-hame.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.7,
+      "approximateMegabytes": 2.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -379,10 +418,10 @@
     {
       "id": "fi-satakunta",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-satakunta.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.4,
+      "approximateMegabytes": 0.5,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -392,10 +431,10 @@
     {
       "id": "fi-uusimaa",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-uusimaa.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 24.0,
+      "approximateMegabytes": 32.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -405,10 +444,10 @@
     {
       "id": "fi-varsinais-suomi",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-varsinais-suomi.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 6.5,
+      "approximateMegabytes": 8.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -416,12 +455,23 @@
       "timezone": "Europe/Helsinki"
     },
     {
+      "id": "fi-intercity",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-intercity.zip",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 3.0,
+      "country": "FI",
+      "timezone": "Europe/Helsinki",
+      "layer": "intercity"
+    },
+    {
       "id": "fi-trains",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-trains.zip",
-      "publisher": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
-      "attribution": "Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+      "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.5,
+      "approximateMegabytes": 6.6,
       "country": "FI",
       "timezone": "Europe/Helsinki",
       "layer": "train"
@@ -432,7 +482,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.2,
+      "approximateMegabytes": 5.7,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -445,7 +495,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 4.8,
+      "approximateMegabytes": 7.1,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -458,7 +508,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.1,
+      "approximateMegabytes": 2.6,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -471,7 +521,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.3,
+      "approximateMegabytes": 1.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -484,7 +534,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.9,
+      "approximateMegabytes": 6.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -497,7 +547,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.0,
+      "approximateMegabytes": 7.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -510,7 +560,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.1,
+      "approximateMegabytes": 6.4,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -523,7 +573,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 5.5,
+      "approximateMegabytes": 6.6,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -536,7 +586,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.6,
+      "approximateMegabytes": 5.8,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -549,7 +599,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.9,
+      "approximateMegabytes": 2.6,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -562,7 +612,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.0,
+      "approximateMegabytes": 6.1,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -575,7 +625,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 3.8,
+      "approximateMegabytes": 9.4,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -588,7 +638,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.1,
+      "approximateMegabytes": 2.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -601,7 +651,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 6.3,
+      "approximateMegabytes": 14.9,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -614,7 +664,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.9,
+      "approximateMegabytes": 15.9,
       "country": "NO",
       "timezone": "Europe/Oslo",
       "layer": "intercity"
@@ -625,7 +675,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.0,
+      "approximateMegabytes": 14.2,
       "country": "NO",
       "timezone": "Europe/Oslo",
       "layer": "train"
@@ -636,7 +686,7 @@
       "publisher": "Entur (NLOD)",
       "attribution": "Entur (NLOD)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.2,
+      "approximateMegabytes": 2.6,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -649,7 +699,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.4,
+      "approximateMegabytes": 2.4,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -662,7 +712,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.7,
+      "approximateMegabytes": 4.3,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -675,7 +725,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.1,
+      "approximateMegabytes": 0.7,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -688,7 +738,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.3,
+      "approximateMegabytes": 3.3,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -701,7 +751,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.4,
+      "approximateMegabytes": 9.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -714,7 +764,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.4,
+      "approximateMegabytes": 6.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -727,7 +777,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.9,
+      "approximateMegabytes": 2.6,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -740,7 +790,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.2,
+      "approximateMegabytes": 2.9,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -753,7 +803,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.1,
+      "approximateMegabytes": 2.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -766,7 +816,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.2,
+      "approximateMegabytes": 7.6,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -779,7 +829,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 11.4,
+      "approximateMegabytes": 12.9,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -792,7 +842,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 26.6,
+      "approximateMegabytes": 31.3,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -805,7 +855,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.3,
+      "approximateMegabytes": 11.0,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -818,7 +868,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 4.9,
+      "approximateMegabytes": 6.1,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -831,7 +881,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 2.1,
+      "approximateMegabytes": 3.5,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -844,7 +894,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.3,
+      "approximateMegabytes": 12.7,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -857,7 +907,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.7,
+      "approximateMegabytes": 3.9,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -870,7 +920,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.9,
+      "approximateMegabytes": 2.3,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -883,7 +933,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 21.9,
+      "approximateMegabytes": 28.2,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -896,7 +946,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 0.2,
+      "approximateMegabytes": 1.2,
       "country": "SE",
       "timezone": "Europe/Stockholm",
       "layer": "intercity"
@@ -907,7 +957,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.5,
+      "approximateMegabytes": 2.8,
       "country": "SE",
       "timezone": "Europe/Stockholm",
       "layer": "train"
@@ -918,7 +968,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 1.1,
+      "approximateMegabytes": 1.4,
       "cityOperatorNameHints": [
         "*"
       ],
@@ -931,7 +981,7 @@
       "publisher": "Trafiklab / Samtrafiken (CC0)",
       "attribution": "Trafiklab / Samtrafiken (CC0)",
       "maxAgeDays": 2,
-      "approximateMegabytes": 3.5,
+      "approximateMegabytes": 4.2,
       "cityOperatorNameHints": [
         "*"
       ],
