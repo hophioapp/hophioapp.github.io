@@ -428,6 +428,38 @@
       ]
     },
     {
+      "id": "fi-ahvenanmaa",
+      "names": {
+        "en": "Åland (Mariehamn)",
+        "ru": "Аландские острова (Мариехамн)",
+        "et": "Ahvenamaa (Maarianhamina)",
+        "fi": "Ahvenanmaa",
+        "sv": "Ahvenanmaa",
+        "nb": "Ahvenanmaa"
+      },
+      "center": {
+        "lat": 60.209,
+        "lon": 19.99
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 59.766,
+          "lon": 19.512
+        },
+        "northEast": {
+          "lat": 60.505,
+          "lon": 22.252
+        }
+      },
+      "feeds": [
+        "fi-ahvenanmaa",
+        "fi-trains",
+        "fi-intercity"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
       "id": "fi-etela-karjala",
       "names": {
         "en": "South Karelia (Lappeenranta)",
@@ -453,7 +485,40 @@
       },
       "feeds": [
         "fi-etela-karjala",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-etela-pohjanmaa",
+      "names": {
+        "en": "South Ostrobothnia (Seinäjoki)",
+        "ru": "Южная Остроботния (Сейняйоки)",
+        "et": "Lõuna-Pohjanmaa (Seinäjoki)",
+        "fi": "Etelä-Pohjanmaa",
+        "sv": "Etelä-Pohjanmaa",
+        "nb": "Etelä-Pohjanmaa"
+      },
+      "center": {
+        "lat": 62.661,
+        "lon": 22.824
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 61.988,
+          "lon": 21.435
+        },
+        "northEast": {
+          "lat": 63.381,
+          "lon": 24.236
+        }
+      },
+      "feeds": [
+        "fi-etela-pohjanmaa",
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -484,7 +549,8 @@
       },
       "feeds": [
         "fi-etela-savo",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -515,7 +581,8 @@
       },
       "feeds": [
         "fi-kainuu",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -546,7 +613,40 @@
       },
       "feeds": [
         "fi-kanta-hame",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
+      ],
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "fi-keski-pohjanmaa",
+      "names": {
+        "en": "Central Ostrobothnia (Kokkola)",
+        "ru": "Центральная Остроботния (Коккола)",
+        "et": "Kesk-Pohjanmaa (Kokkola)",
+        "fi": "Keski-Pohjanmaa",
+        "sv": "Keski-Pohjanmaa",
+        "nb": "Keski-Pohjanmaa"
+      },
+      "center": {
+        "lat": 63.819,
+        "lon": 23.686
+      },
+      "bounds": {
+        "southWest": {
+          "lat": 63.2,
+          "lon": 22.872
+        },
+        "northEast": {
+          "lat": 64.275,
+          "lon": 24.762
+        }
+      },
+      "feeds": [
+        "fi-keski-pohjanmaa",
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -577,7 +677,8 @@
       },
       "feeds": [
         "fi-keski-suomi",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -608,7 +709,8 @@
       },
       "feeds": [
         "fi-kymenlaakso",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -639,7 +741,8 @@
       },
       "feeds": [
         "fi-lappi",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -670,7 +773,8 @@
       },
       "feeds": [
         "fi-pirkanmaa",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -701,7 +805,8 @@
       },
       "feeds": [
         "fi-pohjanmaa",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -732,7 +837,8 @@
       },
       "feeds": [
         "fi-pohjois-karjala",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -763,7 +869,8 @@
       },
       "feeds": [
         "fi-pohjois-pohjanmaa",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -794,7 +901,8 @@
       },
       "feeds": [
         "fi-pohjois-savo",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -825,7 +933,8 @@
       },
       "feeds": [
         "fi-paijat-hame",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -856,7 +965,8 @@
       },
       "feeds": [
         "fi-satakunta",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -888,6 +998,7 @@
       "feeds": [
         "fi-uusimaa",
         "fi-trains",
+        "fi-intercity",
         "ferry-tallinn-helsinki"
       ],
       "country": "FI",
@@ -919,7 +1030,8 @@
       },
       "feeds": [
         "fi-varsinais-suomi",
-        "fi-trains"
+        "fi-trains",
+        "fi-intercity"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -1031,8 +1143,8 @@
         "sv": "Finnmark"
       },
       "center": {
-        "lat": 70.083,
-        "lon": 24.967
+        "lat": 70.066,
+        "lon": 24.983
       },
       "bounds": {
         "southWest": {
@@ -1095,8 +1207,8 @@
         "sv": "Møre og Romsdal"
       },
       "center": {
-        "lat": 62.628,
-        "lon": 7.107
+        "lat": 62.623,
+        "lon": 7.091
       },
       "bounds": {
         "southWest": {
@@ -1191,8 +1303,8 @@
         "sv": "Rogaland"
       },
       "center": {
-        "lat": 58.976,
-        "lon": 5.725
+        "lat": 58.975,
+        "lon": 5.72
       },
       "bounds": {
         "southWest": {
@@ -1255,8 +1367,8 @@
         "sv": "Troms"
       },
       "center": {
-        "lat": 69.328,
-        "lon": 18.752
+        "lat": 69.321,
+        "lon": 18.735
       },
       "bounds": {
         "southWest": {
@@ -1287,8 +1399,8 @@
         "sv": "Trøndelag"
       },
       "center": {
-        "lat": 63.592,
-        "lon": 10.859
+        "lat": 63.599,
+        "lon": 10.841
       },
       "bounds": {
         "southWest": {
@@ -1351,8 +1463,8 @@
         "sv": "Vestland"
       },
       "center": {
-        "lat": 60.596,
-        "lon": 5.465
+        "lat": 60.598,
+        "lon": 5.483
       },
       "bounds": {
         "southWest": {
