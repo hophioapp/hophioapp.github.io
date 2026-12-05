@@ -40,12 +40,13 @@
   .store { display:flex; align-items:center; justify-content:center; gap:8px; }
   .store svg { width:18px; height:18px; }
   .ride .t span { color:var(--sub); font-size:15px; }
-  .times { display:grid; grid-template-columns:1fr 1fr; margin-top:14px; border-top:.5px solid var(--sep); }
+  .times { margin-top:14px; border-top:.5px solid var(--sep); }
   .times div { padding:14px 2px 2px; }
-  .times div + div { border-left:.5px solid var(--sep); padding-left:16px; }
+  .times .row { display:flex; align-items:baseline; gap:10px; }
+  .times .calc { display:block; color:var(--sub); font-size:13px; margin-top:2px; }
   .times small { display:block; color:var(--sub); font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.02em; }
   .times strong { font-size:28px; font-weight:700; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
-  .times em { display:block; font-style:normal; color:var(--sub); font-size:15px; }
+  .times em { font-style:normal; color:var(--sub); font-size:15px; }
   .btn { display:block; width:100%; max-width:400px; margin-top:12px; padding:15px; border-radius:999px; text-align:center; font-weight:600; text-decoration:none; font-size:17px; }
   .primary { background:var(--tram); color:#fff; margin-top:18px; }
   .secondary { background:var(--card); color:var(--ink); }
@@ -60,8 +61,7 @@
   <h1 id="title"></h1>
   <div class="ride"><span class="badge" id="badge"></span><div class="t"><b id="off"></b><span id="offAt"></span></div></div>
   <div class="times">
-    <div><small id="lOff"></small><strong id="tOff">–</strong></div>
-    <div><small id="lThere"></small><strong id="tThere">–</strong><em id="inMin"></em></div>
+    <div><small id="lThere"></small><span class="row"><strong id="tThere">–</strong><em id="inMin"></em></span><span class="calc" id="calc"></span></div>
   </div>
 </main></div>
 <div class="bottom">
@@ -76,13 +76,13 @@
   var L = ["et", "en", "ru"], nav = (navigator.language || "en").slice(0, 2).toLowerCase();
   var lang = L.indexOf(q.get("lang")) >= 0 ? q.get("lang") : (L.indexOf(nav) >= 0 ? nav : "en");
   var T = {
-    en: { who: "On my way", to: "To %", ride: "On my way", off: "Getting off at %", offAt: "at %", lOff: "Gets off", lThere: "There at", min: "in % min", now: "now", arrived: "Should be there by now",
+    en: { who: "On my way", to: "To %", ride: "On my way", off: "Getting off at %", offAt: "at %", lThere: "There about", calc: "worked out at %", min: "in % min", now: "now", arrived: "Should be there by now",
           open: "Watch it live in HOPHIO", get: "Download on the App Store", note: "Only the vehicle the sender is riding is shown. The sender won't appear on the map.",
           modes: { tram: "tram", trolley: "trolleybus", bus: "bus", county: "county bus", night: "night bus", train: "train" } },
-    et: { who: "Olen teel", to: "Sihtkoht: %", ride: "Olen teel", off: "Väljub peatuses %", offAt: "kell %", lOff: "Väljub", lThere: "Kohal", min: "% min pärast", now: "kohe", arrived: "Peaks juba kohal olema",
+    et: { who: "Olen teel", to: "Sihtkoht: %", ride: "Olen teel", off: "Väljub peatuses %", offAt: "kell %", lThere: "Kohal umbes", calc: "arvutatud kell %", min: "% min pärast", now: "kohe", arrived: "Peaks juba kohal olema",
           open: "Vaata elavalt HOPHIOs", get: "Laadi alla App Store'ist", note: "Näha on ainult sõiduk, millega saatja sõidab. Saatjat kaardil ei näidata.",
           modes: { tram: "tramm", trolley: "troll", bus: "buss", county: "maakonnabuss", night: "öine buss", train: "rong" } },
-    ru: { who: "Я в пути", to: "Еду в %", ride: "Я в пути", off: "Выхожу на %", offAt: "в %", lOff: "Выходит", lThere: "Будет в", min: "через % мин", now: "сейчас", arrived: "Уже должен быть на месте",
+    ru: { who: "Я в пути", to: "Еду в %", ride: "Я в пути", off: "Выхожу на %", offAt: "в %", lThere: "На месте примерно", calc: "рассчитано в %", min: "через % мин", now: "сейчас", arrived: "Уже должен быть на месте",
           open: "Смотреть вживую в HOPHIO", get: "Скачать в App Store", note: "Видно только транспорт, на котором едет отправитель. Сам он на карте отображаться не будет.",
           modes: { tram: "трамвай", trolley: "троллейбус", bus: "автобус", county: "автобус Харьюмаа", night: "ночной автобус", train: "поезд" } },
   }[lang];
@@ -101,9 +101,12 @@
   var b = $("badge"); b.style.background = MODE[m][0]; b.style.color = MODE[m][1]; b.innerHTML = FACE + line;
   $("off").textContent = stop ? f(T.off, stop) : T.modes[m] + " " + line;
   $("offAt").textContent = T.modes[m] + " " + line + (tOff ? " · " + f(T.offAt, clock(tOff)) : "");
-  $("lOff").textContent = T.lOff; $("lThere").textContent = T.lThere;
-  if (tOff) $("tOff").textContent = clock(tOff);
-  if (tThere) $("tThere").textContent = clock(tThere);
+  // 06.12 (Sergei): the times are worked out when the ride is shared – said so (≈ and when),
+  // and only the arrival here: getting off is already in the line above.
+  $("lThere").textContent = T.lThere;
+  if (tThere) $("tThere").textContent = "≈ " + clock(tThere);
+  var tCalc = +q.get("c") * 1000 || 0;
+  if (tCalc) $("calc").textContent = f(T.calc, clock(tCalc));
   function tick() {
     if (!tThere) return;
     var min = Math.round((tThere - Date.now()) / 60000);
