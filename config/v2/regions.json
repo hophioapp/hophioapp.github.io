@@ -27,7 +27,8 @@
       "feeds": [
         "tln",
         "harju",
-        "ferry-tallinn-helsinki"
+        "ferry-tallinn-helsinki",
+        "fi-ferries"
       ]
     },
     {
@@ -454,7 +455,9 @@
       "feeds": [
         "fi-ahvenanmaa",
         "fi-trains",
-        "fi-intercity"
+        "fi-intercity",
+        "fi-ferries",
+        "ferry-nordic"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -806,7 +809,9 @@
       "feeds": [
         "fi-pohjanmaa",
         "fi-trains",
-        "fi-intercity"
+        "fi-intercity",
+        "fi-ferries",
+        "ferry-nordic"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -999,7 +1004,8 @@
         "fi-uusimaa",
         "fi-trains",
         "fi-intercity",
-        "ferry-tallinn-helsinki"
+        "ferry-tallinn-helsinki",
+        "fi-ferries"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -1031,7 +1037,9 @@
       "feeds": [
         "fi-varsinais-suomi",
         "fi-trains",
-        "fi-intercity"
+        "fi-intercity",
+        "fi-ferries",
+        "ferry-nordic"
       ],
       "country": "FI",
       "timezone": "Europe/Helsinki"
@@ -1895,7 +1903,9 @@
       "feeds": [
         "se-stockholm",
         "se-trains",
-        "se-intercity"
+        "se-intercity",
+        "fi-ferries",
+        "ferry-nordic"
       ],
       "country": "SE",
       "timezone": "Europe/Stockholm"
@@ -1959,7 +1969,9 @@
       "feeds": [
         "se-uppsala",
         "se-trains",
-        "se-intercity"
+        "se-intercity",
+        "fi-ferries",
+        "ferry-nordic"
       ],
       "country": "SE",
       "timezone": "Europe/Stockholm"
@@ -2023,7 +2035,9 @@
       "feeds": [
         "se-vasterbotten",
         "se-trains",
-        "se-intercity"
+        "se-intercity",
+        "fi-ferries",
+        "ferry-nordic"
       ],
       "country": "SE",
       "timezone": "Europe/Stockholm"

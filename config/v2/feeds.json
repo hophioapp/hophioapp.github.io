@@ -992,11 +992,31 @@
       "id": "ferry-tallinn-helsinki",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/ferry-tallinn-helsinki.zip",
       "publisher": "Tallink (booking timetables)",
-      "attribution": "Ferries Tallinn – Helsinki: Tallink timetables",
+      "attribution": "Ferries Tallinn – Helsinki: Tallink, Viking Line and Eckerö Line timetables",
       "maxAgeDays": 2,
       "approximateMegabytes": 0.1,
       "country": "EE",
       "timezone": "Europe/Tallinn"
+    },
+    {
+      "id": "fi-ferries",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-ferries.zip",
+      "publisher": "Fintraffic (CC BY 4.0)",
+      "attribution": "Ferries between Finland, Sweden and Estonia: Fintraffic (CC BY 4.0)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.5,
+      "country": "FI",
+      "timezone": "Europe/Helsinki"
+    },
+    {
+      "id": "ferry-nordic",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/ferry-nordic.zip",
+      "publisher": "Wasaline, Eckerö Linjen, Finnlines (timetables)",
+      "attribution": "Ferries Sweden – Finland: Wasaline, Eckerö Linjen and Finnlines timetables",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.1,
+      "country": "SE",
+      "timezone": "Europe/Stockholm"
     }
   ]
 }
