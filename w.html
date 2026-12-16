@@ -124,7 +124,9 @@
 <script>
   // Visits (GoatCounter, no cookies): the same code as GC in index.html; empty = not counted.
   var GC = "hophio";
-  if (GC) { var sc = document.createElement("script"); sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = "https://" + GC + ".goatcounter.com/count"; document.head.appendChild(sc); }
+  // The link holds the sender's places and times, so count.js (it sends the whole address) is not
+  // used here: only the page's name is counted.
+  if (GC && /github\.io$/.test(location.hostname)) { new Image().src = "https://" + GC + ".goatcounter.com/count?p=" + encodeURIComponent("/w.html") + "&t=" + encodeURIComponent("HOPHIO shared link") + "&rnd=" + Date.now(); }
 </script>
 </body>
 </html>
