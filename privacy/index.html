@@ -24,22 +24,24 @@
     .langs { position:fixed; top:14px; right:14px; display:flex; gap:2px; background:rgba(255,255,255,.85); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
              border:1px solid #d2d2d7; border-radius:999px; padding:3px; z-index:5; }
     .langs a { font:600 13px -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; color:#6e6e73; padding:5px 10px; border-radius:999px; text-decoration:none; }
+    @media (max-width:480px) { .langs a { padding:5px 7px; } main { padding-top:64px; } }
     .langs a.on { background:#1d1d1f; color:#fff; }
     [data-l] { display:none; } [data-l].on { display:block; }
-</style></head><body><nav class="langs"><a href="?lang=et" data-set="et">ET</a><a href="?lang=en" data-set="en">EN</a><a href="?lang=ru" data-set="ru">RU</a></nav><main><div data-l="et"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Privaatsuspoliitika">Privaatsuspoliitika</h1>
-<p><strong>Versioon:</strong> 1.1<br />
-<strong>Uuendatud:</strong> 29. november 2026<br />
-<strong>Kehtib alates:</strong> 29. november 2026</p>
+</style></head><body><nav class="langs"><a href="?lang=et" data-set="et">ET</a><a href="?lang=en" data-set="en">EN</a><a href="?lang=ru" data-set="ru">RU</a><a href="?lang=fi" data-set="fi">FI</a><a href="?lang=sv" data-set="sv">SV</a><a href="?lang=nb" data-set="nb">NO</a></nav><main><div data-l="et"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Privaatsuspoliitika">Privaatsuspoliitika</h1>
+<p><strong>Versioon:</strong> 1.2<br />
+<strong>Uuendatud:</strong> 16. detsember 2026<br />
+<strong>Kehtib alates:</strong> 16. detsember 2026</p>
+<p>Osa sellest kehtib alates rakenduse versioonist 1.2: ainult isikupärastamata reklaam, reklaamikoodi asukohapäringu väljalülitamine ja Apple Mapsi teekondade kustutamine 30 päeva järel. Nende jaoks uuenda HOPHIO, kui versioon 1.2 on saadaval.</p>
 <p>See privaatsuspoliitika selgitab, milliseid andmeid rakendus HOPHIO („HOPHIO“, „meie“) töötleb ja miks.</p>
 <p>Vastutav töötleja: <strong>Sergei Kokota</strong>, Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia.<br />
 Privaatsusküsimused: <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p>
 <h2>1. Lühidalt</h2>
 <ul>
-<li>HOPHIO-l pole kontosid ega HOPHIO servereid.</li>
-<li>Sinu asukoht, salvestatud kohad ja sõidud jäävad sinu iPhone’i. Meie neid ei saa.</li>
-<li>HOPHIO Free näitab pärast esimest kasutuskuud reklaami: Google AdMobi reklaami ja meie enda rakenduste tutvustusi (vt punkt 8). HOPHIO-s pole analüütikateenuseid, me ei müü isikuandmeid ega jälgi sind teistes rakendustes ja veebilehtedel.</li>
-<li>HOPHIO veebileht (hophioapp.github.io) loendab külastusi GoatCounteriga: ilma küpsiste ja isikuandmeteta, ainult leht, viitav sait, brauser, ekraani suurus, riik ja piirkond ning keel, koondarvudena. Rakendus ise sinna midagi ei saada.</li>
-<li>Sõiduplaanide, liikuvate sõidukite ja teekondade näitamiseks üle kogu Eesti laadib HOPHIO alla avalikke andmeid ja küsib avalikelt teenustelt väljumisi peatustest, mida vaatad (vt punkt 4).</li>
+<li>HOPHIO-l pole kontosid.</li>
+<li>Sinu täpset asukohta, salvestatud kohti ja sõite hoitakse sinu iPhone’is, mitte meie juures. Mõne funktsiooni jaoks tuleb küsida teistelt teenustelt, näiteks jalgsi teekonda Apple Mapsilt; Soome, Rootsi ja Norra sõidukid reaalajas tulevad HOPHIO väikese vaheserveri kaudu, mis saab ainult kaardi piirkonna (vt punkt 4).</li>
+<li>HOPHIO Free näitab pärast esimest kasutuskuud reklaami: Google AdMobi reklaami ja meie enda rakenduste tutvustusi (vt punkt 8). HOPHIO-s pole oma analüütikat, me ei müü isikuandmeid ega kasuta seadme reklaamitunnust (IDFA). Google’i reklaamil on oma mõõtmine (vt punkt 8).</li>
+<li>HOPHIO veebileht (hophioapp.github.io) loendab külastusi GoatCounteriga: ilma küpsisteta: leht, viitav sait, brauser, ekraani suurus, riik ja piirkond ning keel, koondarvudena. Jagatud linkide sisu ei loendata. Rakendus ise sinna midagi ei saada.</li>
+<li>Sõiduplaanide, liikuvate sõidukite ja teekondade näitamiseks Eestis, Soomes, Rootsis ja Norras laadib HOPHIO alla avalikke andmeid ja küsib avalikelt teenustelt väljumisi peatustest, mida vaatad (vt punkt 4).</li>
 </ul>
 <h2>2. Mida hoitakse sinu iPhone’is</h2>
 <p>HOPHIO hoiab oma iPhone’i salvestusruumis:</p>
@@ -48,44 +50,47 @@ Privaatsusküsimused: <strong><a href="mailto:soundshare.support@gmail.com">soun
 <li>hiljutisi otsinguid, hiljutisi sõite ja, kui neid kasutad, õpitud harjumusi, näiteks tavalist kõnnitempot;</li>
 <li>seadeid: transpordiliigid, kõnnikiirus, väljumise märguanne, välimus ja keel;</li>
 <li>allalaaditud piirkondade sõiduplaane (avaandmed);</li>
-<li>kõnniteede ja bussiteede kujusid, mille Apple Maps on andnud, et sama teekond ei vajaks uut päringut (kuni 600 kumbagi, vanimad kustutatakse ise; iOS võib need ka ise eemaldada);</li>
+<li>kõnniteede ja bussiteede kujusid, mille Apple Maps on andnud, et sama teekond ei vajaks uut päringut (kuni 30 päeva ja kuni 600 kumbagi, vanimad kustutatakse ise; iOS võib need ka ise eemaldada);</li>
 <li>vidinate näidatava koopiat (salvestatud peatused ja lähimad väljumised), mida näevad ainult HOPHIO enda vidinad;</li>
 <li>kas HOPHIO Plus oli viimati aktiivne, et plaani saaks näidata enne App Store’i vastust;</li>
 <li>HOPHIO esimese avamise kuupäeva, et teada, millal esimene kuu on läbi (vt punkt 8).</li>
 </ul>
 <p>Ajaloo saad kustutada ja kõik selle eemaldada seadetes.</p>
 <h2>3. Asukoht ja liikumine</h2>
-<p>Kui lubad, kasutab HOPHIO asukohta rakenduse avatud olles: et näidata, kus oled, leida lähedalasuvad peatused ja koostada teekondi sinu asukohast. Nupuga „Lähme“ alustatud sõidu ajal kasutab HOPHIO asukohta ka taustal (iOS näitab sinist tähist), et märgata sisenemist ja öelda, millal väljuda; see lõpeb koos sõiduga. Sõidu ajal võib HOPHIO lugeda ka liikumisandureid, et eristada kõndimist sõitmisest. Asukohta ja anduriandmeid kasutatakse sinu iPhone’is ja neid meile ei saadeta. Vidinad asukohta ise ei küsi.</p>
-<p><strong>Häälotsing.</strong> Kui puudutad otsingus mikrofoni, teeb Apple’i kõnetuvastus sinu öeldust teksti, et leida koht või peatus. Mikrofon on sees ainult seni, kuni räägid. Kõne töötleb Apple oma privaatsuspoliitika järgi; meie seda ei saa.</p>
+<p>Kui lubad, kasutab HOPHIO asukohta rakenduse avatud olles: et näidata, kus oled, leida lähedalasuvad peatused ja koostada teekondi sinu asukohast. Nupuga „Lähme“ alustatud sõidu ajal kasutab HOPHIO asukohta ka taustal (iOS näitab sinist tähist), et märgata sisenemist ja öelda, millal väljuda; see lõpeb koos sõiduga. Sõidu ajal võib HOPHIO lugeda ka liikumisandureid, et eristada kõndimist sõitmisest. Sinu täpset asukohta ja anduriandmeid kasutatakse sinu iPhone’is ja neid meile ei saadeta. Kaks päringut sõltuvad sellest, kus oled: jalgsi teekond sinu asukohast saadab oma algus- ja lõpp-punkti Apple Mapsile ning Soome, Rootsi ja Norra sõidukeid reaalajas küsitakse sind ümbritseva kaardi piirkonna, mitte sinu täpse asukoha järgi (vt punkt 4). Vidinad asukohta ise ei küsi.</p>
+<p><strong>Häälotsing.</strong> Kui puudutad otsingus mikrofoni, teeb Apple’i kõnetuvastus sinu öeldust teksti, et leida koht või peatus. Mikrofon on sees ainult seni, kuni räägid. Heli võidakse tuvastamiseks saata Apple’i serveritesse; Apple töötleb seda oma privaatsuspoliitika järgi. Meie seda ei saa ja HOPHIO salvestist ei hoia.</p>
 <h2>4. Teenused, millega HOPHIO suhtleb</h2>
 <ul>
 <li><strong>Tallinna ühistranspordi avaandmed</strong> (transport.tallinn.ee): sõiduplaanid, sõidukite asukohad reaalajas, teated ja väljumiste prognoosid. Peatuse väljumiste saamiseks saadab HOPHIO selle peatuse numbri.</li>
 <li><strong>Ühistranspordiregistri avaandmed</strong> (eu-gtfs.remix.com kaudu): linnade, maakondade, kaugliinide, Elroni rongide ja praamide sõiduplaanid üle Eesti – ainult piirkondade ja transpordiliikide jaoks, mille alla laadid.</li>
+<li><strong>Soome, Rootsi ja Norra sõiduplaanid</strong>: koostatakse igal ööl Fintrafficu, Trafiklabi, Enturi ja teiste avaldajate avaandmetest ning laaditakse alla GitHubist – ainult piirkondade jaoks, mille valid.</li>
+<li><strong>HOPHIO vaheserver sõidukite asukohtade jaoks</strong> (meie jaoks haldab seda Cloudflare): Soome, Rootsi ja Norra sõidukid reaalajas. HOPHIO saadab linna või maakonna nime ja kaardi piirkonna ääred, piirkond on vähemalt umbes kaks kilomeetrit lai. Kaardil ja sõidu ajal järgib piirkond kindlat ruudustikku, mis on kõigile sama; kui avad sõiduki või peatuses liini, on see piirkond selle sõiduki või peatuse ümber. Päringus pole sinu täpset asukohta, nime ega salvestatud kohti. Vaheserver kasutab päringut ainult vastamiseks ja meie kood seda ei salvesta. Cloudflare töötleb vastuse edastamiseks sinu IP-aadressi ja võib töödelda tehnilisi andmeid oma võrgu kaitseks. Päringute logimise oleme seal välja lülitanud, näeme ainult koondarve.</li>
 <li><strong>HOPHIO veebileht</strong> (hophioapp.github.io, GitHub): rakenduse allkirjastatud seaded (sõiduplaanide aadressid, tekstid), FlixBusi rahvusvaheliste liinide sõiduplaanid ja meie rakenduste nimekiri oma reklaami jaoks. Rakendus ainult loeb neid faile, midagi sinna ei saada.</li>
-<li><strong>Apple Maps (MapKit)</strong>: kaart, aadresside ja kohtade otsing, jalgsi teekonnad ning teede kuju bussiliinidel, mille sõiduplaanis teekonna kuju pole (näiteks FlixBus). Otsingusse kirjutatu, jalgsi teekonna algus- ja lõpp-punkt ning sellise bussiliini kahe järjestikuse peatuse asukoht saadetakse Apple’ile ja neid töödeldakse Apple’i privaatsuspoliitika järgi.</li>
+<li><strong>Apple Maps (MapKit)</strong>: kaart, aadresside ja kohtade otsing, jalgsi teekonnad ning teede kuju bussiliinidel, mille sõiduplaanis teekonna kuju pole (näiteks FlixBus). Otsingusse kirjutatu, jalgsi teekonna algus- ja lõpp-punkt (algus võib olla sinu täpne asukoht), kaardil valitud punkt selle aadressi leidmiseks ning sellise bussiliini kahe järjestikuse peatuse asukoht saadetakse Apple’ile ja neid töödeldakse Apple’i privaatsuspoliitika järgi.</li>
 <li><strong>Google Translate</strong>: ainult kui puudutad vedaja teate juures „Tõlgi“ – teate tekst avatakse Google Translate’is.</li>
 </ul>
 <p>Nagu iga internetipäring, näitavad need päringud vastavale teenusele seadme IP-aadressi. HOPHIO ei saada neile sinu nime, kontot ega salvestatud kohti.</p>
 <h2>5. Teavitused ja Live Activity</h2>
 <p>Väljumise märguanne, meeldetuletus sõiduplaanist valitud reisi kohta ning sõit lukustuskuval ja Dynamic Islandis luuakse sinu iPhone’is. Tõuketeavituste serverit pole.</p>
 <h2>6. Jagamine</h2>
-<p>Kui jagad peatust, liini või teekonda, loob HOPHIO lingi ja annab selle iOS-i jagamismenüüle. See läheb ainult sinna, kuhu ise saadad.</p>
+<p>Kui jagad peatust, liini või teekonda, loob HOPHIO lingi ja annab selle iOS-i jagamismenüüle. See läheb ainult sinna, kuhu ise saadad. Link ise sisaldab seda, mida jagad: teekonna puhul algust, sihtkohta ja aega, sõidu puhul liini, peatust, sihtkohta ja saabumisaega. Seda näeb igaüks, kellel link on. Link avab HOPHIO veebilehe, mida majutab GitHub.</p>
 <h2>7. Veaaruanded</h2>
 <p>iOS võib anda HOPHIO-le aruandeid krahhide, hangumiste ja aeglase käivituse kohta (MetricKit). Need sisaldavad tehnilisi andmeid, mitte sinu asukohta ega kohti, ja jäävad sinu iPhone’i. Kui oled lubanud iOS-il jagada analüütikat arendajatega, võib Apple anda meile anonüümseid veaaruandeid App Store Connecti kaudu.</p>
 <h2>8. Reklaam</h2>
 <p>HOPHIO Free näitab kahte liiki reklaami: Google AdMobi reklaami (teenust osutab Google Ireland Limited) ja meie enda teiste rakenduste tutvustusi. Reklaam on üks märgisega „Reklaam” rida peatuse väljumiste tablool või otsingutulemustes. Reklaami ei näidata esimesel kasutuskuul, mitte kunagi kaardil ega sõidu ajal ega HOPHIO Plusis.</p>
 <p><strong>Meie rakendused.</strong> Nimekiri tuleb HOPHIO veebilehelt. Kui puudutad sellist rida, avaneb App Store ja Apple saab teada, et tulid HOPHIO-st (kampaania „hophio“). Me ei saa sinu kohta midagi.</p>
-<p><strong>Google AdMob.</strong> Euroopa Majanduspiirkonnas, Ühendkuningriigis ja Šveitsis küsime enne Google’i nõusolekuvormiga sinu nõusolekut; kui sa ei nõustu, näitab Google piiratud reklaami, mis ei kasuta isikuandmeid reklaami isikupärastamiseks. Oma valikut saad igal ajal muuta: Seaded → Reklaami seaded. HOPHIO ei küsi luba sind jälgida ega kasuta seadme reklaamitunnust (IDFA). Reklaami näitamiseks ja mõõtmiseks võib Google töödelda näiteks sinu IP-aadressi, andmeid seadme ja rakenduse kohta ning seda, kuidas sa reklaamiga suhtled; vaata, kuidas Google neid andmeid kasutab: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Sinu asukohta, salvestatud kohti ja sõite Google’iga kunagi ei jagata.</p>
+<p><strong>Google AdMob.</strong> Euroopa Majanduspiirkonnas, Ühendkuningriigis ja Šveitsis küsime enne Google’i nõusolekuvormiga sinu nõusolekut; sinu valikust sõltuvalt võib Google näidata piiratud reklaami või mitte midagi. Küsime Google’ilt kõikjal ainult isikupärastamata reklaami. Oma valikut saad igal ajal muuta: Seaded → Reklaami seaded. HOPHIO ei küsi luba sind jälgida ega kasuta seadme reklaamitunnust (IDFA). Reklaami näitamiseks ja mõõtmiseks võib Google töödelda näiteks sinu IP-aadressi, andmeid seadme ja rakenduse kohta ning seda, kuidas sa reklaamiga suhtled; vaata, kuidas Google neid andmeid kasutab: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. HOPHIO ei anna Google’ile sinu täpset asukohta, salvestatud kohti ega sõite. Oleme välja lülitanud ka selle, et Google’i reklaamikood küsiks seadmelt ligikaudset asukohta. Google võib ligikaudse asukoha määrata IP-aadressi järgi.</p>
 <h2>9. HOPHIO Plus</h2>
 <p>Oste, pikendusi, tühistamisi, tagasimakseid ja ostude taastamist haldab Apple App Store’i kaudu. Me ei saa sinu makseandmeid. HOPHIO kontrollib sinu iPhone’is, kas sinu Apple’i kontol on aktiivne HOPHIO Plusi tellimus.</p>
 <h2>10. Tugi</h2>
 <p>Kui teatad rakendusest probleemist, saadetakse kiri sinu enda e-posti rakendusest. Selles on sinu kirjutatud teema ja tekst ning HOPHIO versioon, iOS-i versioon ja seadme tüüp, et saaksime vastata. Kasutame seda ainult sulle vastamiseks.</p>
 <h2>11. Säilitamine ja kustutamine</h2>
-<p>Seaded › „Kustuta sõiduajalugu“ eemaldab ajaloo ja õpitud harjumused. Seaded › „Kustuta kõik andmed selles seadmes“ eemaldab ka salvestatud kohad ja sõidud, seaded, allalaaditud sõiduplaanid, vidinate andmed ja kõik ootel meeldetuletused. HOPHIO kustutamine eemaldab kõik selle andmed iPhone’ist.</p>
+<p>Seaded › „Kustuta sõiduajalugu“ eemaldab ajaloo ja õpitud harjumused. Seaded › „Kustuta kõik andmed selles seadmes“ eemaldab ka salvestatud kohad ja sõidud, seaded, allalaaditud sõiduplaanid, vidinate andmed ja kõik ootel meeldetuletused. HOPHIO kustutamine eemaldab kõik selle andmed iPhone’ist. See ei lõpeta App Store’i tellimust ega eemalda juba jagatud linke või meile saadetud kirju.</p>
 <h2>12. Lapsed</h2>
 <p>HOPHIO on mõeldud inimestele, kes vastavad App Store’is näidatud vanusepiirangule ja oma riigi seadustes nõutud alampiirile.</p>
 <h2>13. Sinu õigused</h2>
 <p>Sõltuvalt elukohast (näiteks EL, EMP või Ühendkuningriik) võib sul olla õigus tutvuda isikuandmetega, neid parandada või kustutada, esitada vastuväiteid või piirata nende kasutamist ning esitada kaebus andmekaitseasutusele. Kuna HOPHIO hoiab andmeid sinu iPhone’is, saab enamikku neist toimingutest teha otse rakenduses. Muudes küsimustes kirjuta <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong>.</p>
+<p><strong>Õiguslikud alused ja säilitamine.</strong> Teekonna, otsingu, liikuvate sõidukite ja HOPHIO Plusi andmeid töödeldakse selleks, et anda sulle küsitud teenus. Asukohta, mikrofoni, liikumisandureid ja, kus see on nõutav, Google’i reklaami kasutatakse sinu nõusolekul; selle saad tagasi võtta iOS-i seadetes ja jaotises Reklaami seaded. Veebilehe külastuste loendamine, teenuse töökorras hoidmine ja kirjadele vastamine põhineb meie õigustatud huvil. Sinu kirju hoiame ainult nii kaua, kui on vaja küsimuse lahendamiseks. Apple, Google, Cloudflare ja GitHub võivad andmeid töödelda ka väljaspool Euroopa Majanduspiirkonda, oma tingimustes kirjeldatud kaitsemeetmetega.</p>
 <h2>14. Turvalisus</h2>
 <p>Andmeid hoitakse iOS-i kaitstud rakenduse salvestusruumis. Päringud transporditeenustele ja Apple’ile kasutavad krüpteeritud ühendust, kui teenus seda toetab. Ükski salvestus- ega edastusviis pole täiesti turvaline.</p>
 <h2>15. Muudatused</h2>
@@ -94,19 +99,20 @@ Privaatsusküsimused: <strong><a href="mailto:soundshare.support@gmail.com">soun
 <p><strong>Sergei Kokota</strong><br />
 Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
 <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=et">HOPHIO koduleht</a> · <a data-keep="../terms/" href="../terms/?lang=et">Kasutustingimused</a> · <a data-keep="../support/" href="../support/?lang=et">Tugi</a></p></footer></div><div data-l="en"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Privacy Policy">Privacy Policy</h1>
-<p><strong>Version:</strong> 1.1<br />
-<strong>Last updated:</strong> 29 November 2026<br />
-<strong>Effective date:</strong> 29 November 2026</p>
+<p><strong>Version:</strong> 1.2<br />
+<strong>Last updated:</strong> 16 December 2026<br />
+<strong>Effective date:</strong> 16 December 2026</p>
+<p>Some of this applies from version 1.2 of the app: non-personalised ads only, no location requests by the ad code, and deleting Apple Maps paths after 30 days. For these, update HOPHIO once version 1.2 is available.</p>
 <p>This Privacy Policy explains what information the HOPHIO app (“HOPHIO”, “we”) handles and why.</p>
 <p>Operator (data controller): <strong>Sergei Kokota</strong>, Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia.<br />
 Privacy questions: <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p>
 <h2>1. In short</h2>
 <ul>
-<li>HOPHIO has no accounts and no HOPHIO servers.</li>
-<li>Your location, saved places and trips stay on your iPhone. We never receive them.</li>
-<li>HOPHIO Free shows ads after the first month of use: Google AdMob ads and short notes about our own other apps (see section 8). HOPHIO contains no analytics services, does not sell personal data and does not track you across apps or websites.</li>
-<li>The HOPHIO website (hophioapp.github.io) counts visits with GoatCounter: no cookies and no personal data, only the page, the referring site, the browser, the screen size, the country and region, and the language, in totals. The app itself sends nothing to it.</li>
-<li>To show timetables, live vehicles and routes across Estonia, HOPHIO downloads public data and asks public services for departures at the stops you look at (see section 4).</li>
+<li>HOPHIO has no accounts.</li>
+<li>Your exact location, saved places and trips are kept on your iPhone, not on our side. Some functions need to ask other services, for example Apple Maps for a walking route; live vehicles in Finland, Sweden and Norway come through a small HOPHIO relay, which gets only an area of the map (see section 4).</li>
+<li>HOPHIO Free shows ads after the first month of use: Google AdMob ads and short notes about our own other apps (see section 8). HOPHIO has no analytics of its own, does not sell personal data and does not use the advertising identifier (IDFA). Google’s ads have their own measurement (see section 8).</li>
+<li>The HOPHIO website (hophioapp.github.io) counts visits with GoatCounter: no cookies; the page, the referring site, the browser, the screen size, the country and region, and the language, in totals. The contents of shared links are not counted. The app itself sends nothing to it.</li>
+<li>To show timetables, live vehicles and routes in Estonia, Finland, Sweden and Norway, HOPHIO downloads public data and asks public services for departures at the stops you look at (see section 4).</li>
 </ul>
 <h2>2. Information stored on your iPhone</h2>
 <p>HOPHIO keeps the following in its own storage on your iPhone:</p>
@@ -115,44 +121,47 @@ Privacy questions: <strong><a href="mailto:soundshare.support@gmail.com">soundsh
 <li>recent searches, recent trips and, if you use them, learned habits such as your usual walking pace;</li>
 <li>settings such as transport kinds, walking speed, exit alert, appearance and language;</li>
 <li>the timetables of the areas you downloaded (public data);</li>
-<li>the shapes of walking paths and of roads that Apple Maps returned, so the same way needs no new request (up to 600 of each, the oldest go by themselves; iOS may also clear them);</li>
+<li>the shapes of walking paths and of roads that Apple Maps returned, so the same way needs no new request (for up to 30 days, up to 600 of each, the oldest go by themselves; iOS may also clear them);</li>
 <li>a copy of what the widgets show (your saved stops and their next departures), shared only with HOPHIO’s own widgets;</li>
 <li>whether HOPHIO Plus was last confirmed as active, so the app can show your plan before the App Store answers;</li>
 <li>the date you first opened HOPHIO, used to decide when the first month is over (see section 8).</li>
 </ul>
 <p>You can clear the history and delete all of this in Settings.</p>
 <h2>3. Location and motion</h2>
-<p>If you allow it, HOPHIO uses your location while the app is open to show where you are, find stops near you and plan routes from where you stand. During a trip you started with Go, HOPHIO keeps using location in the background (iOS shows the blue indicator) to notice when you board and when to get off; this stops when the trip ends. During a trip HOPHIO may also read the motion sensors to tell walking from riding. Location and motion readings are used on your iPhone and are not sent to us. The widgets do not ask for your location themselves.</p>
-<p><strong>Voice search.</strong> When you tap the microphone in the search, Apple’s speech recognition turns what you say into text to find the place or stop. The microphone is on only while you speak. Apple handles the speech under its own privacy policy; we never receive it.</p>
+<p>If you allow it, HOPHIO uses your location while the app is open to show where you are, find stops near you and plan routes from where you stand. During a trip you started with Go, HOPHIO keeps using location in the background (iOS shows the blue indicator) to notice when you board and when to get off; this stops when the trip ends. During a trip HOPHIO may also read the motion sensors to tell walking from riding. Your exact location and the motion readings are used on your iPhone and are not sent to us. Two requests depend on where you are: a walking route from where you stand sends its start and end to Apple Maps, and live vehicles in Finland, Sweden and Norway are asked for an area of the map around you, not for your exact position (see section 4). The widgets do not ask for your location themselves.</p>
+<p><strong>Voice search.</strong> When you tap the microphone in the search, Apple’s speech recognition turns what you say into text to find the place or stop. The microphone is on only while you speak. The sound may be sent to Apple’s servers to be recognised; Apple handles it under its own privacy policy. We never receive it and HOPHIO does not save the recording.</p>
 <h2>4. Services HOPHIO talks to</h2>
 <ul>
 <li><strong>Tallinn public transport open data</strong> (transport.tallinn.ee): timetables, live vehicle positions, notices and departure predictions. To get departures for a stop, HOPHIO sends that stop’s number.</li>
 <li><strong>Estonian public transport register open data</strong> (via eu-gtfs.remix.com): timetables of city, county and intercity buses, Elron trains and ferries across Estonia – only for the areas and kinds of transport you download.</li>
+<li><strong>Timetables of Finland, Sweden and Norway</strong>: prepared every night from the open data of Fintraffic, Trafiklab, Entur and other publishers, and downloaded from GitHub – only for the areas you choose.</li>
+<li><strong>HOPHIO live vehicle relay</strong> (run for us by Cloudflare): live vehicles in Finland, Sweden and Norway. HOPHIO sends the name of the city or county and the edges of an area of the map, at least about two kilometres across. On the map and during a trip the area follows a fixed grid that is the same for everyone; when you open a vehicle, or a line at a stop, it is the area around that vehicle or stop. The request does not contain your exact position, name or saved places. The relay uses it only to answer, and our code does not save it. Cloudflare processes your IP address to deliver the answer and may process technical data to protect its network. We have turned off request logs there and see only totals.</li>
 <li><strong>The HOPHIO website</strong> (hophioapp.github.io, on GitHub): the app’s signed settings (timetable addresses, texts), the timetables of FlixBus international coaches and the list of our apps for our own ads. The app only reads these files and sends nothing there.</li>
-<li><strong>Apple Maps (MapKit)</strong>: the map, address and place search, walking directions, and the road between stops for bus lines whose timetable has no route shape (for example FlixBus). What you type in search, the start and end of a walk, and the positions of two consecutive stops of such a bus line are sent to Apple and handled under Apple’s privacy policy.</li>
+<li><strong>Apple Maps (MapKit)</strong>: the map, address and place search, walking directions, and the road between stops for bus lines whose timetable has no route shape (for example FlixBus). What you type in search, the start and end of a walk (the start may be your exact position), a point you pick on the map to get its address, and the positions of two consecutive stops of such a bus line are sent to Apple and handled under Apple’s privacy policy.</li>
 <li><strong>Google Translate</strong>: only when you tap “Translate” on an operator’s notice – the notice text opens in Google Translate.</li>
 </ul>
 <p>Like any internet request, these requests show the responding service your device’s IP address. HOPHIO does not send them your name, an account or your saved places.</p>
 <h2>5. Notifications and Live Activities</h2>
 <p>The exit alert, the reminder for a run you picked from the timetable, and your trip on the Lock Screen and in the Dynamic Island are created on your iPhone. There is no push notification server.</p>
 <h2>6. Sharing</h2>
-<p>When you share a stop, a line or a route, HOPHIO creates a link and passes it to the iOS share sheet. It goes only where you choose to send it.</p>
+<p>When you share a stop, a line or a route, HOPHIO creates a link and passes it to the iOS share sheet. It goes only where you choose to send it. The link itself contains what you share: for a route the start, the destination and the time, for a ride the line, the stop, the destination and the arrival time. Anyone who has the link can see this. The link opens a page of the HOPHIO website, which is hosted by GitHub.</p>
 <h2>7. Crash reports</h2>
 <p>iOS may give HOPHIO reports about crashes, hangs and slow launches (MetricKit). They contain technical data, not your location or places, and stay on your iPhone. If you allowed iOS to share analytics with app developers, Apple may also give us anonymous crash reports through App Store Connect.</p>
 <h2>8. Advertising</h2>
 <p>HOPHIO Free shows two kinds of ads: Google AdMob ads (provided by Google Ireland Limited) and short notes about our own other apps. An ad is one row marked “Ad” on a stop’s departure board or in search results. Ads never show in the first month of use, never on the map or during a trip, and never in HOPHIO Plus.</p>
 <p><strong>Our apps.</strong> The list comes from the HOPHIO website. When you tap such a row, the App Store opens and Apple learns that you came from HOPHIO (campaign “hophio”). We receive nothing about you.</p>
-<p><strong>Google AdMob.</strong> In the European Economic Area, the UK and Switzerland we first ask for your consent with Google’s consent form; if you don’t consent, Google shows limited ads that don’t use personal data to personalise ads. You can change your choice any time: Settings → Ad settings. HOPHIO does not ask for permission to track you and does not use the device’s advertising identifier (IDFA). To show and measure ads, Google may process, for example, your IP address, information about the device and the app, and how you interact with ads; how Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Your location, saved places and trips are never shared with Google.</p>
+<p><strong>Google AdMob.</strong> In the European Economic Area, the UK and Switzerland we first ask for your consent with Google’s consent form; depending on your choice, Google may show limited ads or none. Everywhere we ask Google only for non-personalised ads. You can change your choice any time: Settings → Ad settings. HOPHIO does not ask for permission to track you and does not use the device’s advertising identifier (IDFA). To show and measure ads, Google may process, for example, your IP address, information about the device and the app, and how you interact with ads; how Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. HOPHIO does not give Google your exact location, saved places or trips. We have also turned off the collection of approximate location from your device by Google’s ad code. Google may still work out your approximate location from the IP address.</p>
 <h2>9. HOPHIO Plus</h2>
 <p>Purchases, renewals, cancellations, refunds and Restore Purchases are handled by Apple through the App Store. We do not receive your payment details. HOPHIO checks on your iPhone whether your Apple Account has an active HOPHIO Plus subscription.</p>
 <h2>10. Contacting support</h2>
 <p>If you report a problem from the app, your message is sent from your own email app. It includes the subject and text you wrote, and the HOPHIO version, iOS version and device type to help us answer. We use this only to reply to you.</p>
 <h2>11. Keeping and deleting information</h2>
-<p>Settings › “Clear trip history” removes the history and learned habits. Settings › “Delete all data on this device” also removes your saved places and rides, settings, downloaded timetables, the widgets’ data and every pending reminder. Deleting HOPHIO removes all its data from your iPhone.</p>
+<p>Settings › “Clear trip history” removes the history and learned habits. Settings › “Delete all data on this device” also removes your saved places and rides, settings, downloaded timetables, the widgets’ data and every pending reminder. Deleting HOPHIO removes all its data from your iPhone. This does not cancel an App Store subscription, and it does not remove links you already shared or messages you sent us.</p>
 <h2>12. Children</h2>
 <p>HOPHIO is intended for people who meet the age rating shown for HOPHIO on the App Store and the minimum age required by the laws of their country.</p>
 <h2>13. Your rights</h2>
 <p>Depending on where you live (for example in the EU, EEA or UK), you may have the right to access, correct or delete personal data, to object to or restrict its use, and to complain to a data protection authority. Because HOPHIO keeps information on your iPhone, most of these actions are available directly in the app. For anything else, write to <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong>.</p>
+<p><strong>Legal grounds and how long.</strong> Data for routes, search, live vehicles and HOPHIO Plus is handled to give you the service you ask for. Location, the microphone, motion sensors and, where required, Google’s ads are used with your consent; you can withdraw it in the iOS Settings and under Ad settings. Counting website visits, keeping the service working and answering messages rest on our legitimate interest. We keep your messages only as long as needed to settle the question. Apple, Google, Cloudflare and GitHub may also process data outside the European Economic Area, with the safeguards described in their terms.</p>
 <h2>14. Security</h2>
 <p>Information is kept in app storage protected by iOS. Requests to the public transport services and Apple use encrypted connections where the service supports them. No method of storage or transmission is completely secure.</p>
 <h2>15. Changes</h2>
@@ -161,19 +170,20 @@ Privacy questions: <strong><a href="mailto:soundshare.support@gmail.com">soundsh
 <p><strong>Sergei Kokota</strong><br />
 Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
 <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=en">HOPHIO website</a> · <a data-keep="../terms/" href="../terms/?lang=en">Terms of Use</a> · <a data-keep="../support/" href="../support/?lang=en">Support</a></p></footer></div><div data-l="ru"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Политика конфиденциальности">Политика конфиденциальности</h1>
-<p><strong>Версия:</strong> 1.1<br />
-<strong>Обновлено:</strong> 29 ноября 2026<br />
-<strong>Вступает в силу:</strong> 29 ноября 2026</p>
+<p><strong>Версия:</strong> 1.2<br />
+<strong>Обновлено:</strong> 16 декабря 2026<br />
+<strong>Вступает в силу:</strong> 16 декабря 2026</p>
+<p>Часть этого действует с версии приложения 1.2: только неперсонализированная реклама, отключённый запрос места рекламным кодом и удаление путей Apple Maps через 30 дней. Для этого обновите HOPHIO, когда версия 1.2 станет доступна.</p>
 <p>Эта политика объясняет, какую информацию обрабатывает приложение HOPHIO («HOPHIO», «мы») и зачем.</p>
 <p>Оператор (контролёр данных): <strong>Sergei Kokota</strong>, Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia.<br />
 Вопросы о конфиденциальности: <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p>
 <h2>1. Коротко</h2>
 <ul>
-<li>В HOPHIO нет аккаунтов и нет серверов HOPHIO.</li>
-<li>Ваша геопозиция, сохранённые места и поездки остаются на вашем iPhone. Мы их не получаем.</li>
-<li>HOPHIO Free после первого месяца использования показывает рекламу: рекламу Google AdMob и короткие рассказы о других наших приложениях (см. раздел 8). В HOPHIO нет сервисов аналитики, мы не продаём персональные данные и не отслеживаем вас в других приложениях и на сайтах.</li>
-<li>Сайт HOPHIO (hophioapp.github.io) считает посещения через GoatCounter: без cookies и без персональных данных, только страница, сайт-источник, браузер, размер экрана, страна и регион, язык, в общих числах. Само приложение туда ничего не отправляет.</li>
-<li>Чтобы показывать расписания, транспорт онлайн и маршруты по всей Эстонии, HOPHIO скачивает открытые данные и запрашивает у публичных сервисов отправления с остановок, которые вы смотрите (см. раздел 4).</li>
+<li>В HOPHIO нет аккаунтов.</li>
+<li>Ваше точное местоположение, сохранённые места и поездки хранятся на вашем iPhone, а не у нас. Некоторым функциям нужно обращаться к другим сервисам, например к Apple Maps за пешим маршрутом; транспорт онлайн в Финляндии, Швеции и Норвегии приходит через небольшой сервер HOPHIO, который получает только область карты (см. раздел 4).</li>
+<li>HOPHIO Free после первого месяца использования показывает рекламу: рекламу Google AdMob и короткие рассказы о других наших приложениях (см. раздел 8). В HOPHIO нет своей аналитики, мы не продаём персональные данные и не используем рекламный идентификатор (IDFA). У рекламы Google есть своё измерение (см. раздел 8).</li>
+<li>Сайт HOPHIO (hophioapp.github.io) считает посещения через GoatCounter: без cookies: страница, сайт-источник, браузер, размер экрана, страна и регион, язык, в общих числах. Содержимое ссылок, которыми делятся, не считается. Само приложение туда ничего не отправляет.</li>
+<li>Чтобы показывать расписания, транспорт онлайн и маршруты в Эстонии, Финляндии, Швеции и Норвегии, HOPHIO скачивает открытые данные и запрашивает у публичных сервисов отправления с остановок, которые вы смотрите (см. раздел 4).</li>
 </ul>
 <h2>2. Что хранится на вашем iPhone</h2>
 <p>HOPHIO хранит в собственном хранилище на iPhone:</p>
@@ -182,44 +192,47 @@ Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
 <li>недавние поиски, недавние поездки и, если вы ими пользуетесь, выученные привычки, например ваш обычный темп ходьбы;</li>
 <li>настройки: виды транспорта, скорость ходьбы, сигнал выхода, оформление и язык;</li>
 <li>расписания скачанных областей (открытые данные);</li>
-<li>форму пеших путей и дорог, которую вернули Apple Maps, чтобы для того же пути не делать новый запрос (до 600 каждых, самые старые удаляются сами; iOS тоже может их очистить);</li>
+<li>форму пеших путей и дорог, которую вернули Apple Maps, чтобы для того же пути не делать новый запрос (до 30 дней и до 600 каждых, самые старые удаляются сами; iOS тоже может их очистить);</li>
 <li>копию того, что показывают виджеты (ваши сохранённые остановки и ближайшие отправления), доступную только виджетам самого HOPHIO;</li>
 <li>было ли в последний раз подтверждено, что HOPHIO Plus активен, чтобы показать ваш план до ответа App Store;</li>
 <li>дату первого запуска HOPHIO, чтобы понять, когда закончился первый месяц (см. раздел 8).</li>
 </ul>
 <p>Историю можно очистить, а всё это удалить в Настройках.</p>
 <h2>3. Геопозиция и движение</h2>
-<p>Если вы разрешите, HOPHIO использует геопозицию, пока приложение открыто: чтобы показать, где вы, найти остановки рядом и строить маршруты от того места, где вы стоите. Во время поездки, начатой кнопкой «Поехали», HOPHIO продолжает использовать геопозицию в фоне (iOS показывает синий индикатор), чтобы заметить посадку и подсказать, когда выходить; это прекращается, когда поездка заканчивается. Во время поездки HOPHIO может также читать датчики движения, чтобы отличить ходьбу от езды. Геопозиция и показания датчиков используются на вашем iPhone и нам не передаются. Виджеты сами геопозицию не запрашивают.</p>
-<p><strong>Голосовой поиск.</strong> Когда вы нажимаете микрофон в поиске, распознавание речи Apple превращает сказанное в текст, чтобы найти место или остановку. Микрофон включён только, пока вы говорите. Речь обрабатывает Apple по своей политике конфиденциальности; мы её не получаем.</p>
+<p>Если вы разрешите, HOPHIO использует геопозицию, пока приложение открыто: чтобы показать, где вы, найти остановки рядом и строить маршруты от того места, где вы стоите. Во время поездки, начатой кнопкой «Поехали», HOPHIO продолжает использовать геопозицию в фоне (iOS показывает синий индикатор), чтобы заметить посадку и подсказать, когда выходить; это прекращается, когда поездка заканчивается. Во время поездки HOPHIO может также читать датчики движения, чтобы отличить ходьбу от езды. Точное местоположение и показания датчиков используются на вашем iPhone и нам не передаются. От того, где вы находитесь, зависят два запроса: пеший маршрут от вас передаёт свои начало и конец в Apple Maps, а транспорт онлайн в Финляндии, Швеции и Норвегии запрашивается для области карты вокруг вас, а не для вашего точного места (см. раздел 4). Виджеты сами геопозицию не запрашивают.</p>
+<p><strong>Голосовой поиск.</strong> Когда вы нажимаете микрофон в поиске, распознавание речи Apple превращает сказанное в текст, чтобы найти место или остановку. Микрофон включён только, пока вы говорите. Звук может отправляться для распознавания на серверы Apple; Apple обрабатывает его по своей политике конфиденциальности. Мы его не получаем, и HOPHIO не сохраняет запись.</p>
 <h2>4. С какими сервисами связывается HOPHIO</h2>
 <ul>
 <li><strong>Открытые данные транспорта Таллина</strong> (transport.tallinn.ee): расписания, положение транспорта онлайн, объявления и прогноз отправлений. Чтобы получить отправления с остановки, HOPHIO отправляет номер этой остановки.</li>
 <li><strong>Открытые данные Регистра общественного транспорта Эстонии</strong> (через eu-gtfs.remix.com): расписания городских, уездных и междугородних автобусов, поездов Elron и паромов по всей Эстонии – только для областей и видов транспорта, которые вы скачали.</li>
+<li><strong>Расписания Финляндии, Швеции и Норвегии</strong>: готовятся каждую ночь из открытых данных Fintraffic, Trafiklab, Entur и других издателей и скачиваются с GitHub – только для областей, которые вы выбрали.</li>
+<li><strong>Сервер HOPHIO для транспорта онлайн</strong> (работает на Cloudflare): транспорт онлайн в Финляндии, Швеции и Норвегии. HOPHIO отправляет название города или области и границы участка карты шириной не меньше примерно двух километров. На карте и во время поездки участок берётся по постоянной сетке, одинаковой для всех; когда вы открываете транспорт или линию на остановке, это участок вокруг этого транспорта или остановки. В запросе нет вашего точного места, имени и сохранённых мест. Сервер использует запрос только для ответа, и наш код его не сохраняет. Cloudflare обрабатывает ваш IP-адрес, чтобы доставить ответ, и может обрабатывать технические данные для защиты своей сети. Журнал запросов мы там отключили и видим только общие числа.</li>
 <li><strong>Сайт HOPHIO</strong> (hophioapp.github.io, на GitHub): подписанные настройки приложения (адреса расписаний, тексты), расписания международных автобусов FlixBus и список наших приложений для собственной рекламы. Приложение только читает эти файлы и ничего туда не отправляет.</li>
-<li><strong>Apple Maps (MapKit)</strong>: карта, поиск адресов и мест, пешие маршруты и дорога между остановками для автобусов, у которых в расписании нет формы маршрута (например, FlixBus). То, что вы вводите в поиске, начальная и конечная точки пешего маршрута и положение двух соседних остановок такого автобуса отправляются в Apple и обрабатываются по политике конфиденциальности Apple.</li>
+<li><strong>Apple Maps (MapKit)</strong>: карта, поиск адресов и мест, пешие маршруты и дорога между остановками для автобусов, у которых в расписании нет формы маршрута (например, FlixBus). То, что вы вводите в поиске, начальная и конечная точки пешего маршрута (начало может быть вашим точным местом), точка, выбранная на карте, чтобы узнать её адрес, и положение двух соседних остановок такого автобуса отправляются в Apple и обрабатываются по политике конфиденциальности Apple.</li>
 <li><strong>Google Translate</strong>: только если вы нажмёте «Перевести» у объявления перевозчика – текст объявления откроется в Google Translate.</li>
 </ul>
 <p>Как любой запрос в интернете, эти запросы сообщают отвечающему сервису IP-адрес устройства. HOPHIO не передаёт им ваше имя, аккаунт или сохранённые места.</p>
 <h2>5. Уведомления и Live Activity</h2>
 <p>Сигнал выхода, напоминание о рейсе, выбранном в расписании, и поездка на экране блокировки и в Dynamic Island создаются на вашем iPhone. Сервера push-уведомлений нет.</p>
 <h2>6. Поделиться</h2>
-<p>Когда вы делитесь остановкой, линией или маршрутом, HOPHIO создаёт ссылку и передаёт её в системное меню «Поделиться». Она уходит только туда, куда вы сами её отправите.</p>
+<p>Когда вы делитесь остановкой, линией или маршрутом, HOPHIO создаёт ссылку и передаёт её в системное меню «Поделиться». Она уходит только туда, куда вы сами её отправите. В самой ссылке есть то, чем вы делитесь: для маршрута начало, место назначения и время, для поездки линия, остановка, место назначения и время прибытия. Это увидит каждый, у кого есть ссылка. Ссылка открывает страницу сайта HOPHIO, который размещён на GitHub.</p>
 <h2>7. Отчёты о сбоях</h2>
 <p>iOS может передавать HOPHIO отчёты о сбоях, зависаниях и медленном запуске (MetricKit). В них технические данные, без вашей геопозиции и мест, и они остаются на iPhone. Если вы разрешили iOS делиться аналитикой с разработчиками, Apple может также передавать нам анонимные отчёты о сбоях через App Store Connect.</p>
 <h2>8. Реклама</h2>
 <p>HOPHIO Free показывает рекламу двух видов: рекламу Google AdMob (сервис Google Ireland Limited) и короткие рассказы о других наших приложениях. Реклама: одна строка с пометкой «Реклама» на табло отправлений остановки или в результатах поиска. Рекламы нет в первый месяц использования, никогда нет на карте и во время поездки и никогда нет в HOPHIO Plus.</p>
 <p><strong>Наши приложения.</strong> Список берётся с сайта HOPHIO. Если вы нажмёте на такую строку, откроется App Store, и Apple узнает, что вы пришли из HOPHIO (кампания «hophio»). Мы о вас ничего не получаем.</p>
-<p><strong>Google AdMob.</strong> В Европейской экономической зоне, Великобритании и Швейцарии мы сначала спрашиваем ваше согласие через форму согласия Google; если вы не согласны, Google показывает ограниченную рекламу, которая не использует персональные данные для персонализации. Изменить выбор можно в любое время: Настройки → Настройки рекламы. HOPHIO не запрашивает разрешение на отслеживание и не использует рекламный идентификатор устройства (IDFA). Чтобы показывать и измерять рекламу, Google может обрабатывать, например, ваш IP-адрес, сведения об устройстве и приложении и о том, как вы взаимодействуете с рекламой; как Google использует эти данные: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Ваше местоположение, сохранённые места и поездки никогда не передаются Google.</p>
+<p><strong>Google AdMob.</strong> В Европейской экономической зоне, Великобритании и Швейцарии мы сначала спрашиваем ваше согласие через форму согласия Google; в зависимости от вашего выбора Google может показать ограниченную рекламу или не показать никакой. Везде мы запрашиваем у Google только неперсонализированную рекламу. Изменить выбор можно в любое время: Настройки → Настройки рекламы. HOPHIO не запрашивает разрешение на отслеживание и не использует рекламный идентификатор устройства (IDFA). Чтобы показывать и измерять рекламу, Google может обрабатывать, например, ваш IP-адрес, сведения об устройстве и приложении и о том, как вы взаимодействуете с рекламой; как Google использует эти данные: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. HOPHIO не передаёт Google ваше точное местоположение, сохранённые места и поездки. Мы также отключили получение примерного места с устройства рекламным кодом Google. По IP-адресу Google всё же может определить примерное место.</p>
 <h2>9. HOPHIO Plus</h2>
 <p>Покупки, продления, отмены, возвраты и восстановление покупок обрабатывает Apple через App Store. Мы не получаем ваши платёжные данные. HOPHIO проверяет на вашем iPhone, есть ли у вашего Apple Account активная подписка HOPHIO Plus.</p>
 <h2>10. Обращение в поддержку</h2>
 <p>Если вы сообщаете о проблеме из приложения, письмо отправляется из вашей почтовой программы. В нём тема и текст, которые вы написали, а также версия HOPHIO, версия iOS и тип устройства, чтобы нам было проще ответить. Мы используем это только для ответа вам.</p>
 <h2>11. Хранение и удаление</h2>
-<p>Настройки › «Очистить историю поездок» удаляет историю и выученные привычки. Настройки › «Удалить все данные на устройстве» удаляет также сохранённые места и поездки, настройки, скачанные расписания, данные виджетов и все ожидающие напоминания. Удаление HOPHIO удаляет все его данные с iPhone.</p>
+<p>Настройки › «Очистить историю поездок» удаляет историю и выученные привычки. Настройки › «Удалить все данные на устройстве» удаляет также сохранённые места и поездки, настройки, скачанные расписания, данные виджетов и все ожидающие напоминания. Удаление HOPHIO удаляет все его данные с iPhone. Подписка в App Store при этом не отменяется, а уже отправленные ссылки и письма нам не удаляются.</p>
 <h2>12. Дети</h2>
 <p>HOPHIO предназначен для людей, которые соответствуют возрастному рейтингу HOPHIO в App Store и минимальному возрасту, установленному законами их страны.</p>
 <h2>13. Ваши права</h2>
 <p>В зависимости от места жительства (например, в ЕС, ЕЭЗ или Великобритании) у вас может быть право на доступ к персональным данным, их исправление или удаление, возражение против их использования или его ограничение, а также право подать жалобу в орган по защите данных. Так как HOPHIO хранит информацию на вашем iPhone, большинство этих действий доступны прямо в приложении. По остальным вопросам пишите на <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong>.</p>
+<p><strong>Правовые основания и сроки.</strong> Данные для маршрутов, поиска, транспорта онлайн и HOPHIO Plus обрабатываются, чтобы предоставить то, о чём вы просите. Геопозиция, микрофон, датчики движения и, где это требуется, реклама Google используются с вашего согласия; отозвать его можно в настройках iOS и в разделе «Настройки рекламы». Подсчёт посещений сайта, поддержание работы сервиса и ответы на письма основаны на нашем законном интересе. Письма мы храним только столько, сколько нужно, чтобы решить вопрос. Apple, Google, Cloudflare и GitHub могут обрабатывать данные и за пределами Европейской экономической зоны, с мерами защиты, описанными в их условиях.</p>
 <h2>14. Безопасность</h2>
 <p>Информация хранится в защищённом iOS хранилище приложения. Запросы к сервисам транспорта и Apple используют зашифрованные соединения, если сервис их поддерживает. Ни один способ хранения или передачи не защищён полностью.</p>
 <h2>15. Изменения</h2>
@@ -227,10 +240,223 @@ Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
 <h2>16. Контакты</h2>
 <p><strong>Sergei Kokota</strong><br />
 Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
-<strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=ru">Сайт HOPHIO</a> · <a data-keep="../terms/" href="../terms/?lang=ru">Условия использования</a> · <a data-keep="../support/" href="../support/?lang=ru">Поддержка</a></p></footer></div></main><script>
+<strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=ru">Сайт HOPHIO</a> · <a data-keep="../terms/" href="../terms/?lang=ru">Условия использования</a> · <a data-keep="../support/" href="../support/?lang=ru">Поддержка</a></p></footer></div><div data-l="fi"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Tietosuojakäytäntö">Tietosuojakäytäntö</h1>
+<p><strong>Versio:</strong> 1.2<br />
+<strong>Päivitetty:</strong> 16. joulukuuta 2026<br />
+<strong>Voimassa alkaen:</strong> 16. joulukuuta 2026</p>
+<p>Osa tästä koskee sovelluksen versiota 1.2 ja uudempia: vain personoimattomat mainokset, mainoskoodin sijaintikyselyn poistaminen käytöstä ja Apple Mapsin reittien poistaminen 30 päivän jälkeen. Päivitä HOPHIO, kun versio 1.2 on saatavilla.</p>
+<p>Tämä tietosuojakäytäntö kertoo, mitä tietoja HOPHIO-sovellus (”HOPHIO”, ”me”) käsittelee ja miksi.</p>
+<p>Rekisterinpitäjä: <strong>Sergei Kokota</strong>, Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia.<br />
+Tietosuojaa koskevat kysymykset: <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p>
+<h2>1. Lyhyesti</h2>
+<ul>
+<li>HOPHIOssa ei ole käyttäjätilejä.</li>
+<li>Tarkka sijaintisi, tallennetut paikkasi ja matkasi säilytetään iPhonessasi, ei meillä. Jotkin toiminnot kysyvät tietoja muilta palveluilta, esimerkiksi kävelyreitin Apple Mapsilta. Suomen, Ruotsin ja Norjan ajoneuvojen reaaliaikaiset sijainnit tulevat HOPHIOn pienen välityspalvelimen kautta, joka saa vain kartan alueen (katso kohta 4).</li>
+<li>HOPHIO Free näyttää mainoksia ensimmäisen käyttökuukauden jälkeen: Google AdMobin mainoksia ja lyhyitä esittelyjä omista muista sovelluksistamme (katso kohta 8). HOPHIOssa ei ole omaa analytiikkaa, emme myy henkilötietoja emmekä käytä mainostunnistetta (IDFA). Googlen mainoksilla on oma mittauksensa (katso kohta 8).</li>
+<li>HOPHIOn verkkosivusto (hophioapp.github.io) laskee käynnit GoatCounterilla ilman evästeitä: sivu, viittaava sivusto, selain, näytön koko, maa ja alue sekä kieli, yhteismäärinä. Jaettujen linkkien sisältöä ei lasketa. Sovellus itse ei lähetä sinne mitään.</li>
+<li>Näyttääkseen aikataulut, ajoneuvojen reaaliaikaiset sijainnit ja reitit Virossa, Suomessa, Ruotsissa ja Norjassa HOPHIO lataa julkisia tietoja ja kysyy julkisilta palveluilta lähtöjä katsomiltasi pysäkeiltä (katso kohta 4).</li>
+</ul>
+<h2>2. iPhoneen tallennettavat tiedot</h2>
+<p>HOPHIO säilyttää omassa tallennustilassaan iPhonessasi:</p>
+<ul>
+<li>tallennetut paikat (esimerkiksi Koti ja Työ) nimineen, kuvakkeineen ja väreineen sekä tallennetut matkasi;</li>
+<li>viimeisimmät haut, viimeisimmät matkat ja, jos käytät niitä, opitut tavat, kuten tavallisen kävelyvauhtisi;</li>
+<li>asetukset, kuten liikennevälineet, kävelynopeuden, poistumismuistutuksen, ulkoasun ja kielen;</li>
+<li>lataamiesi alueiden aikataulut (avointa dataa);</li>
+<li>Apple Mapsin palauttamat kävelyreittien ja teiden muodot, jotta sama reitti ei vaadi uutta pyyntöä (enintään 30 päivää ja 600 kumpaakin, vanhimmat poistuvat itsestään; myös iOS voi poistaa ne);</li>
+<li>kopion widgetien näyttämistä tiedoista (tallennetut pysäkkisi ja niiden seuraavat lähdöt), joka jaetaan vain HOPHIOn omille widgeteille;</li>
+<li>tiedon siitä, oliko HOPHIO Plus viimeksi voimassa, jotta tilauksesi voidaan näyttää ennen App Storen vastausta;</li>
+<li>päivän, jona avasit HOPHIOn ensimmäisen kerran, jotta tiedetään, milloin ensimmäinen kuukausi on ohi (katso kohta 8).</li>
+</ul>
+<p>Voit tyhjentää historian ja poistaa kaikki nämä tiedot asetuksissa.</p>
+<h2>3. Sijainti ja liike</h2>
+<p>Jos annat luvan, HOPHIO käyttää sijaintiasi sovelluksen ollessa auki näyttääkseen, missä olet, löytääkseen lähellä olevat pysäkit ja suunnitellakseen reittejä sijainnistasi. Aloita-painikkeella aloitetun matkan aikana HOPHIO käyttää sijaintia myös taustalla (iOS näyttää sinisen merkin) huomatakseen, milloin nouset kyytiin ja milloin sinun on jäätävä pois. Tämä päättyy matkan päättyessä. Matkan aikana HOPHIO voi lukea myös liiketunnistimia erottaakseen kävelyn kyydissä olosta. Tarkkaa sijaintiasi ja tunnistimien tietoja käytetään iPhonessasi, eikä niitä lähetetä meille. Kaksi pyyntöä riippuu siitä, missä olet: kävelyreitti sijainnistasi lähettää alku- ja loppupisteensä Apple Mapsille, ja Suomen, Ruotsin ja Norjan ajoneuvojen reaaliaikaisia sijainteja kysytään ympärilläsi olevalta kartan alueelta, ei tarkan sijaintisi perusteella (katso kohta 4). Widgetit eivät itse kysy sijaintiasi.</p>
+<p><strong>Puhehaku.</strong> Kun napautat haussa mikrofonia, Applen puheentunnistus muuttaa puheesi tekstiksi paikan tai pysäkin löytämiseksi. Mikrofoni on päällä vain puhuessasi. Ääni voidaan lähettää tunnistettavaksi Applen palvelimille, ja Apple käsittelee sitä oman tietosuojakäytäntönsä mukaisesti. Me emme saa sitä, eikä HOPHIO tallenna äänitettä.</p>
+<h2>4. Palvelut, joihin HOPHIO on yhteydessä</h2>
+<ul>
+<li><strong>Tallinnan joukkoliikenteen avoin data</strong> (transport.tallinn.ee): aikataulut, ajoneuvojen reaaliaikaiset sijainnit, tiedotteet ja lähtöennusteet. Pysäkin lähtöjen hakemiseksi HOPHIO lähettää kyseisen pysäkin numeron.</li>
+<li><strong>Viron joukkoliikennerekisterin avoin data</strong> (eu-gtfs.remix.com-palvelun kautta): kaupunki-, maakunta- ja kaukobussien, Elronin junien ja lauttojen aikataulut koko Virossa – vain lataamillesi alueille ja liikennevälineille.</li>
+<li><strong>Suomen, Ruotsin ja Norjan aikataulut</strong>: koostetaan joka yö Fintrafficin, Trafiklabin, Enturin ja muiden julkaisijoiden avoimesta datasta ja ladataan GitHubista – vain valitsemillesi alueille.</li>
+<li><strong>HOPHIOn välityspalvelin ajoneuvojen sijainneille</strong> (Cloudflare ylläpitää sitä puolestamme): Suomen, Ruotsin ja Norjan ajoneuvojen reaaliaikaiset sijainnit. HOPHIO lähettää kaupungin tai maakunnan nimen ja kartan alueen reunat; alue on vähintään noin kaksi kilometriä leveä. Kartalla ja matkan aikana alue noudattaa kiinteää ruudukkoa, joka on kaikille sama. Kun avaat ajoneuvon tai pysäkin linjan, alue on kyseisen ajoneuvon tai pysäkin ympärillä. Pyynnössä ei ole tarkkaa sijaintiasi, nimeäsi eikä tallennettuja paikkojasi. Palvelin käyttää pyyntöä vain vastaamiseen, eikä koodimme tallenna sitä. Cloudflare käsittelee IP-osoitettasi vastauksen toimittamiseksi ja voi käsitellä teknisiä tietoja verkkonsa suojaamiseksi. Olemme poistaneet pyyntöjen lokituksen siellä käytöstä ja näemme vain yhteismäärät.</li>
+<li><strong>HOPHIOn verkkosivusto</strong> (hophioapp.github.io, GitHubissa): sovelluksen allekirjoitetut asetukset (aikataulujen osoitteet, tekstit), FlixBusin kansainvälisten bussien aikataulut ja luettelo sovelluksistamme omia mainoksiamme varten. Sovellus vain lukee nämä tiedostot eikä lähetä sinne mitään.</li>
+<li><strong>Apple Maps (MapKit)</strong>: kartta, osoitteiden ja paikkojen haku, kävelyreitit sekä pysäkkien välinen tie niille bussilinjoille, joiden aikataulussa ei ole reitin muotoa (esimerkiksi FlixBus). Hakuun kirjoittamasi teksti, kävelyreitin alku ja loppu (alku voi olla tarkka sijaintisi), kartalta valitsemasi piste sen osoitteen selvittämiseksi ja tällaisen bussilinjan kahden peräkkäisen pysäkin sijainnit lähetetään Applelle ja käsitellään Applen tietosuojakäytännön mukaisesti.</li>
+<li><strong>Google Translate</strong>: vain kun napautat liikennöitsijän tiedotteessa Käännä – tiedotteen teksti avautuu Google Translatessa.</li>
+</ul>
+<p>Kuten kaikki verkkopyynnöt, nämä pyynnöt näyttävät vastaavalle palvelulle laitteesi IP-osoitteen. HOPHIO ei lähetä palveluille nimeäsi, tiliäsi tai tallennettuja paikkojasi.</p>
+<h2>5. Ilmoitukset ja Live Activities</h2>
+<p>Poistumismuistutus, muistutus aikataulusta valitsemastasi vuorosta sekä matkasi lukitulla näytöllä ja Dynamic Islandissa luodaan iPhonessasi. Push-ilmoituspalvelinta ei ole.</p>
+<h2>6. Jakaminen</h2>
+<p>Kun jaat pysäkin, linjan tai reitin, HOPHIO luo linkin ja antaa sen iOS:n jakovalikolle. Se menee vain sinne, minne itse lähetät sen. Linkki sisältää sen, mitä jaat: reitistä lähtöpaikan, määränpään ja ajan, matkasta linjan, pysäkin, määränpään ja saapumisajan. Kaikki, joilla on linkki, näkevät nämä tiedot. Linkki avaa HOPHIOn verkkosivuston sivun, jota isännöi GitHub.</p>
+<h2>7. Kaatumisraportit</h2>
+<p>iOS voi antaa HOPHIOlle raportteja kaatumisista, jumiutumisista ja hitaista käynnistyksistä (MetricKit). Ne sisältävät teknisiä tietoja, eivät sijaintiasi tai paikkojasi, ja pysyvät iPhonessasi. Jos olet sallinut iOS:n jakaa analytiikkaa sovelluskehittäjille, Apple voi antaa meille myös anonyymejä kaatumisraportteja App Store Connectin kautta.</p>
+<h2>8. Mainonta</h2>
+<p>HOPHIO Free näyttää kahdenlaisia mainoksia: Google AdMobin mainoksia (palvelun tarjoaa Google Ireland Limited) ja lyhyitä esittelyjä omista muista sovelluksistamme. Mainos on yksi ”Mainos”-merkitty rivi pysäkin lähtötaululla tai hakutuloksissa. Mainoksia ei näytetä ensimmäisen käyttökuukauden aikana, ei koskaan kartalla tai matkan aikana eikä koskaan HOPHIO Plusissa.</p>
+<p><strong>Omat sovelluksemme.</strong> Luettelo tulee HOPHIOn verkkosivustolta. Kun napautat tällaista riviä, App Store avautuu ja Apple saa tietää, että tulit HOPHIOsta (kampanja ”hophio”). Me emme saa sinusta mitään tietoja.</p>
+<p><strong>Google AdMob.</strong> Euroopan talousalueella, Isossa-Britanniassa ja Sveitsissä pyydämme ensin suostumuksesi Googlen suostumuslomakkeella. Valinnastasi riippuen Google voi näyttää rajoitettuja mainoksia tai ei mainoksia lainkaan. Pyydämme Googlelta kaikkialla vain personoimattomia mainoksia. Voit muuttaa valintaasi milloin tahansa: Asetukset → Mainosasetukset. HOPHIO ei pyydä lupaa seurantaan eikä käytä laitteen mainostunnistetta (IDFA). Mainosten näyttämiseksi ja mittaamiseksi Google voi käsitellä esimerkiksi IP-osoitettasi, tietoja laitteesta ja sovelluksesta sekä sitä, miten käytät mainoksia. Näin Google käyttää näitä tietoja: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. HOPHIO ei anna Googlelle tarkkaa sijaintiasi, tallennettuja paikkojasi tai matkojasi. Olemme myös poistaneet käytöstä likimääräisen sijainnin keräämisen laitteestasi Googlen mainoskoodissa. Google voi silti päätellä likimääräisen sijaintisi IP-osoitteesta.</p>
+<h2>9. HOPHIO Plus</h2>
+<p>Apple hoitaa ostot, uusimiset, peruutukset, hyvitykset ja ostojen palauttamisen App Storen kautta. Emme saa maksutietojasi. HOPHIO tarkistaa iPhonessasi, onko Apple-tililläsi voimassa oleva HOPHIO Plus -tilaus.</p>
+<h2>10. Yhteydenotto tukeen</h2>
+<p>Jos ilmoitat ongelmasta sovelluksesta, viesti lähetetään omasta sähköpostisovelluksestasi. Se sisältää kirjoittamasi aiheen ja tekstin sekä HOPHIOn version, iOS-version ja laitteen tyypin, jotta voimme vastata. Käytämme tietoja vain vastaamiseen.</p>
+<h2>11. Tietojen säilytys ja poistaminen</h2>
+<p>Asetukset › ”Tyhjennä matkahistoria” poistaa historian ja opitut tavat. Asetukset › ”Poista kaikki tiedot tältä laitteelta” poistaa myös tallennetut paikat ja matkat, asetukset, ladatut aikataulut, widgetien tiedot ja kaikki odottavat muistutukset. HOPHIOn poistaminen poistaa kaikki sen tiedot iPhonestasi. Tämä ei peruuta App Store -tilausta eikä poista jo jakamiasi linkkejä tai meille lähettämiäsi viestejä.</p>
+<h2>12. Lapset</h2>
+<p>HOPHIO on tarkoitettu henkilöille, jotka täyttävät App Storessa näkyvän HOPHIOn ikärajan ja oman maansa lakien vaatiman vähimmäisiän.</p>
+<h2>13. Oikeutesi</h2>
+<p>Asuinpaikastasi riippuen (esimerkiksi EU:ssa, ETA-alueella tai Isossa-Britanniassa) sinulla voi olla oikeus tutustua henkilötietoihisi, oikaista tai poistaa ne, vastustaa niiden käyttöä tai rajoittaa sitä sekä tehdä valitus tietosuojaviranomaiselle. Koska HOPHIO säilyttää tietoja iPhonessasi, useimmat näistä toimista voi tehdä suoraan sovelluksessa. Muissa asioissa kirjoita osoitteeseen <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong>.</p>
+<p><strong>Oikeusperusteet ja säilytysaika.</strong> Reittien, haun, reaaliaikaisten ajoneuvojen ja HOPHIO Plusin tietoja käsitellään pyytämäsi palvelun tarjoamiseksi. Sijaintia, mikrofonia, liiketunnistimia ja tarvittaessa Googlen mainoksia käytetään suostumuksellasi; voit perua sen iOS:n asetuksissa ja kohdassa Mainosasetukset. Verkkosivuston käyntien laskeminen, palvelun toiminnan ylläpito ja viesteihin vastaaminen perustuvat oikeutettuun etuumme. Säilytämme viestisi vain niin kauan kuin asian hoitaminen vaatii. Apple, Google, Cloudflare ja GitHub voivat käsitellä tietoja myös Euroopan talousalueen ulkopuolella ehdoissaan kuvatuin suojatoimin.</p>
+<h2>14. Tietoturva</h2>
+<p>Tiedot säilytetään iOS:n suojaamassa sovelluksen tallennustilassa. Pyynnöt liikennepalveluihin ja Applelle käyttävät salattua yhteyttä, kun palvelu tukee sitä. Mikään tallennus- tai siirtotapa ei ole täysin turvallinen.</p>
+<h2>15. Muutokset</h2>
+<p>Voimme päivittää tätä käytäntöä. Yllä oleva päivämäärä kertoo uusimman version.</p>
+<h2>16. Yhteystiedot</h2>
+<p><strong>Sergei Kokota</strong><br />
+Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
+<strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=fi">HOPHIOn verkkosivusto</a> · <a data-keep="../terms/" href="../terms/?lang=fi">Käyttöehdot</a> · <a data-keep="../support/" href="../support/?lang=fi">Tuki</a></p></footer></div><div data-l="sv"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Integritetspolicy">Integritetspolicy</h1>
+<p><strong>Version:</strong> 1.2<br />
+<strong>Uppdaterad:</strong> 16 december 2026<br />
+<strong>Gäller från:</strong> 16 december 2026</p>
+<p>En del av detta gäller från appens version 1.2: endast annonser som inte är personanpassade, ingen platsförfrågan från annonskoden och att vägar från Apple Maps raderas efter 30 dagar. Uppdatera HOPHIO när version 1.2 finns tillgänglig.</p>
+<p>Den här integritetspolicyn förklarar vilken information appen HOPHIO (”HOPHIO”, ”vi”) hanterar och varför.</p>
+<p>Personuppgiftsansvarig: <strong>Sergei Kokota</strong>, Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia.<br />
+Frågor om integritet: <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p>
+<h2>1. I korthet</h2>
+<ul>
+<li>HOPHIO har inga konton.</li>
+<li>Din exakta plats, dina sparade platser och dina resor förvaras i din iPhone, inte hos oss. Vissa funktioner behöver fråga andra tjänster, till exempel Apple Maps om en gångväg. Fordon i realtid i Finland, Sverige och Norge kommer via en liten HOPHIO-server som bara får ett område på kartan (se avsnitt 4).</li>
+<li>HOPHIO Free visar annonser efter den första månaden: annonser från Google AdMob och korta presentationer av våra egna andra appar (se avsnitt 8). HOPHIO har ingen egen analys, vi säljer inte personuppgifter och använder inte annons-ID (IDFA). Googles annonser har sin egen mätning (se avsnitt 8).</li>
+<li>HOPHIO:s webbplats (hophioapp.github.io) räknar besök med GoatCounter utan kakor: sidan, den hänvisande webbplatsen, webbläsaren, skärmens storlek, land och region samt språk, i totalsiffror. Innehållet i delade länkar räknas inte. Själva appen skickar ingenting dit.</li>
+<li>För att visa tidtabeller, fordon i realtid och resor i Estland, Finland, Sverige och Norge laddar HOPHIO ner offentliga data och frågar offentliga tjänster om avgångar från de hållplatser du tittar på (se avsnitt 4).</li>
+</ul>
+<h2>2. Information som lagras i din iPhone</h2>
+<p>HOPHIO sparar följande i sitt eget lagringsutrymme i din iPhone:</p>
+<ul>
+<li>sparade platser (till exempel Hem och Jobb) med namn, symboler och färger samt dina sparade resor;</li>
+<li>senaste sökningar, senaste resor och, om du använder dem, inlärda vanor, till exempel din vanliga gångtakt;</li>
+<li>inställningar som trafikslag, gånghastighet, avstigningssignal, utseende och språk;</li>
+<li>tidtabellerna för de områden du har laddat ner (öppna data);</li>
+<li>formen på gångvägar och vägar som Apple Maps har skickat, så att samma väg inte kräver en ny förfrågan (högst 30 dagar och högst 600 av varje, de äldsta tas bort av sig själva; även iOS kan rensa dem);</li>
+<li>en kopia av det som widgetarna visar (dina sparade hållplatser och deras nästa avgångar), som bara delas med HOPHIO:s egna widgetar;</li>
+<li>om HOPHIO Plus senast bekräftades som aktivt, så att appen kan visa din plan innan App Store svarar;</li>
+<li>datumet då du först öppnade HOPHIO, för att veta när den första månaden är slut (se avsnitt 8).</li>
+</ul>
+<p>Du kan rensa historiken och radera allt detta i Inställningar.</p>
+<h2>3. Plats och rörelse</h2>
+<p>Om du tillåter det använder HOPHIO din plats medan appen är öppen för att visa var du är, hitta hållplatser i närheten och planera resor därifrån. Under en resa som du har startat med Åk fortsätter HOPHIO att använda platsen i bakgrunden (iOS visar den blå markeringen) för att märka när du stiger på och när du ska gå av. Det upphör när resan är slut. Under en resa kan HOPHIO också läsa av rörelsesensorerna för att skilja gång från åkande. Din exakta plats och sensorernas värden används i din iPhone och skickas inte till oss. Två förfrågningar beror på var du är: en gångväg från din plats skickar sin start och sitt mål till Apple Maps, och fordon i realtid i Finland, Sverige och Norge hämtas för ett kartområde runt dig, inte för din exakta plats (se avsnitt 4). Widgetarna frågar inte själva efter din plats.</p>
+<p><strong>Röstsökning.</strong> När du trycker på mikrofonen i sökningen gör Apples taligenkänning om det du säger till text för att hitta platsen eller hållplatsen. Mikrofonen är på bara medan du talar. Ljudet kan skickas till Apples servrar för att kännas igen, och Apple hanterar det enligt sin egen integritetspolicy. Vi får det aldrig och HOPHIO sparar inte inspelningen.</p>
+<h2>4. Tjänster som HOPHIO kontaktar</h2>
+<ul>
+<li><strong>Öppna data för Tallinns kollektivtrafik</strong> (transport.tallinn.ee): tidtabeller, fordonspositioner i realtid, meddelanden och avgångsprognoser. För att hämta avgångar från en hållplats skickar HOPHIO hållplatsens nummer.</li>
+<li><strong>Öppna data från Estlands kollektivtrafikregister</strong> (via eu-gtfs.remix.com): tidtabeller för stads-, läns- och fjärrbussar, Elrons tåg och färjor i hela Estland – bara för de områden och trafikslag du laddar ner.</li>
+<li><strong>Tidtabeller för Finland, Sverige och Norge</strong>: sammanställs varje natt av öppna data från Fintraffic, Trafiklab, Entur och andra utgivare och laddas ner från GitHub – bara för de områden du väljer.</li>
+<li><strong>HOPHIO:s server för fordon i realtid</strong> (drivs åt oss av Cloudflare): fordon i realtid i Finland, Sverige och Norge. HOPHIO skickar stadens eller länets namn och gränserna för ett kartområde som är minst omkring två kilometer brett. På kartan och under en resa följer området ett fast rutnät som är detsamma för alla. När du öppnar ett fordon, eller en linje vid en hållplats, är det området runt det fordonet eller den hållplatsen. Förfrågan innehåller inte din exakta plats, ditt namn eller dina sparade platser. Servern använder den bara för att svara, och vår kod sparar den inte. Cloudflare behandlar din IP-adress för att leverera svaret och kan behandla tekniska data för att skydda sitt nätverk. Vi har stängt av loggning av förfrågningar där och ser bara totalsiffror.</li>
+<li><strong>HOPHIO:s webbplats</strong> (hophioapp.github.io, på GitHub): appens signerade inställningar (adresser till tidtabeller, texter), tidtabeller för FlixBus internationella bussar och listan över våra appar för våra egna annonser. Appen läser bara dessa filer och skickar ingenting dit.</li>
+<li><strong>Apple Maps (MapKit)</strong>: kartan, sökning efter adresser och platser, gångvägar samt vägen mellan hållplatser för busslinjer vars tidtabell saknar linjens form (till exempel FlixBus). Det du skriver i sökningen, start och mål för en gångväg (starten kan vara din exakta plats), en punkt som du väljer på kartan för att få dess adress och positionerna för två hållplatser i följd på en sådan busslinje skickas till Apple och hanteras enligt Apples integritetspolicy.</li>
+<li><strong>Google Translate</strong>: bara när du trycker på ”Översätt” vid ett trafikföretags meddelande – meddelandets text öppnas i Google Translate.</li>
+</ul>
+<p>Precis som alla internetförfrågningar visar dessa förfrågningar enhetens IP-adress för den tjänst som svarar. HOPHIO skickar inte ditt namn, något konto eller dina sparade platser till dem.</p>
+<h2>5. Notiser och Live Activities</h2>
+<p>Avstigningssignalen, påminnelsen om en tur som du har valt i tidtabellen och din resa på låsskärmen och i Dynamic Island skapas i din iPhone. Det finns ingen server för pushnotiser.</p>
+<h2>6. Delning</h2>
+<p>När du delar en hållplats, en linje eller en resa skapar HOPHIO en länk och lämnar den till delningsmenyn i iOS. Den går bara dit du själv skickar den. Själva länken innehåller det du delar: för en resväg start, mål och tid, för en pågående resa linje, hållplats, mål och ankomsttid. Alla som har länken kan se detta. Länken öppnar en sida på HOPHIO:s webbplats, som ligger hos GitHub.</p>
+<h2>7. Kraschrapporter</h2>
+<p>iOS kan ge HOPHIO rapporter om krascher, låsningar och långsamma starter (MetricKit). De innehåller tekniska data, inte din plats eller dina platser, och stannar i din iPhone. Om du har tillåtit iOS att dela analysdata med apputvecklare kan Apple också ge oss anonyma kraschrapporter via App Store Connect.</p>
+<h2>8. Annonser</h2>
+<p>HOPHIO Free visar två slags annonser: annonser från Google AdMob (tillhandahålls av Google Ireland Limited) och korta presentationer av våra egna andra appar. En annons är en rad märkt ”Annons” på en hållplats avgångstavla eller i sökresultaten. Annonser visas aldrig under den första månaden, aldrig på kartan eller under en resa och aldrig i HOPHIO Plus.</p>
+<p><strong>Våra appar.</strong> Listan kommer från HOPHIO:s webbplats. När du trycker på en sådan rad öppnas App Store och Apple får veta att du kom från HOPHIO (kampanjen ”hophio”). Vi får ingen information om dig.</p>
+<p><strong>Google AdMob.</strong> Inom Europeiska ekonomiska samarbetsområdet, i Storbritannien och i Schweiz ber vi först om ditt samtycke med Googles samtyckesformulär. Beroende på ditt val kan Google visa begränsade annonser eller inga alls. Överallt ber vi Google endast om annonser som inte är personanpassade. Du kan ändra ditt val när som helst: Inställningar → Annonsinställningar. HOPHIO ber inte om tillåtelse att spåra dig och använder inte enhetens annons-ID (IDFA). För att visa och mäta annonser kan Google behandla till exempel din IP-adress, information om enheten och appen och hur du interagerar med annonser. Så använder Google dessa data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. HOPHIO ger inte Google din exakta plats, dina sparade platser eller dina resor. Vi har också stängt av att Googles annonskod hämtar ungefärlig plats från enheten. Google kan ändå uppskatta din ungefärliga plats utifrån IP-adressen.</p>
+<h2>9. HOPHIO Plus</h2>
+<p>Köp, förnyelser, uppsägningar, återbetalningar och återställning av köp hanteras av Apple via App Store. Vi får inte dina betalningsuppgifter. HOPHIO kontrollerar i din iPhone om ditt Apple-konto har en aktiv HOPHIO Plus-prenumeration.</p>
+<h2>10. Kontakt med supporten</h2>
+<p>Om du rapporterar ett problem från appen skickas meddelandet från din egen e-postapp. Det innehåller ämnet och texten du har skrivit samt HOPHIO-version, iOS-version och enhetstyp så att vi kan svara. Vi använder detta bara för att svara dig.</p>
+<h2>11. Lagring och radering av information</h2>
+<p>Inställningar › ”Rensa reshistorik” tar bort historiken och inlärda vanor. Inställningar › ”Radera all data på enheten” tar också bort dina sparade platser och resor, inställningar, nedladdade tidtabeller, widgetarnas data och alla väntande påminnelser. Om du raderar HOPHIO tas alla appens data bort från din iPhone. Det avslutar inte en prenumeration i App Store och tar inte bort länkar du redan har delat eller meddelanden du har skickat till oss.</p>
+<h2>12. Barn</h2>
+<p>HOPHIO är avsett för personer som uppfyller den åldersgräns som visas för HOPHIO i App Store och den lägsta ålder som lagen i deras land kräver.</p>
+<h2>13. Dina rättigheter</h2>
+<p>Beroende på var du bor (till exempel i EU, EES eller Storbritannien) kan du ha rätt att få tillgång till, rätta eller radera personuppgifter, invända mot eller begränsa användningen av dem och klaga hos en dataskyddsmyndighet. Eftersom HOPHIO sparar information i din iPhone kan du göra det mesta av detta direkt i appen. Skriv till <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong> om allt annat.</p>
+<p><strong>Rättsliga grunder och lagringstid.</strong> Uppgifter för resvägar, sökning, fordon i realtid och HOPHIO Plus behandlas för att ge dig den tjänst du ber om. Plats, mikrofon, rörelsesensorer och, där det krävs, Googles annonser används med ditt samtycke; du kan återkalla det i iOS-inställningarna och under Annonsinställningar. Att räkna besök på webbplatsen, hålla tjänsten igång och svara på meddelanden grundar sig på vårt berättigade intresse. Vi sparar dina meddelanden bara så länge som behövs för att lösa frågan. Apple, Google, Cloudflare och GitHub kan även behandla uppgifter utanför Europeiska ekonomiska samarbetsområdet, med de skyddsåtgärder som beskrivs i deras villkor.</p>
+<h2>14. Säkerhet</h2>
+<p>Informationen förvaras i appens lagringsutrymme som skyddas av iOS. Förfrågningar till trafiktjänsterna och Apple använder krypterade anslutningar när tjänsten stöder det. Inget sätt att lagra eller överföra data är helt säkert.</p>
+<h2>15. Ändringar</h2>
+<p>Vi kan uppdatera den här policyn. Datumet överst visar den senaste versionen.</p>
+<h2>16. Kontakt</h2>
+<p><strong>Sergei Kokota</strong><br />
+Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
+<strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=sv">HOPHIO:s webbplats</a> · <a data-keep="../terms/" href="../terms/?lang=sv">Användarvillkor</a> · <a data-keep="../support/" href="../support/?lang=sv">Support</a></p></footer></div><div data-l="nb"><p class="brand">HOPHIO</p><h1 data-title="HOPHIO – Personvernerklæring">Personvernerklæring</h1>
+<p><strong>Versjon:</strong> 1.2<br />
+<strong>Oppdatert:</strong> 16. desember 2026<br />
+<strong>Gjelder fra:</strong> 16. desember 2026</p>
+<p>Noe av dette gjelder fra appens versjon 1.2: bare annonser som ikke er persontilpasset, ingen posisjonsforespørsel fra annonsekoden og sletting av veier fra Apple Maps etter 30 dager. Oppdater HOPHIO når versjon 1.2 er tilgjengelig.</p>
+<p>Denne personvernerklæringen forklarer hvilke opplysninger appen HOPHIO («HOPHIO», «vi») behandler, og hvorfor.</p>
+<p>Behandlingsansvarlig: <strong>Sergei Kokota</strong>, Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia.<br />
+Spørsmål om personvern: <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p>
+<h2>1. Kort fortalt</h2>
+<ul>
+<li>HOPHIO har ingen kontoer.</li>
+<li>Den nøyaktige posisjonen din, de lagrede stedene og reisene dine oppbevares på din iPhone, ikke hos oss. Noen funksjoner må spørre andre tjenester, for eksempel Apple Maps om en gangrute. Kjøretøy i sanntid i Finland, Sverige og Norge kommer via en liten HOPHIO-server som bare får et område av kartet (se punkt 4).</li>
+<li>HOPHIO Free viser annonser etter den første måneden: annonser fra Google AdMob og korte omtaler av våre egne andre apper (se punkt 8). HOPHIO har ingen egen analyse, vi selger ikke personopplysninger og bruker ikke annonse-ID (IDFA). Googles annonser har sin egen måling (se punkt 8).</li>
+<li>Nettstedet til HOPHIO (hophioapp.github.io) teller besøk med GoatCounter uten informasjonskapsler: siden, henvisende nettsted, nettleseren, skjermstørrelsen, land og region samt språk, som totaltall. Innholdet i delte lenker telles ikke. Selve appen sender ingenting dit.</li>
+<li>For å vise rutetider, kjøretøy i sanntid og reiser i Estland, Finland, Sverige og Norge laster HOPHIO ned offentlige data og spør offentlige tjenester om avganger fra holdeplassene du ser på (se punkt 4).</li>
+</ul>
+<h2>2. Opplysninger som lagres på din iPhone</h2>
+<p>HOPHIO lagrer følgende i sitt eget lagringsområde på din iPhone:</p>
+<ul>
+<li>lagrede steder (for eksempel Hjem og Jobb) med navn, symboler og farger, og de lagrede reisene dine;</li>
+<li>nylige søk, nylige reiser og, hvis du bruker dem, innlærte vaner, for eksempel det vanlige gangtempoet ditt;</li>
+<li>innstillinger som transportmidler, ganghastighet, avstigningsvarsel, utseende og språk;</li>
+<li>rutetidene for områdene du har lastet ned (åpne data);</li>
+<li>formen på gangveier og veier som Apple Maps har sendt, slik at samme vei ikke krever en ny forespørsel (høyst 30 dager og høyst 600 av hver, de eldste slettes av seg selv; iOS kan også slette dem);</li>
+<li>en kopi av det widgetene viser (de lagrede holdeplassene dine og neste avganger), som bare deles med HOPHIOs egne widgeter;</li>
+<li>om HOPHIO Plus sist ble bekreftet som aktivt, slik at appen kan vise abonnementet ditt før App Store svarer;</li>
+<li>datoen du først åpnet HOPHIO, for å vite når den første måneden er over (se punkt 8).</li>
+</ul>
+<p>Du kan tømme historikken og slette alt dette i Innstillinger.</p>
+<h2>3. Posisjon og bevegelse</h2>
+<p>Hvis du tillater det, bruker HOPHIO posisjonen din mens appen er åpen, for å vise hvor du er, finne holdeplasser i nærheten og planlegge reiser derfra. Under en reise du har startet med Start, fortsetter HOPHIO å bruke posisjonen i bakgrunnen (iOS viser den blå markeringen) for å merke når du går på og når du skal gå av. Dette stopper når reisen er over. Under en reise kan HOPHIO også lese bevegelsessensorene for å skille gange fra kjøring. Den nøyaktige posisjonen din og sensordataene brukes på din iPhone og sendes ikke til oss. To forespørsler avhenger av hvor du er: en gangrute fra der du står, sender start og mål til Apple Maps, og kjøretøy i sanntid i Finland, Sverige og Norge hentes for et kartområde rundt deg, ikke for den nøyaktige posisjonen din (se punkt 4). Widgetene spør ikke selv om posisjonen din.</p>
+<p><strong>Talesøk.</strong> Når du trykker på mikrofonen i søket, gjør Apples talegjenkjenning det du sier om til tekst for å finne stedet eller holdeplassen. Mikrofonen er bare på mens du snakker. Lyden kan sendes til Apples servere for gjenkjenning, og Apple behandler den etter sin egen personvernerklæring. Vi får den aldri, og HOPHIO lagrer ikke opptaket.</p>
+<h2>4. Tjenester HOPHIO kontakter</h2>
+<ul>
+<li><strong>Åpne data for kollektivtrafikken i Tallinn</strong> (transport.tallinn.ee): rutetider, kjøretøyposisjoner i sanntid, meldinger og avgangsprognoser. For å hente avganger fra en holdeplass sender HOPHIO nummeret på holdeplassen.</li>
+<li><strong>Åpne data fra Estlands kollektivtrafikkregister</strong> (via eu-gtfs.remix.com): rutetider for by-, fylkes- og ekspressbusser, Elrons tog og ferger i hele Estland – bare for områdene og transportmidlene du laster ned.</li>
+<li><strong>Rutetider for Finland, Sverige og Norge</strong>: settes sammen hver natt av åpne data fra Fintraffic, Trafiklab, Entur og andre utgivere og lastes ned fra GitHub – bare for områdene du velger.</li>
+<li><strong>HOPHIOs server for kjøretøy i sanntid</strong> (driftes for oss av Cloudflare): kjøretøy i sanntid i Finland, Sverige og Norge. HOPHIO sender navnet på byen eller fylket og grensene for et kartområde som er minst omtrent to kilometer bredt. På kartet og under en reise følger området et fast rutenett som er det samme for alle. Når du åpner et kjøretøy, eller en linje på en holdeplass, er det området rundt kjøretøyet eller holdeplassen. Forespørselen inneholder ikke den nøyaktige posisjonen din, navnet ditt eller lagrede steder. Serveren bruker den bare til å svare, og koden vår lagrer den ikke. Cloudflare behandler IP-adressen din for å levere svaret og kan behandle tekniske data for å beskytte nettverket sitt. Vi har slått av logging av forespørsler der og ser bare totaltall.</li>
+<li><strong>Nettstedet til HOPHIO</strong> (hophioapp.github.io, på GitHub): appens signerte innstillinger (adresser til rutetider, tekster), rutetider for FlixBus’ internasjonale busser og listen over appene våre til våre egne annonser. Appen leser bare disse filene og sender ingenting dit.</li>
+<li><strong>Apple Maps (MapKit)</strong>: kartet, søk etter adresser og steder, gangruter og veien mellom holdeplasser for busslinjer der rutetidene mangler linjens form (for eksempel FlixBus). Det du skriver i søket, start og mål for en gangrute (starten kan være den nøyaktige posisjonen din), et punkt du velger på kartet for å få adressen, og posisjonene til to holdeplasser etter hverandre på en slik busslinje sendes til Apple og behandles etter Apples personvernerklæring.</li>
+<li><strong>Google Translate</strong>: bare når du trykker på «Oversett» ved en melding fra et selskap – teksten åpnes i Google Translate.</li>
+</ul>
+<p>Som alle forespørsler på internett viser disse forespørslene enhetens IP-adresse til tjenesten som svarer. HOPHIO sender ikke navnet ditt, noen konto eller de lagrede stedene dine til dem.</p>
+<h2>5. Varslinger og Live Activities</h2>
+<p>Avstigningsvarselet, påminnelsen om en avgang du har valgt i rutetabellen, og reisen din på låst skjerm og i Dynamic Island opprettes på din iPhone. Det finnes ingen server for pushvarsler.</p>
+<h2>6. Deling</h2>
+<p>Når du deler en holdeplass, en linje eller en reise, lager HOPHIO en lenke og gir den til delingsmenyen i iOS. Den går bare dit du selv sender den. Selve lenken inneholder det du deler: for et reiseforslag start, mål og tid, for en pågående reise linje, holdeplass, mål og ankomsttid. Alle som har lenken, kan se dette. Lenken åpner en side på nettstedet til HOPHIO, som ligger hos GitHub.</p>
+<h2>7. Krasjrapporter</h2>
+<p>iOS kan gi HOPHIO rapporter om krasj, heng og trege oppstarter (MetricKit). De inneholder tekniske data, ikke posisjonen eller stedene dine, og blir værende på din iPhone. Hvis du har latt iOS dele analysedata med apputviklere, kan Apple også gi oss anonyme krasjrapporter via App Store Connect.</p>
+<h2>8. Annonser</h2>
+<p>HOPHIO Free viser to typer annonser: annonser fra Google AdMob (levert av Google Ireland Limited) og korte omtaler av våre egne andre apper. En annonse er én rad merket «Annonse» på avgangstavlen til en holdeplass eller i søkeresultatene. Annonser vises aldri den første måneden, aldri på kartet eller under en reise og aldri i HOPHIO Plus.</p>
+<p><strong>Appene våre.</strong> Listen kommer fra nettstedet til HOPHIO. Når du trykker på en slik rad, åpnes App Store, og Apple får vite at du kom fra HOPHIO (kampanjen «hophio»). Vi får ingen opplysninger om deg.</p>
+<p><strong>Google AdMob.</strong> I Det europeiske økonomiske samarbeidsområdet, Storbritannia og Sveits ber vi først om samtykket ditt med Googles samtykkeskjema. Avhengig av valget ditt kan Google vise begrensede annonser eller ingen. Overalt ber vi Google bare om annonser som ikke er persontilpasset. Du kan endre valget når som helst: Innstillinger → Annonseinnstillinger. HOPHIO ber ikke om tillatelse til å spore deg og bruker ikke enhetens annonse-ID (IDFA). For å vise og måle annonser kan Google behandle for eksempel IP-adressen din, opplysninger om enheten og appen og hvordan du bruker annonsene. Slik bruker Google disse dataene: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. HOPHIO gir ikke Google den nøyaktige posisjonen din, lagrede steder eller reiser. Vi har også slått av at Googles annonsekode henter omtrentlig posisjon fra enheten. Google kan likevel anslå den omtrentlige posisjonen din ut fra IP-adressen.</p>
+<h2>9. HOPHIO Plus</h2>
+<p>Kjøp, fornyelser, oppsigelser, refusjoner og gjenoppretting av kjøp håndteres av Apple via App Store. Vi får ikke betalingsopplysningene dine. HOPHIO sjekker på din iPhone om Apple-kontoen din har et aktivt HOPHIO Plus-abonnement.</p>
+<h2>10. Kontakt med brukerstøtte</h2>
+<p>Hvis du melder fra om et problem fra appen, sendes meldingen fra din egen e-postapp. Den inneholder emnet og teksten du har skrevet, og HOPHIO-versjon, iOS-versjon og enhetstype, slik at vi kan svare. Vi bruker dette bare til å svare deg.</p>
+<h2>11. Oppbevaring og sletting av opplysninger</h2>
+<p>Innstillinger › «Tøm reisehistorikk» fjerner historikken og innlærte vaner. Innstillinger › «Slett alle data på enheten» fjerner også lagrede steder og reiser, innstillinger, nedlastede rutetider, widgetenes data og alle ventende påminnelser. Hvis du sletter HOPHIO, fjernes alle appens data fra din iPhone. Det avslutter ikke et abonnement i App Store og fjerner ikke lenker du allerede har delt, eller meldinger du har sendt oss.</p>
+<h2>12. Barn</h2>
+<p>HOPHIO er beregnet på personer som oppfyller aldersgrensen som vises for HOPHIO i App Store, og minstealderen som loven i landet deres krever.</p>
+<h2>13. Rettighetene dine</h2>
+<p>Avhengig av hvor du bor (for eksempel i EU, EØS eller Storbritannia) kan du ha rett til innsyn i, retting eller sletting av personopplysninger, til å protestere mot eller begrense bruken av dem og til å klage til en datatilsynsmyndighet. Siden HOPHIO lagrer opplysninger på din iPhone, kan du gjøre det meste av dette direkte i appen. Skriv til <strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong> om alt annet.</p>
+<p><strong>Rettslige grunnlag og lagringstid.</strong> Opplysninger for ruter, søk, kjøretøy i sanntid og HOPHIO Plus behandles for å gi deg tjenesten du ber om. Posisjon, mikrofon, bevegelsessensorer og, der det kreves, Googles annonser brukes med samtykket ditt; du kan trekke det tilbake i iOS-innstillingene og under Annonseinnstillinger. Telling av besøk på nettstedet, drift av tjenesten og svar på meldinger bygger på vår berettigede interesse. Vi oppbevarer meldingene dine bare så lenge det trengs for å løse saken. Apple, Google, Cloudflare og GitHub kan også behandle opplysninger utenfor Det europeiske økonomiske samarbeidsområdet, med beskyttelsestiltakene som er beskrevet i vilkårene deres.</p>
+<h2>14. Sikkerhet</h2>
+<p>Opplysningene oppbevares i appens lagringsområde, som er beskyttet av iOS. Forespørsler til transporttjenestene og Apple bruker krypterte forbindelser når tjenesten støtter det. Ingen måte å lagre eller overføre data på er helt sikker.</p>
+<h2>15. Endringer</h2>
+<p>Vi kan oppdatere denne erklæringen. Datoen øverst viser den nyeste versjonen.</p>
+<h2>16. Kontakt</h2>
+<p><strong>Sergei Kokota</strong><br />
+Mootori 7/3, 10416 Tallinn, Harjumaa, Estonia<br />
+<strong><a href="mailto:soundshare.support@gmail.com">soundshare.support@gmail.com</a></strong></p><footer><p>© 2026 HOPHIO. All rights reserved.</p><p><a data-keep="../" href="../?lang=nb">HOPHIOs nettsted</a> · <a data-keep="../terms/" href="../terms/?lang=nb">Bruksvilkår</a> · <a data-keep="../support/" href="../support/?lang=nb">Brukerstøtte</a></p></footer></div></main><script>
   (function () {
-    var L = ["et", "en", "ru"], q = new URLSearchParams(location.search).get("lang");
-    var nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+    var L = ["et", "en", "ru", "fi", "sv", "nb"], q = new URLSearchParams(location.search).get("lang");
+    var nav = (navigator.language || "en").slice(0, 2).toLowerCase(); if (nav === "no") nav = "nb";
     var lang = L.indexOf(q) >= 0 ? q : (L.indexOf(nav) >= 0 ? nav : "en");
     function set(l) {
       document.documentElement.lang = l;
