@@ -581,6 +581,19 @@
       "timezone": "Europe/Oslo"
     },
     {
+      "id": "no-shared",
+      "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-shared.zip",
+      "publisher": "Entur (NLOD)",
+      "attribution": "Entur (NLOD)",
+      "maxAgeDays": 2,
+      "approximateMegabytes": 0.3,
+      "cityOperatorNameHints": [
+        "*"
+      ],
+      "country": "NO",
+      "timezone": "Europe/Oslo"
+    },
+    {
       "id": "no-rogaland",
       "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-rogaland.zip",
       "publisher": "Entur (NLOD)",

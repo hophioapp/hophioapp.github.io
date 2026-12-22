@@ -1103,7 +1103,8 @@
       "feeds": [
         "no-akershus",
         "no-trains",
-        "no-intercity"
+        "no-intercity",
+        "no-shared"
       ],
       "country": "NO",
       "timezone": "Europe/Oslo"
@@ -1263,7 +1264,8 @@
       "feeds": [
         "no-nordland",
         "no-trains",
-        "no-intercity"
+        "no-intercity",
+        "se-trains"
       ],
       "country": "NO",
       "timezone": "Europe/Oslo"
@@ -1295,7 +1297,8 @@
       "feeds": [
         "no-oslo",
         "no-trains",
-        "no-intercity"
+        "no-intercity",
+        "no-shared"
       ],
       "country": "NO",
       "timezone": "Europe/Oslo"
@@ -1455,7 +1458,8 @@
       "feeds": [
         "no-vestfold",
         "no-trains",
-        "no-intercity"
+        "no-intercity",
+        "ferry-nordic"
       ],
       "country": "NO",
       "timezone": "Europe/Oslo"
@@ -2133,7 +2137,8 @@
       "feeds": [
         "se-vastra-gotaland",
         "se-trains",
-        "se-intercity"
+        "se-intercity",
+        "ferry-nordic"
       ],
       "country": "SE",
       "timezone": "Europe/Stockholm"
