@@ -112,6 +112,8 @@ nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-betw
 .story .stop{z-index:1;position:absolute;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--paper);border:10px solid var(--c);opacity:0}
 .story .stopname{position:absolute;left:calc(50% + 46px);font-weight:700;font-size:27px;letter-spacing:-.03em;line-height:1.1;opacity:0;transform:translateY(-50%);white-space:nowrap}
 .story .stopname small{display:block;font-weight:500;font-size:17px;color:var(--stone);letter-spacing:-.01em}
+/* 1.2: the long Nordic names stay on the page beside the smaller story (iPad on its side) */
+@media (min-width:980px) and (max-width:1260px){.story .stopname{font-size:20px}.story .stopname small{font-size:15px}}
 .story .veh{z-index:3;position:absolute;left:50%;top:0;height:54px;padding:0 18px 0 13px;border-radius:27px;background:var(--c);color:var(--ci);border:5px solid var(--paper);
   display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:25px;transform:translate(-50%,-50%);opacity:0;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
 .story .veh .sym{width:27px;height:27px}
@@ -599,6 +601,8 @@ footer .legal a:hover{color:#fff}
   .calg{width:23px;height:23px}   /* the calendar pair sat in a 28-px box, off-centre (29.11) */
   .why h4{font-size:19px}.why p{font-size:15px;margin-top:4px}
 }
+/* 1.2: the long Nordic stop names on the narrowest phones */
+@media (max-width:370px){.story .stopname{font-size:16.5px}}
 </style>
 </head>
 <body>
