@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HOPHIO · All of Estonia, one app</title>
-<meta name="description" content="HOPHIO takes you through every trip in Estonia: when to leave, where to change and when to get off. Buses, trams, trains and ferries.">
+<title>HOPHIO · Estonia, Finland, Sweden and Norway in one app</title>
+<meta name="description" content="HOPHIO takes you through every trip in Estonia, Finland, Sweden and Norway: when to leave, where to change and when to get off. Buses, trams, metro, trains and ferries.">
 <link rel="icon" href="media/apps/hophio.png">
 <link rel="apple-touch-icon" href="media/apps/hophio.png">
 <!-- Link previews (Telegram, WhatsApp, Messages, Messenger): the address must be absolute. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOPHIO">
 <meta property="og:url" content="https://hophioapp.github.io/">
-<meta property="og:title" content="HOPHIO · All of Estonia, one app">
+<meta property="og:title" content="HOPHIO · Estonia, Finland, Sweden and Norway in one app">
 <meta property="og:description" content="From the first stop to the door. HOPHIO takes you through the whole trip.">
 <meta property="og:image" content="https://hophioapp.github.io/media/og/site.png">
 <meta property="og:image:width" content="1200">
@@ -58,6 +58,9 @@ nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-betw
 .lang{border:0;background:transparent;color:var(--stone);font-family:inherit;font-weight:600;font-size:15px;padding:9px 11px;border-radius:999px;cursor:pointer;transition:color .2s,background .2s}
 .lang:hover{color:var(--ink)}
 .lang[aria-pressed="true"]{color:var(--ink);background:var(--mist)}
+/* 1.2: six languages stay on one line on a phone */
+#langs{white-space:nowrap}
+@media (max-width:480px){#langs .lang{padding:8px 5px;font-size:13px}}
 .iconbtn{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;margin-left:6px}
 .iconbtn:hover{background:var(--mist)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-family:inherit;font-weight:600;
@@ -612,6 +615,7 @@ footer .legal a:hover{color:#fff}
 
 <header class="hero wrap" id="top">
   <div style="position:relative;z-index:2">
+    <div id="ctry" style="margin:0 0 14px -11px"></div>
     <h1 id="h1"></h1>
     <div class="status" style="opacity:0;animation:fade 1s .5s forwards"><span id="status"></span></div>
     <div class="hero-foot">
@@ -697,7 +701,7 @@ footer .legal a:hover{color:#fff}
   </div>
 </section>
 
-<section class="sec" id="next" style="padding-top:40px">
+<section hidden class="sec" id="next" style="padding-top:40px">
   <div class="wrap">
     <h2 class="sec-h rv" data-t="nextHead"></h2>
     <p class="sec-p rv" data-t="nextText"></p>
@@ -730,6 +734,9 @@ const MODE = {
   train:   { sym: "hophio.train", c: "var(--tram)", ci: "#fff" },
   inter:   { sym: "bus.fill", c: "var(--inter)", ci: "#fff" },
   ferry:   { sym: "ferry.fill", c: "var(--ferry)", ci: "#fff" },
+  /* 1.2: only on the Nordic tabs (Estonia lists its own eight) */
+  metro:   { sym: "tram.fill.tunnel", c: "var(--trolley)", ci: "#fff" },
+  rail:    { sym: "hophio.train", c: "var(--train)", ci: "#fff" },
 };
 /* The trolleybus is Apple's bus with two poles on top, as in the app. */
 const POLES = `<svg class="poles" viewBox="0 0 100 100" aria-hidden="true"><path d="M36.8 1 L26 -16 M54.8 1 L44 -16" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>`;
@@ -917,12 +924,290 @@ T.ru.storeCta = "Скачать в App Store"; T.en.sPinH = "Pin anywhere"; T.en
 T.en.storeCta = "Download on the App Store"; T.et.sPinH = "Nööpnõel kuhu tahes"; T.et.sPinP = "Hoia sõrme kaardil – nööpnõel kukub ja teekonnad sinna on valmis. Ka seal, kus aadressi pole."; T.et.sPinShot = "nööpnõel kaardil";
 T.et.storeCta = "Laadi alla App Store’ist";
 T.ru.nextLbl = "Следующая: "; T.en.nextLbl = "Next: "; T.et.nextLbl = "Järgmine: ";
+/* 1.2 draft: Finnish, Swedish and Norwegian (Bokmål). Each starts as a copy of English, so a
+   text not written here yet shows in English rather than not at all. */
+const clone = (o) => JSON.parse(JSON.stringify(o));
+T.fi = Object.assign(clone(T.en), {
+  navPrice: "Hinta", whyHead: "Miksi HOPHIO.", whyText: "Mitä se tekee, mitä muut liikennesovellukset eivät tee.",
+  whys: [["Liikkuu kuin oikeasti", "Kulkuneuvot liukuvat linjaansa pitkin päivitysten välissä, joten näet, missä omasi oikeasti on."],
+    ["Kertoo, milloin jäädä pois", "Puhelin värisee ennen pysäkkiäsi. Katso ikkunasta, älä ruutua."],
+    ["Lukitusnäytöllä", "Minuutit pysäkillesi Dynamic Islandissa ja lukitusnäytöllä avaamatta sovellusta."],
+    ["Toimii ilman nettiä", "Aikataulu on puhelimessasi. Ei kenttää, ajat ovat silti tallessa."],
+    ["Koko Viro", "Kaupunki- ja maakuntabussit, kaukobussit, junat ja lautat virallisesta avoimesta datasta."],
+    ["Aikataulu mille päivälle tahansa", "Mikä tahansa linja, mikä tahansa pysäkki, tunti tunnilta: tänään, huomenna tai ensi lauantaina."],
+    ["”Matkalla, perillä 18.40”", "Lähetä, millä kulkuneuvolla olet ja milloin olet perillä. Vastaanottaja näkee matkan, ja HOPHIOssa itse kulkuneuvon tulossa."],
+    ["Widget", "Matkasi ja lähimmät pysäkit kotinäytöllä, minuutit laskevat."],
+    ["Ilman portaita", "Reitit ilman portaita lastenvaunuille tai pyörätuolille, ja vain mieleisilläsi kulkuneuvoilla."]],
+  nextHead: "Mitä seuraavaksi.", nextText: "Nyt koko Viro. Seuraavaksi haluamme naapurit, jotta yhdellä sovelluksella pääsee myös ulkomaille.",
+  nexts: [["globe", "Helsinki", "Lautta ja Suomen liikenne yhdessä sovelluksessa"], ["hophio.train", "Junat livenä", "Aikataulu on jo mukana, haluamme lisätä sijainnit"], ["globe", "Lisää kieliä", "Kun HOPHIO tulee uusiin paikkoihin"]],
+  closeBig: "Sulje", tapHint: "Kokeile napauttamalla ruutua", bye: "Kiitos kyydistä.", byeS: "Hyvää matkaa.",
+  priceHead: "Ilmainen. Tai 0,99 € ensimmäiseltä vuodelta.", priceText: "Kaikki toimii ilmaiseksi. HOPHIO Plus poistaa mainokset ja auttaa sovellusta kasvamaan.",
+  plans: [["Ilmainen", "0 €", "", ["Kaikki ominaisuudet", "Live-kartta ja lähdöt", "Matkaopas ja poistumismuistutus", "Mainoksilla"]], ["HOPHIO Plus", "0,99 €", "ensimmäinen vuosi", ["Kaikki ilmaisversiosta", "Ei mainoksia", "Tukee pientä itsenäistä sovellusta", "Peru milloin tahansa"]]],
+  review: "Tarkastuksessa", navHow: "Näin se toimii", navTransport: "Liikenne", navFamily: "Helppo", navApps: "Sovellukset",
+  h1: ["Koko Viro", "Yksi sovellus"],
+  lead: "Ensimmäiseltä pysäkiltä ovellesi. <b>HOPHIO opastaa koko matkan: milloin lähteä, missä vaihtaa ja milloin jäädä pois.</b>",
+  status: "<b>App Storessa</b> iPhonelle", cta: "Katso, miten se toimii", howHead: "Näin se toimii.", howText: "Kartalta ovelle, ja aikataulu mille päivälle tahansa.",
+  trHead: "Koko Viro yhdellä kartalla.", trText: "Kaupungit, maakunnat ja saaret. Kahdeksan liikennemuotoa, kukin omalla värillään, kuten sovelluksessa.",
+  offline: "Lataa oma alueesi, niin aikataulut toimivat ilman nettiä.",
+  modes: { tram: ["Raitiovaunu", "Tallinna"], trolley: ["Johdinauto", "Tallinna"], bus: ["Kaupunkibussi", "Tallinna, Tartto, Pärnu, Narva ja muut"], county: ["Maakuntabussi", "Kaikki 15 maakuntaa"], night: ["Yöbussi", "Tallinna"], train: ["Juna", "Elron koko maassa"], inter: ["Kaukoliikenteen bussi", "Kaupunkien välillä, Riika, Vilna"], ferry: ["Lautta", "Saarenmaa, Hiidenmaa ja pikkusaaret"] },
+  feats: { pin: ["Nasta minne tahansa", "reitit sekunnissa"], star: ["Omat matkat", "yksi napautus"], bell: ["Muistuttaa jäämään pois", "puhelin värisee ennen pysäkkiäsi"], swap: ["Vaihdot", "lyhin kävely"], where: "Oikeat linjat Viru keskuksen ympärillä avoimista aikatauluista" },
+  famHead: "Helppo kaikille.", famText: "Selkeät sanat ja isot painikkeet: äiti, opiskelija ja turisti ymmärtävät heti.",
+  rows: [["Iso ja selkeä.", "Isoa tekstiä ja isoja painikkeita, helppo lukea liikkeellä. Kasvaa iPhonesi tekstikoon mukana."], ["Yksityinen.", "Ei tiliä, ei rekisteröitymistä. Sijaintisi pysyy puhelimessasi."], ["Tehty iPhonelle.", "Lukitusnäyttö, Dynamic Island ja widget: matkasi avaamatta sovellusta."], ["Omalla kielelläsi.", "Eesti, English, Русский, Suomi, Svenska ja Norsk, vaihda milloin tahansa."]],
+  priv: ["Ei tiliä", "Ei seurantaa", "Sijainti puhelimessa"], words: ["Pysäkki", "Hållplats", "Stop"],
+  appsHead: "Sovelluksemme.", appsText: "HOPHIO ja muut saman tekijän sovellukset.", store: "Katso App Storessa", soon: "Tulossa pian", dev: "Kehitteillä",
+  legal: ["Tietosuoja", "Käyttöehdot", "Tuki"],
+  foot: "HOPHIO on itsenäinen sovellus, ei Viron valtion, kaupunkien tai liikennöitsijöiden virallinen sovellus.",
+  data: "Aikataulut: Viron virallinen avoin GTFS-data. Kulkuneuvojen sijainnit Tallinnassa: kaupungin julkinen syöte.",
+  la: [["Mene pysäkille ”Vabriku”", "3 min · perillä 12.53"], ["Olet pysäkillä ”Vabriku”", "T4 tulossa · 2 pysäkin päässä"], ["Jää pois: ”Kelmiküla”", "Seuraava pysäkki on sinun"]],
+  s0h: "Näe kulkuneuvosi", s0p: "Missä se on juuri nyt: Tallinnassa livenä, muissa kaupungeissa aikataulun mukaan.", s0shot: "kartta",
+  s1h: "Minne mennään?", s1p: "Osoite, paikka tai piste kartalla. Reitit ovat valmiina parissa sekunnissa.", s1shot: "”Minne mennään?” -haku",
+  s2h: "Paras reitti", s2p: "”Suositeltu” – vähemmän vaihtoja eikä turhaa odottelua. Vieressä rehellisesti: ”Nopein”, ”Perillä ensin”.", s2shot: "vaihtoehdot",
+  s3h: "Mennään", s3p: "Kertoo, milloin lähteä kotoa, ja opastaa pysäkille.", s3shot: "kävely pysäkille",
+  s4h: "Puhelin taskuun", s4p: "Huomaa itse, että nousit kyytiin. Pysäkit perille asti lukitusnäytöllä ja Dynamic Islandissa.", s4shot: "lukitusnäyttö",
+  s5h: "Seuraava on sinun", s5p: "Värinä hyvissä ajoin. Sitten kävellen ovelle.", s5shot: "Dynamic Island",
+  s6h: "Aikataulu mille päivälle tahansa", s6p: "Mikä tahansa linja, mikä tahansa pysäkki, tunti tunnilta: tänään, huomenna tai ensi lauantaina.", s6shot: "aikataulu",
+  sPinH: "Nasta minne tahansa", sPinP: "Pidä sormea kartalla – nasta putoaa ja reitit sinne ovat valmiina. Myös siellä, missä ei ole osoitetta.", sPinShot: "nasta kartalla",
+  oopsWhyH: "Eksyitkö? Uusi reitti on jo valmiina", oopsH: "Menikö jotain pieleen?", oopsP: "Myöhästyit, nousit väärään, ajoit pysäkin ohi – HOPHIO löytää reitin siitä, missä olet. Ilman nappeja ja kysymyksiä.",
+  slgH: "Vähemmän etsimistä.\nEnemmän liikkumista.", slgP: "Oppaasi joukkoliikenteessä koko Virossa, ensimmäiseltä pysäkiltä ovellesi.",
+  storeCta: "Lataa App Storesta", nextLbl: "Seuraava: ", liveCap: "Tallinnassa jokainen kulkuneuvo liikkuu kartalla myös livenä.",
+});
+T.sv = Object.assign(clone(T.en), {
+  navPrice: "Pris", whyHead: "Varför HOPHIO.", whyText: "Det den gör som andra trafikappar inte gör.",
+  whys: [["Rör sig som på riktigt", "Fordonen glider längs sina linjer mellan uppdateringarna, så du ser var ditt verkligen är."],
+    ["Säger till när du ska kliva av", "Telefonen surrar före din hållplats. Titta ut genom fönstret, inte på skärmen."],
+    ["På låsskärmen", "Minuter till din hållplats i Dynamic Island och på låsskärmen, utan att öppna appen."],
+    ["Fungerar utan internet", "Tidtabellen finns i telefonen. Ingen täckning, tiderna finns ändå kvar."],
+    ["Hela Estland", "Stads- och länsbussar, långfärdsbussar, tåg och färjor, från officiella öppna data."],
+    ["Tidtabell för vilken dag som helst", "Vilken linje som helst, vilken hållplats som helst, timme för timme: i dag, i morgon eller nästa lördag."],
+    ["”På väg, framme 18.40”", "Skicka vilket fordon du åker med och när du är framme. Mottagaren ser resan, och i HOPHIO själva fordonet på väg."],
+    ["Widget", "Dina resor och hållplatserna nära dig på hemskärmen, minuterna räknar ner."],
+    ["Utan trappor", "Vägar utan trappor för barnvagn eller rullstol, och bara de färdmedel du gillar."]],
+  nextHead: "Vad händer härnäst.", nextText: "Nu hela Estland. Härnäst vill vi ha grannländerna, så att en app tar dig utomlands också.",
+  nexts: [["globe", "Helsingfors", "Färjan och finsk kollektivtrafik i en app"], ["hophio.train", "Tåg i realtid", "Tidtabellen finns, vi vill lägga till positionerna"], ["globe", "Fler språk", "När HOPHIO kommer till nya platser"]],
+  closeBig: "Stäng", tapHint: "Tryck på skärmen och prova", bye: "Tack för att du åkte med.", byeS: "Trevlig resa.",
+  priceHead: "Gratis. Eller 0,99 € första året.", priceText: "Allt fungerar gratis. HOPHIO Plus tar bort reklamen och hjälper appen att växa.",
+  plans: [["Gratis", "0 €", "", ["Alla funktioner", "Livekarta och avgångar", "Reseguide och avstigningspåminnelse", "Med reklam"]], ["HOPHIO Plus", "0,99 €", "första året", ["Allt i Gratis", "Ingen reklam", "Stöder en liten oberoende app", "Avsluta när som helst"]]],
+  review: "Granskas", navHow: "Så funkar det", navTransport: "Trafik", navFamily: "Enkel", navApps: "Appar",
+  h1: ["Hela Estland", "En app"],
+  lead: "Från första hållplatsen till din dörr. <b>HOPHIO guidar dig genom hela resan: när du ska gå, var du byter och när du kliver av.</b>",
+  status: "<b>På App Store</b> för iPhone", cta: "Se hur det funkar", howHead: "Så funkar det.", howText: "Från kartan till dörren, och tidtabellen för vilken dag som helst.",
+  trHead: "Hela Estland på en karta.", trText: "Städer, län och öar. Åtta slags trafik, var och en i sin egen färg, som i appen.",
+  offline: "Ladda ner ditt område så fungerar tidtabellerna utan internet.",
+  modes: { tram: ["Spårvagn", "Tallinn"], trolley: ["Trådbuss", "Tallinn"], bus: ["Stadsbuss", "Tallinn, Tartu, Pärnu, Narva med flera"], county: ["Länsbuss", "Alla 15 län"], night: ["Nattbuss", "Tallinn"], train: ["Tåg", "Elron i hela landet"], inter: ["Långfärdsbuss", "Mellan städerna, Riga, Vilnius"], ferry: ["Färja", "Ösel, Dagö och småöarna"] },
+  feats: { pin: ["Nål var som helst", "vägar på en sekund"], star: ["Mina resor", "ett tryck"], bell: ["Påminner dig att kliva av", "telefonen surrar före din hållplats"], swap: ["Byten", "kortaste promenaden"], where: "De riktiga linjerna kring Viru keskus, från de öppna tidtabellerna" },
+  famHead: "Enkel för alla.", famText: "Tydliga ord och stora knappar: en mamma, en student och en turist förstår direkt.",
+  rows: [["Stor och tydlig.", "Stor text och stora knappar, lätt att läsa i farten. Växer med textstorleken på din iPhone."], ["Privat.", "Inget konto, ingen registrering. Din plats stannar i telefonen."], ["Gjord för iPhone.", "Låsskärmen, Dynamic Island och en widget: din resa utan att öppna appen."], ["På ditt språk.", "Eesti, English, Русский, Suomi, Svenska och Norsk, byt när du vill."]],
+  priv: ["Inget konto", "Ingen spårning", "Platsen i telefonen"], words: ["Hållplats", "Pysäkki", "Stop"],
+  appsHead: "Våra appar.", appsText: "HOPHIO och de andra från samma skapare.", store: "Visa på App Store", soon: "Kommer snart", dev: "Under utveckling",
+  legal: ["Integritetspolicy", "Användarvillkor", "Support"],
+  foot: "HOPHIO är en oberoende app, inte en officiell app från estniska staten, städerna eller trafikföretagen.",
+  data: "Tidtabeller: Estlands officiella öppna GTFS-data. Fordonspositioner i Tallinn: stadens öppna flöde.",
+  la: [["Gå till ”Vabriku”", "3 min · framme 12.53"], ["Du är vid ”Vabriku”", "T4 kommer · 2 hållplatser bort"], ["Kliv av: ”Kelmiküla”", "Nästa hållplats är din"]],
+  s0h: "Se din trafik", s0p: "Var den är just nu: i realtid i Tallinn, enligt tidtabellen i andra städer.", s0shot: "kartan",
+  s1h: "Vart ska du?", s1p: "En adress, en plats eller en punkt på kartan. Vägarna är klara på ett par sekunder.", s1shot: "sökningen ”Vart ska du?”",
+  s2h: "Bästa vägen", s2p: "”Rekommenderad” har färre byten och ingen onödig väntan. Bredvid, ärligt: ”Snabbast”, ”Framme först”.", s2shot: "alternativen",
+  s3h: "Kör", s3p: "Säger när du ska gå hemifrån och leder dig till hållplatsen.", s3shot: "promenad till hållplatsen",
+  s4h: "Telefonen i fickan", s4p: "Märker själv att du klivit på. Hållplatserna fram till din på låsskärmen och i Dynamic Island.", s4shot: "låsskärmen",
+  s5h: "Nästa är din", s5p: "Ett surr i god tid. Sedan till fots till dörren.", s5shot: "Dynamic Island",
+  s6h: "Tidtabell för vilken dag som helst", s6p: "Vilken linje som helst, vilken hållplats som helst, timme för timme: i dag, i morgon eller nästa lördag.", s6shot: "tidtabellen",
+  sPinH: "Nål var som helst", sPinP: "Håll fingret på kartan – en nål faller och vägarna dit är klara. Även där det inte finns någon adress.", sPinShot: "en nål på kartan",
+  oopsWhyH: "Gått vilse? En ny väg är redan klar", oopsH: "Gick något fel?", oopsP: "Sen, fel buss, åkte förbi hållplatsen – HOPHIO hittar vägen från där du är. Inga knappar, inga frågor.",
+  slgH: "Mindre letande.\nMer åkande.", slgP: "Din guide i kollektivtrafiken i hela Estland, från första hållplatsen till din dörr.",
+  storeCta: "Hämta i App Store", nextLbl: "Nästa: ", liveCap: "Och i Tallinn rör sig varje fordon på kartan i realtid.",
+});
+T.nb = Object.assign(clone(T.en), {
+  navPrice: "Pris", whyHead: "Hvorfor HOPHIO.", whyText: "Det den gjør som andre reiseapper ikke gjør.",
+  whys: [["Beveger seg som i virkeligheten", "Kjøretøyene glir langs linjene sine mellom oppdateringene, så du ser hvor ditt faktisk er."],
+    ["Sier fra når du skal gå av", "Telefonen vibrerer før holdeplassen din. Se ut av vinduet, ikke på skjermen."],
+    ["På låseskjermen", "Minutter til holdeplassen din i Dynamic Island og på låseskjermen, uten å åpne appen."],
+    ["Virker uten internett", "Rutetidene ligger på telefonen. Ingen dekning, tidene er der likevel."],
+    ["Hele Estland", "By- og fylkesbusser, ekspressbusser, tog og ferjer, fra offisielle åpne data."],
+    ["Rutetider for hvilken som helst dag", "Hvilken som helst linje, hvilken som helst holdeplass, time for time: i dag, i morgen eller neste lørdag."],
+    ["«På vei, fremme 18.40»", "Send hva du sitter på og når du er fremme. Mottakeren ser turen, og i HOPHIO selve kjøretøyet på vei."],
+    ["Widget", "Turene dine og holdeplassene nær deg på Hjem-skjermen, minuttene teller ned."],
+    ["Trinnfritt", "Ruter uten trapper for barnevogn eller rullestol, og bare de transportmidlene du liker."]],
+  nextHead: "Hva skjer videre.", nextText: "Nå hele Estland. Videre vil vi ha nabolandene, så én app tar deg med til utlandet også.",
+  nexts: [["globe", "Helsingfors", "Ferjen og finsk kollektivtrafikk i én app"], ["hophio.train", "Tog i sanntid", "Rutetidene er med, vi vil legge til posisjonene"], ["globe", "Flere språk", "Når HOPHIO kommer til nye steder"]],
+  closeBig: "Lukk", tapHint: "Trykk på skjermen og prøv", bye: "Takk for turen.", byeS: "God tur.",
+  priceHead: "Gratis. Eller 0,99 € det første året.", priceText: "Alt virker gratis. HOPHIO Plus fjerner reklamen og hjelper appen å vokse.",
+  plans: [["Gratis", "0 €", "", ["Alle funksjoner", "Sanntidskart og avganger", "Reiseguide og påminnelse om å gå av", "Med reklame"]], ["HOPHIO Plus", "0,99 €", "første år", ["Alt i Gratis", "Ingen reklame", "Støtter en liten uavhengig app", "Avslutt når som helst"]]],
+  review: "Til vurdering", navHow: "Slik virker det", navTransport: "Transport", navFamily: "Enkel", navApps: "Apper",
+  h1: ["Hele Estland", "Én app"],
+  lead: "Fra første holdeplass til døra. <b>HOPHIO guider deg gjennom hele turen: når du skal gå, hvor du bytter og når du går av.</b>",
+  status: "<b>På App Store</b> for iPhone", cta: "Se hvordan det virker", howHead: "Slik virker det.", howText: "Fra kartet til døra, og rutetidene for hvilken som helst dag.",
+  trHead: "Hele Estland på ett kart.", trText: "Byer, fylker og øyer. Åtte slags transport, hver i sin egen farge, som i appen.",
+  offline: "Last ned området ditt, så virker rutetidene uten internett.",
+  modes: { tram: ["Trikk", "Tallinn"], trolley: ["Trolleybuss", "Tallinn"], bus: ["Bybuss", "Tallinn, Tartu, Pärnu, Narva og flere"], county: ["Fylkesbuss", "Alle 15 fylker"], night: ["Nattbuss", "Tallinn"], train: ["Tog", "Elron i hele landet"], inter: ["Ekspressbuss", "Mellom byene, Riga, Vilnius"], ferry: ["Ferje", "Saaremaa, Hiiumaa og småøyene"] },
+  feats: { pin: ["Nål hvor som helst", "ruter på et sekund"], star: ["Mine turer", "ett trykk"], bell: ["Minner deg på å gå av", "telefonen vibrerer før holdeplassen din"], swap: ["Bytter", "korteste gange"], where: "De ekte linjene rundt Viru keskus, fra de åpne rutetidene" },
+  famHead: "Enkel for alle.", famText: "Klare ord og store knapper: en mamma, en student og en turist skjønner det med en gang.",
+  rows: [["Stor og tydelig.", "Stor tekst og store knapper, lett å lese på farten. Vokser med tekststørrelsen på iPhonen din."], ["Privat.", "Ingen konto, ingen registrering. Posisjonen din blir på telefonen."], ["Laget for iPhone.", "Låseskjermen, Dynamic Island og en widget: turen din uten å åpne appen."], ["På ditt språk.", "Eesti, English, Русский, Suomi, Svenska og Norsk, bytt når du vil."]],
+  priv: ["Ingen konto", "Ingen sporing", "Posisjonen på telefonen"], words: ["Holdeplass", "Hållplats", "Stop"],
+  appsHead: "Appene våre.", appsText: "HOPHIO og de andre fra samme skaper.", store: "Se i App Store", soon: "Kommer snart", dev: "Under utvikling",
+  legal: ["Personvern", "Vilkår for bruk", "Støtte"],
+  foot: "HOPHIO er en uavhengig app, ikke en offisiell app fra den estiske staten, byene eller transportselskapene.",
+  data: "Rutetider: Estlands offisielle åpne GTFS-data. Kjøretøyposisjoner i Tallinn: byens åpne strøm.",
+  la: [["Gå til «Vabriku»", "3 min · fremme 12.53"], ["Du er ved «Vabriku»", "T4 kommer · 2 holdeplasser unna"], ["Gå av: «Kelmiküla»", "Neste holdeplass er din"]],
+  s0h: "Se transporten din", s0p: "Hvor den er akkurat nå: i sanntid i Tallinn, etter rutetidene i andre byer.", s0shot: "kartet",
+  s1h: "Hvor skal du?", s1p: "En adresse, et sted eller et punkt på kartet. Rutene er klare på et par sekunder.", s1shot: "søket «Hvor skal du?»",
+  s2h: "Den beste ruten", s2p: "«Anbefalt» har færre bytter og ingen unødig venting. Ved siden av, ærlig: «Raskest», «Fremme først».", s2shot: "alternativene",
+  s3h: "Kjør", s3p: "Sier når du skal gå hjemmefra og leder deg til holdeplassen.", s3shot: "gange til holdeplassen",
+  s4h: "Telefonen i lomma", s4p: "Merker selv at du gikk på. Holdeplassene frem til din på låseskjermen og i Dynamic Island.", s4shot: "låseskjermen",
+  s5h: "Neste er din", s5p: "En vibrasjon i god tid. Så til fots til døra.", s5shot: "Dynamic Island",
+  s6h: "Rutetider for hvilken som helst dag", s6p: "Hvilken som helst linje, hvilken som helst holdeplass, time for time: i dag, i morgen eller neste lørdag.", s6shot: "rutetidene",
+  sPinH: "Nål hvor som helst", sPinP: "Hold fingeren på kartet – en nål faller og rutene dit er klare. Også der det ikke finnes noen adresse.", sPinShot: "en nål på kartet",
+  oopsWhyH: "Gått deg vill? En ny rute er allerede klar", oopsH: "Gikk noe galt?", oopsP: "Sent ute, feil buss, kjørte forbi holdeplassen – HOPHIO finner veien fra der du er. Ingen knapper, ingen spørsmål.",
+  slgH: "Mindre leting.\nMer reising.", slgP: "Din guide i kollektivtrafikken i hele Estland, fra første holdeplass til døra.",
+  storeCta: "Last ned fra App Store", nextLbl: "Neste: ", liveCap: "Og i Tallinn beveger hvert kjøretøy seg på kartet i sanntid.",
+});
+/* Six languages now: the "In your language" row says so in the first three too. */
+T.en.rows[3][1] = "Eesti, English, Русский, Suomi, Svenska and Norsk, switch any time.";
+T.et.rows[3][1] = "Eesti, English, Русский, Suomi, Svenska ja Norsk, vaheta millal tahes.";
+T.ru.rows[3][1] = "Eesti, English, Русский, Suomi, Svenska и Norsk, переключайте в любой момент.";
+
+/* ---------- 1.2 draft: country tabs ---------- */
+/* Estonia keeps the texts above as they are; Finland, Sweden and Norway take theirs from
+   NORD over them. Kinds: the keys of `modes`, in that order. */
+const COUNTRIES = ["ee", "fi", "se", "no"];
+const CLABEL = { ee: "EE", fi: "FI", se: "SE", no: "NO" };
+/* Local colours only where verified (HSL in Finland, Ruter in Norway); the rest as in Estonia. */
+const CCOL = {   // 23.12: as the app paints the capital's network (NetworkPalette.swift)
+  fi: { metro: "#FF6319", tram: "#00985F", bus: "#007AC9", county: "#007AC9", train: "#8C4799", rail: "#00A149", ferry: "#00B9E4" },
+  se: { metro: "#007DB8", bus: "#D2471C", county: "#D2471C", train: "#CC417F", ferry: "#95C11F" },
+  no: { metro: "#EC700C", tram: "#0B91EF", bus: "#E60000", county: "#76A300", train: "#00367F", ferry: "#0C6693" } };
+const NEXTS_ICONS = ["dot.radiowaves.left.and.right", "hophio.train", "globe"];
+const NORD = {
+  en: {
+    all: { fi: "All of Finland", se: "All of Sweden", no: "All of Norway" },
+    map: { fi: "All of Finland on one map.", se: "All of Sweden on one map.", no: "All of Norway on one map." },
+    tr: "Cities, regions and islands. Every kind of transport in its own colour, as in the app.",
+    off: { fi: "Download your region (maakunta) and the timetables work without internet.", se: "Download your county (län) and the timetables work without internet.", no: "Download your county (fylke) and the timetables work without internet." },
+    next: { fi: "Now all of Finland by the timetable. Next we want vehicles moving live wherever the operator publishes their positions.", se: "Now all of Sweden by the timetable. Next we want vehicles moving live wherever the operator publishes their positions.", no: "Now all of Norway by the timetable. Next we want vehicles moving live wherever the operator publishes their positions." },
+    nexts: [["Live vehicles", "Where the operator publishes positions"], ["Live trains", "Moving on the map, where the data is open"], ["More languages", "As HOPHIO comes to new places"]],
+    foot: { fi: "HOPHIO is an independent app, not an official app of the Finnish state, its cities or transport operators.", se: "HOPHIO is an independent app, not an official app of the Swedish state, its cities or transport operators.", no: "HOPHIO is an independent app, not an official app of the Norwegian state, its cities or transport operators." },
+    data: { fi: "Timetables and live positions: open data from HSL, Föli, Nysse (Tampere) and the Waltti cities; trains from Fintraffic (digitraffic.fi). CC BY 4.0.", se: "Timetables and live positions: open data from Trafiklab (Samtrafiken), CC0.", no: "Timetables and live positions: open data from Entur, NLOD." },
+    slg: { fi: "Your guide on public transport across Finland, from the first stop to your door.", se: "Your guide on public transport across Sweden, from the first stop to your door.", no: "Your guide on public transport across Norway, from the first stop to your door." },
+    why4: "City and regional buses, metro, trams, trains and ferries, from the official open data.",
+    s0p: "Where it is right now: live where the operator publishes it, by the timetable elsewhere.",
+    modes: {
+      fi: { metro: ["Metro", "Helsinki and Espoo"], tram: ["Tram", "Helsinki and Tampere"], bus: ["City bus", "Every big city"], county: ["Regional bus", "Around the cities"], train: ["Commuter train", "Helsinki region"], rail: ["Train", "VR, all over the country"], ferry: ["Ferry", "Suomenlinna and the archipelago"] },
+      se: { metro: ["Metro", "Tunnelbana, Stockholm"], tram: ["Tram and light rail", "Stockholm, Gothenburg, Norrköping, Lund"], bus: ["City bus", "Every city"], county: ["Regional bus", "Every county"], train: ["Train", "SJ and regional trains"], ferry: ["Boat and ferry", "Waxholm boats, Gotland ferries, Strömstad – Sandefjord"] },
+      no: { metro: ["Metro", "T-bane, Oslo"], tram: ["Tram and light rail", "Oslo, Bergen (Bybanen), Trondheim"], bus: ["City bus", "Oslo and every city"], county: ["County bus", "Every county"], train: ["Train", "Vy and other operators"], ferry: ["Ferry and express boat", "Fjords, the coast, Sandefjord – Strömstad"] },
+    },
+  },
+  et: {
+    all: { fi: "Kogu Soome", se: "Kogu Rootsi", no: "Kogu Norra" },
+    map: { fi: "Kogu Soome ühel kaardil.", se: "Kogu Rootsi ühel kaardil.", no: "Kogu Norra ühel kaardil." },
+    tr: "Linnad, piirkonnad ja saared. Iga liik transporti oma värvis, nagu rakenduses.",
+    off: { fi: "Laadi alla oma maakond (maakunta) ja sõiduplaanid töötavad ilma internetita.", se: "Laadi alla oma lään (län) ja sõiduplaanid töötavad ilma internetita.", no: "Laadi alla oma maakond (fylke) ja sõiduplaanid töötavad ilma internetita." },
+    next: { fi: "Nüüd kogu Soome sõiduplaani järgi. Edasi tahame sõidukeid kaardil reaalajas, kus vedaja oma asukohti avaldab.", se: "Nüüd kogu Rootsi sõiduplaani järgi. Edasi tahame sõidukeid kaardil reaalajas, kus vedaja oma asukohti avaldab.", no: "Nüüd kogu Norra sõiduplaani järgi. Edasi tahame sõidukeid kaardil reaalajas, kus vedaja oma asukohti avaldab." },
+    nexts: [["Sõidukid reaalajas", "Kus vedaja asukohti avaldab"], ["Rongid reaalajas", "Liiguvad kaardil, kus andmed on avatud"], ["Rohkem keeli", "Kui HOPHIO jõuab uutesse kohtadesse"]],
+    foot: { fi: "HOPHIO on sõltumatu rakendus, mitte Soome riigi, linnade ega vedajate ametlik rakendus.", se: "HOPHIO on sõltumatu rakendus, mitte Rootsi riigi, linnade ega vedajate ametlik rakendus.", no: "HOPHIO on sõltumatu rakendus, mitte Norra riigi, linnade ega vedajate ametlik rakendus." },
+    data: { fi: "Sõiduplaanid ja asukohad: HSL-i, Föli, Nysse (Tampere) ja Waltti linnade avaandmed; rongid Fintrafficult (digitraffic.fi). CC BY 4.0.", se: "Sõiduplaanid ja asukohad: Trafiklabi (Samtrafiken) avaandmed, CC0.", no: "Sõiduplaanid ja asukohad: Enturi avaandmed, NLOD." },
+    slg: { fi: "Sinu teejuht ühistranspordis üle Soome, esimesest peatusest ukseni.", se: "Sinu teejuht ühistranspordis üle Rootsi, esimesest peatusest ukseni.", no: "Sinu teejuht ühistranspordis üle Norra, esimesest peatusest ukseni." },
+    why4: "Linna- ja regionaalbussid, metroo, trammid, rongid ja praamid ametlikest avaandmetest.",
+    s0p: "Kus see praegu on: reaalajas seal, kus vedaja seda avaldab, mujal sõiduplaani järgi.",
+    modes: {
+      fi: { metro: ["Metroo", "Helsingi ja Espoo"], tram: ["Tramm", "Helsingi ja Tampere"], bus: ["Linnabuss", "Kõik suured linnad"], county: ["Regionaalbuss", "Linnade ümbruses"], train: ["Lähirong", "Helsingi piirkond"], rail: ["Rong", "VR üle Soome"], ferry: ["Praam", "Suomenlinna ja saarestik"] },
+      se: { metro: ["Metroo", "Tunnelbana, Stockholm"], tram: ["Tramm ja kergraudtee", "Stockholm, Göteborg, Norrköping, Lund"], bus: ["Linnabuss", "Kõik linnad"], county: ["Regionaalbuss", "Kõik läänid"], train: ["Rong", "SJ ja regionaalrongid"], ferry: ["Laev ja praam", "Waxholmi laevad, Gotlandi praamid, Strömstad – Sandefjord"] },
+      no: { metro: ["Metroo", "T-bane, Oslo"], tram: ["Tramm ja kergraudtee", "Oslo, Bergen (Bybanen), Trondheim"], bus: ["Linnabuss", "Oslo ja kõik linnad"], county: ["Maakonnabuss", "Kõik maakonnad"], train: ["Rong", "Vy ja teised vedajad"], ferry: ["Praam ja kiirlaev", "Fjordid, rannik, Sandefjord – Strömstad"] },
+    },
+  },
+  ru: {
+    all: { fi: "Вся Финляндия", se: "Вся Швеция", no: "Вся Норвегия" },
+    map: { fi: "Вся Финляндия на одной карте.", se: "Вся Швеция на одной карте.", no: "Вся Норвегия на одной карте." },
+    tr: "Города, регионы и острова. Каждый вид транспорта в своём цвете, как в приложении.",
+    off: { fi: "Скачайте свою область (maakunta), и расписания работают без интернета.", se: "Скачайте свой лен (län), и расписания работают без интернета.", no: "Скачайте свою губернию (fylke), и расписания работают без интернета." },
+    next: { fi: "Сейчас вся Финляндия по расписанию. Дальше хотим транспорт на карте вживую – там, где перевозчик публикует его местоположение.", se: "Сейчас вся Швеция по расписанию. Дальше хотим транспорт на карте вживую – там, где перевозчик публикует его местоположение.", no: "Сейчас вся Норвегия по расписанию. Дальше хотим транспорт на карте вживую – там, где перевозчик публикует его местоположение." },
+    nexts: [["Транспорт вживую", "Где перевозчик публикует местоположение"], ["Поезда вживую", "Движутся по карте, где данные открыты"], ["Больше языков", "Когда HOPHIO придёт в новые места"]],
+    foot: { fi: "HOPHIO – независимое приложение, не официальное приложение государства Финляндии, городов или перевозчиков.", se: "HOPHIO – независимое приложение, не официальное приложение государства Швеции, городов или перевозчиков.", no: "HOPHIO – независимое приложение, не официальное приложение государства Норвегии, городов или перевозчиков." },
+    data: { fi: "Расписания и местоположение: открытые данные HSL, Föli, Nysse (Тампере) и городов Waltti; поезда – Fintraffic (digitraffic.fi). CC BY 4.0.", se: "Расписания и местоположение: открытые данные Trafiklab (Samtrafiken), CC0.", no: "Расписания и местоположение: открытые данные Entur, NLOD." },
+    slg: { fi: "Ваш проводник в общественном транспорте по всей Финляндии, от первой остановки до двери.", se: "Ваш проводник в общественном транспорте по всей Швеции, от первой остановки до двери.", no: "Ваш проводник в общественном транспорте по всей Норвегии, от первой остановки до двери." },
+    why4: "Городские и региональные автобусы, метро, трамваи, поезда и паромы – из официальных открытых данных.",
+    s0p: "Где он сейчас: вживую там, где перевозчик это публикует, в других местах – по расписанию.",
+    modes: {
+      fi: { metro: ["Метро", "Хельсинки и Эспоо"], tram: ["Трамвай", "Хельсинки и Тампере"], bus: ["Городской автобус", "Все крупные города"], county: ["Региональный автобус", "Вокруг городов"], train: ["Пригородный поезд", "Район Хельсинки"], rail: ["Поезд", "VR по всей стране"], ferry: ["Паром", "Суоменлинна и шхеры"] },
+      se: { metro: ["Метро", "Tunnelbana, Стокгольм"], tram: ["Трамвай и лёгкое метро", "Стокгольм, Гётеборг, Норрчёпинг, Лунд"], bus: ["Городской автобус", "Все города"], county: ["Региональный автобус", "Все лены"], train: ["Поезд", "SJ и региональные поезда"], ferry: ["Катер и паром", "Катера Waxholm, паромы на Готланд, Стрёмстад – Сандефьорд"] },
+      no: { metro: ["Метро", "T-bane, Осло"], tram: ["Трамвай и лёгкое метро", "Осло, Берген (Bybanen), Тронхейм"], bus: ["Городской автобус", "Осло и все города"], county: ["Областной автобус", "Все губернии"], train: ["Поезд", "Vy и другие перевозчики"], ferry: ["Паром и скоростной катер", "Фьорды, побережье, Сандефьорд – Стрёмстад"] },
+    },
+  },
+  fi: {
+    all: { fi: "Koko Suomi", se: "Koko Ruotsi", no: "Koko Norja" },
+    map: { fi: "Koko Suomi yhdellä kartalla.", se: "Koko Ruotsi yhdellä kartalla.", no: "Koko Norja yhdellä kartalla." },
+    tr: "Kaupungit, alueet ja saaret. Jokainen liikennemuoto omalla värillään, kuten sovelluksessa.",
+    off: { fi: "Lataa oma maakuntasi, niin aikataulut toimivat ilman nettiä.", se: "Lataa oma läänisi (län), niin aikataulut toimivat ilman nettiä.", no: "Lataa oma fylkesi (fylke), niin aikataulut toimivat ilman nettiä." },
+    next: { fi: "Nyt koko Suomi aikataulun mukaan. Seuraavaksi haluamme kulkuneuvot kartalle livenä, missä liikennöitsijä julkaisee sijainnit.", se: "Nyt koko Ruotsi aikataulun mukaan. Seuraavaksi haluamme kulkuneuvot kartalle livenä, missä liikennöitsijä julkaisee sijainnit.", no: "Nyt koko Norja aikataulun mukaan. Seuraavaksi haluamme kulkuneuvot kartalle livenä, missä liikennöitsijä julkaisee sijainnit." },
+    nexts: [["Kulkuneuvot livenä", "Missä liikennöitsijä julkaisee sijainnit"], ["Junat livenä", "Liikkuvat kartalla, missä data on avointa"], ["Lisää kieliä", "Kun HOPHIO tulee uusiin paikkoihin"]],
+    foot: { fi: "HOPHIO on itsenäinen sovellus, ei Suomen valtion, kaupunkien tai liikennöitsijöiden virallinen sovellus.", se: "HOPHIO on itsenäinen sovellus, ei Ruotsin valtion, kaupunkien tai liikennöitsijöiden virallinen sovellus.", no: "HOPHIO on itsenäinen sovellus, ei Norjan valtion, kaupunkien tai liikennöitsijöiden virallinen sovellus." },
+    data: { fi: "Aikataulut ja sijainnit: HSL:n, Fölin, Nyssen (Tampere) ja Waltti-kaupunkien avoin data; junat Fintrafficilta (digitraffic.fi). CC BY 4.0.", se: "Aikataulut ja sijainnit: Trafiklabin (Samtrafiken) avoin data, CC0.", no: "Aikataulut ja sijainnit: Enturin avoin data, NLOD." },
+    slg: { fi: "Oppaasi joukkoliikenteessä koko Suomessa, ensimmäiseltä pysäkiltä ovellesi.", se: "Oppaasi joukkoliikenteessä koko Ruotsissa, ensimmäiseltä pysäkiltä ovellesi.", no: "Oppaasi joukkoliikenteessä koko Norjassa, ensimmäiseltä pysäkiltä ovellesi." },
+    why4: "Kaupunki- ja seutubussit, metro, raitiovaunut, junat ja lautat virallisesta avoimesta datasta.",
+    s0p: "Missä se on juuri nyt: livenä, missä liikennöitsijä sen julkaisee, muualla aikataulun mukaan.",
+    modes: {
+      fi: { metro: ["Metro", "Helsinki ja Espoo"], tram: ["Raitiovaunu", "Helsinki ja Tampere"], bus: ["Kaupunkibussi", "Kaikki suuret kaupungit"], county: ["Seutubussi", "Kaupunkien ympärillä"], train: ["Lähijuna", "Helsingin seutu"], rail: ["Juna", "VR koko maassa"], ferry: ["Lautta", "Suomenlinna ja saaristo"] },
+      se: { metro: ["Metro", "Tunnelbana, Tukholma"], tram: ["Raitiovaunu ja pikaraitiotie", "Tukholma, Göteborg, Norrköping, Lund"], bus: ["Kaupunkibussi", "Kaikki kaupungit"], county: ["Seutubussi", "Kaikki läänit"], train: ["Juna", "SJ ja aluejunat"], ferry: ["Vesibussi ja lautta", "Waxholmin veneet, Gotlannin lautat, Strömstad – Sandefjord"] },
+      no: { metro: ["Metro", "T-bane, Oslo"], tram: ["Raitiovaunu ja pikaraitiotie", "Oslo, Bergen (Bybanen), Trondheim"], bus: ["Kaupunkibussi", "Oslo ja kaikki kaupungit"], county: ["Seutubussi", "Kaikki fylket"], train: ["Juna", "Vy ja muut liikennöitsijät"], ferry: ["Lautta ja pikavene", "Vuonot, rannikko, Sandefjord – Strömstad"] },
+    },
+  },
+  sv: {
+    all: { fi: "Hela Finland", se: "Hela Sverige", no: "Hela Norge" },
+    map: { fi: "Hela Finland på en karta.", se: "Hela Sverige på en karta.", no: "Hela Norge på en karta." },
+    tr: "Städer, regioner och öar. Varje slags trafik i sin egen färg, som i appen.",
+    off: { fi: "Ladda ner ditt landskap (maakunta) så fungerar tidtabellerna utan internet.", se: "Ladda ner ditt län så fungerar tidtabellerna utan internet.", no: "Ladda ner ditt fylke så fungerar tidtabellerna utan internet." },
+    next: { fi: "Nu hela Finland enligt tidtabellen. Härnäst vill vi ha fordonen på kartan i realtid, där trafikföretaget publicerar positionerna.", se: "Nu hela Sverige enligt tidtabellen. Härnäst vill vi ha fordonen på kartan i realtid, där trafikföretaget publicerar positionerna.", no: "Nu hela Norge enligt tidtabellen. Härnäst vill vi ha fordonen på kartan i realtid, där trafikföretaget publicerar positionerna." },
+    nexts: [["Fordon i realtid", "Där trafikföretaget publicerar positioner"], ["Tåg i realtid", "Rör sig på kartan, där data är öppna"], ["Fler språk", "När HOPHIO kommer till nya platser"]],
+    foot: { fi: "HOPHIO är en oberoende app, inte en officiell app från finska staten, städerna eller trafikföretagen.", se: "HOPHIO är en oberoende app, inte en officiell app från svenska staten, städerna eller trafikföretagen.", no: "HOPHIO är en oberoende app, inte en officiell app från norska staten, städerna eller trafikföretagen." },
+    data: { fi: "Tidtabeller och positioner: öppna data från HSL, Föli, Nysse (Tammerfors) och Waltti-städerna; tåg från Fintraffic (digitraffic.fi). CC BY 4.0.", se: "Tidtabeller och positioner: öppna data från Trafiklab (Samtrafiken), CC0.", no: "Tidtabeller och positioner: öppna data från Entur, NLOD." },
+    slg: { fi: "Din guide i kollektivtrafiken i hela Finland, från första hållplatsen till din dörr.", se: "Din guide i kollektivtrafiken i hela Sverige, från första hållplatsen till din dörr.", no: "Din guide i kollektivtrafiken i hela Norge, från första hållplatsen till din dörr." },
+    why4: "Stads- och regionbussar, tunnelbana, spårvagnar, tåg och färjor, från officiella öppna data.",
+    s0p: "Var den är just nu: i realtid där trafikföretaget publicerar det, annars enligt tidtabellen.",
+    modes: {
+      fi: { metro: ["Tunnelbana", "Helsingfors och Esbo"], tram: ["Spårvagn", "Helsingfors och Tammerfors"], bus: ["Stadsbuss", "Alla större städer"], county: ["Regionbuss", "Runt städerna"], train: ["Närtåg", "Helsingforsregionen"], rail: ["Tåg", "VR i hela landet"], ferry: ["Färja", "Sveaborg och skärgården"] },
+      se: { metro: ["Tunnelbana", "Stockholm"], tram: ["Spårvagn och lätt spårväg", "Stockholm, Göteborg, Norrköping, Lund"], bus: ["Stadsbuss", "Alla städer"], county: ["Regionbuss", "Alla län"], train: ["Tåg", "SJ och regionaltåg"], ferry: ["Båt och färja", "Waxholmsbåtar, Gotlandsfärjor, Strömstad – Sandefjord"] },
+      no: { metro: ["Tunnelbana", "T-bane, Oslo"], tram: ["Spårvagn och lätt spårväg", "Oslo, Bergen (Bybanen), Trondheim"], bus: ["Stadsbuss", "Oslo och alla städer"], county: ["Fylkesbuss", "Alla fylken"], train: ["Tåg", "Vy och andra bolag"], ferry: ["Färja och snabbåt", "Fjordarna, kusten, Sandefjord – Strömstad"] },
+    },
+  },
+  nb: {
+    all: { fi: "Hele Finland", se: "Hele Sverige", no: "Hele Norge" },
+    map: { fi: "Hele Finland på ett kart.", se: "Hele Sverige på ett kart.", no: "Hele Norge på ett kart." },
+    tr: "Byer, regioner og øyer. Hver slags transport i sin egen farge, som i appen.",
+    off: { fi: "Last ned landskapet ditt (maakunta), så virker rutetidene uten internett.", se: "Last ned lenet ditt (län), så virker rutetidene uten internett.", no: "Last ned fylket ditt, så virker rutetidene uten internett." },
+    next: { fi: "Nå hele Finland etter rutetidene. Videre vil vi ha kjøretøyene på kartet i sanntid, der selskapet publiserer posisjonene.", se: "Nå hele Sverige etter rutetidene. Videre vil vi ha kjøretøyene på kartet i sanntid, der selskapet publiserer posisjonene.", no: "Nå hele Norge etter rutetidene. Videre vil vi ha kjøretøyene på kartet i sanntid, der selskapet publiserer posisjonene." },
+    nexts: [["Kjøretøy i sanntid", "Der selskapet publiserer posisjoner"], ["Tog i sanntid", "Beveger seg på kartet, der dataene er åpne"], ["Flere språk", "Når HOPHIO kommer til nye steder"]],
+    foot: { fi: "HOPHIO er en uavhengig app, ikke en offisiell app fra den finske staten, byene eller transportselskapene.", se: "HOPHIO er en uavhengig app, ikke en offisiell app fra den svenske staten, byene eller transportselskapene.", no: "HOPHIO er en uavhengig app, ikke en offisiell app fra den norske staten, byene eller transportselskapene." },
+    data: { fi: "Rutetider og posisjoner: åpne data fra HSL, Föli, Nysse (Tampere) og Waltti-byene; tog fra Fintraffic (digitraffic.fi). CC BY 4.0.", se: "Rutetider og posisjoner: åpne data fra Trafiklab (Samtrafiken), CC0.", no: "Rutetider og posisjoner: åpne data fra Entur, NLOD." },
+    slg: { fi: "Din guide i kollektivtrafikken i hele Finland, fra første holdeplass til døra.", se: "Din guide i kollektivtrafikken i hele Sverige, fra første holdeplass til døra.", no: "Din guide i kollektivtrafikken i hele Norge, fra første holdeplass til døra." },
+    why4: "By- og regionbusser, T-bane, trikk, tog og ferjer, fra offisielle åpne data.",
+    s0p: "Hvor den er akkurat nå: i sanntid der selskapet publiserer det, ellers etter rutetidene.",
+    modes: {
+      fi: { metro: ["T-bane", "Helsingfors og Espoo"], tram: ["Trikk", "Helsingfors og Tampere"], bus: ["Bybuss", "Alle store byer"], county: ["Regionbuss", "Rundt byene"], train: ["Lokaltog", "Helsingfors-regionen"], rail: ["Tog", "VR i hele landet"], ferry: ["Ferje", "Suomenlinna og skjærgården"] },
+      se: { metro: ["T-bane", "Tunnelbana, Stockholm"], tram: ["Trikk og bybane", "Stockholm, Göteborg, Norrköping, Lund"], bus: ["Bybuss", "Alle byer"], county: ["Regionbuss", "Alle len"], train: ["Tog", "SJ og regiontog"], ferry: ["Båt og ferje", "Waxholm-båtene, Gotland-ferjene, Strömstad – Sandefjord"] },
+      no: { metro: ["T-bane", "Oslo"], tram: ["Trikk og bybane", "Oslo, Bergen (Bybanen), Trondheim"], bus: ["Bybuss", "Oslo og alle byer"], county: ["Fylkesbuss", "Alle fylker"], train: ["Tog", "Vy og andre selskaper"], ferry: ["Ferje og hurtigbåt", "Fjordene, kysten, Sandefjord – Strömstad"] },
+    },
+  },
+};
+/* The page's texts for a language and a country: Estonia as it is, the others over it. */
+function textsFor(l, c) {
+  const t = T[l] || T.en, N = NORD[l] || NORD.en;
+  if (c === "ee" || !N.all[c]) return t;
+  const whys = t.whys.slice(); whys[4] = [N.all[c], N.why4];
+  return Object.assign({}, t, {
+    h1: [N.all[c], t.h1[t.h1.length - 1]], trHead: N.map[c], trText: N.tr, offline: N.off[c], modes: N.modes[c],
+    nextText: N.next[c], nexts: N.nexts.map((x, i) => [NEXTS_ICONS[i], x[0], x[1]]),
+    foot: N.foot[c], data: N.data[c], slgP: N.slg[c], s0p: N.s0p, whys,
+  });
+}
+let country = "";
+try { country = (new URLSearchParams(location.search).get("country") || localStorage.getItem("hophio.country") || "").toLowerCase(); } catch (e) {}
+if (!COUNTRIES.includes(country)) {
+  let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  country = { "Europe/Helsinki": "fi", "Europe/Stockholm": "se", "Europe/Oslo": "no" }[tz] || "ee";
+}
 const $ = (id) => document.getElementById(id);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const APPLE = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5z"/></svg>';
 let lang = "";
 try { lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("hophio.lang") || ""; } catch (e) {}
-if (!T[lang]) { const n = (navigator.language || "en").slice(0, 2).toLowerCase(); lang = T[n] ? n : "en"; }
+if (!T[lang]) { let n = (navigator.language || "en").slice(0, 2).toLowerCase(); if (n === "no" || n === "nn") n = "nb"; lang = T[n] ? n : "en"; }
 
 /* ---------- theme ---------- */
 (function () {
@@ -949,11 +1234,20 @@ const STORY_STOPS = {
   county: [["Keila", 0], ["Saue", 12], ["Tallinn", 35]]
 };
 function storyWhen(min) {
-  const w = { en: ["now", "min", "h"], et: ["kohe", "min", "t"], ru: ["сейчас", "мин", "ч"] }[lang] || ["now", "min", "h"];
+  const w = { en: ["now", "min", "h"], et: ["kohe", "min", "t"], ru: ["сейчас", "мин", "ч"], fi: ["nyt", "min", "t"], sv: ["nu", "min", "h"], nb: ["nå", "min", "t"] }[lang] || ["now", "min", "h"];
   if (!min) return w[0];
   const h = Math.floor(min / 60), m = min % 60;
   return h ? `${h} ${w[2]}${m ? " " + m + " " + w[1] : ""}` : `${m} ${w[1]}`;
 }
+/* 1.2: the Nordic tabs ride their own lines. Stops, minutes and colours from the app's data of 23.12.2026. */
+const STORY_NORD = {
+  fi: [{ k: "tram", n: "4", c: "#00985F", s: [["Senaatintori", 0], ["Lasipalatsi", 5], ["Ooppera", 10]] },
+       { k: "metro", n: "M1", c: "#FF6319", s: [["Tapiola", 0], ["Kamppi", 14], ["Itäkeskus", 30]] }],
+  se: [{ k: "metro", n: "17", c: "#148541", s: [["Slussen", 0], ["T-Centralen", 4], ["Odenplan", 8]] },
+       { k: "bus", n: "4", c: "#D2471C", s: [["Odenplan", 0], ["Fridhemsplan", 9], ["Hornstull", 15]] }],
+  no: [{ k: "tram", n: "12", c: "#0B91EF", s: [["Birkelunden", 0], ["Jernbanetorget", 9], ["Aker brygge", 15]] },
+       { k: "metro", n: "1", c: "#EC700C", s: [["Holmenkollen", 0], ["Majorstuen", 22], ["Jernbanetorget", 27]] }]
+};
 const STORY_MODES = ["tram", "bus", "train", "trolley", "ferry", "inter", "county"];
 let storyRun = 0;
 /* The title never runs into the animation (desktop) or onto a fourth line (phone): the
@@ -984,10 +1278,11 @@ addEventListener("resize", placeStory);
 if (document.fonts) document.fonts.ready.then(placeStory);
 async function story() {
   const box = $("story");
-  const k = STORY_MODES[storyRun++ % STORY_MODES.length], m = MODE[k];
+  const run = storyRun++, NS = STORY_NORD[country], ride = NS && NS[run % NS.length];
+  const k = ride ? ride.k : STORY_MODES[run % STORY_MODES.length], m = ride ? { ...MODE[k], c: ride.c, ci: "#fff" } : MODE[k];
   const t = T[lang];
   // Each kind its own stops (a ferry only its two harbours), spread over the same line.
-  const SS = STORY_STOPS[k] || STORY_STOPS.tram, N = SS.length;
+  const SS = ride ? ride.s : STORY_STOPS[k] || STORY_STOPS.tram, N = SS.length;
   const POS = SS.map((_, i) => N === 1 ? 50 : 22 + i * 56 / (N - 1));
   box.style.setProperty("--c", m.c); box.style.setProperty("--ci", m.ci);
   box.innerHTML = `
@@ -995,7 +1290,7 @@ async function story() {
     <div class="shape" style="opacity:0"></div>
     <div class="icon">${modeIcon(k)}</div>
     ${SS.map((st, i) => `<div class="stop" style="top:${POS[i]}%"></div><div class="stopname" style="top:${POS[i]}%">${st[0]}<small>${storyWhen(st[1])}</small></div>`).join("")}
-    <div class="veh">${S(m.sym)}${({ tram: "2", bus: "36", trolley: "3", train: "E35", ferry: "VK", inter: "211", county: "120" })[k] || ""}</div>`;
+    <div class="veh">${S(m.sym)}${ride ? ride.n : ({ tram: "2", bus: "36", trolley: "3", train: "E35", ferry: "VK", inter: "211", county: "120" })[k] || ""}</div>`;
   const icon = box.querySelector(".icon"), ring = box.querySelector(".ring circle"), shape = box.querySelector(".shape");
   // Sizes from the box: the icon sits inside the ring with room around it (as the stop
   // marks in the app), the round badge is as wide as the ring.
@@ -1070,7 +1365,7 @@ async function story() {
 /* ---------- how it works: hover or tap a card, the phone shows it ---------- */
 const siteDark = () => { const r = document.documentElement; return r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; };
 /* The phone follows the page: a light page shows the light app, a dark page the dark one. */
-const shotSet = () => lang + "-" + (siteDark() ? "dark" : "light");
+const shotSet = () => (["et", "en", "ru"].includes(lang) ? lang : "en") + "-" + (siteDark() ? "dark" : "light");
 const shotSrc = (n) => { let v = shotSet(); if ((SHOTMISS[v] || []).includes(n)) v = "en-" + v.split("-")[1]; return `media/s/${v}/${n}.jpg`; };
 const imgs = {};
 /* Each screen is fetched when it is about to be needed (the first card's right away, the
@@ -1498,18 +1793,26 @@ document.addEventListener("click", (e) => {
 function render() {
   ["storeBtn", "storeBtn2"].forEach((id) => { const b = document.getElementById(id); if (b) b.innerHTML = APPLE + `<span class="long">${(T[lang] || T.en).storeCta || "App Store"}</span><span class="short">App Store</span>`; });
   setTimeout(() => window.railPlace && window.railPlace(), 60);   // 1.1 draft: texts changed size
-  const t = T[lang];
+  const t = textsFor(lang, country);
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach((el) => { const k = el.dataset.t; if (typeof t[k] === "string") el.textContent = t[k]; });
   $("h1").innerHTML = t.h1.map((l, i) => `<span class="ln"><span${i === t.h1.length - 1 ? ' class="paint"' : ""}>${l}</span></span>`).join("");
   $("lead").innerHTML = t.lead; $("status").innerHTML = t.status;
-  $("langs").innerHTML = ["et", "en", "ru"].map((l) => `<button class="lang" type="button" aria-pressed="${l === lang}" data-lang="${l}">${l.toUpperCase()}</button>`).join("");
-  document.querySelectorAll(".lang").forEach((b) => b.onclick = () => {
+  $("langs").innerHTML = ["et", "en", "ru", "fi", "sv", "nb"].map((l) => `<button class="lang" type="button" aria-pressed="${l === lang}" data-lang="${l}">${l.toUpperCase()}</button>`).join("");
+  document.querySelectorAll("#langs .lang").forEach((b) => b.onclick = () => {
     lang = b.dataset.lang; try { localStorage.setItem("hophio.lang", lang); } catch (e) {}
     render(); requestAnimationFrame(placeStory);
   });
+  // 1.2 draft: the country tab, on its own (the language stays as it is)
+  $("ctry").innerHTML = COUNTRIES.map((c) => `<button class="lang" type="button" aria-pressed="${c === country}" data-country="${c}">${CLABEL[c]}</button>`).join("");
+  document.querySelectorAll("#ctry .lang").forEach((b) => b.onclick = () => {
+    country = b.dataset.country; try { localStorage.setItem("hophio.country", country); } catch (e) {}
+    render(); requestAnimationFrame(placeStory);
+  });
+  $("eestage").hidden = country !== "ee";   // the map of Estonia only on its own tab
   loadShots(); buildCards();
-  $("modes").innerHTML = Object.keys(MODE).map((k) => `<div class="mode rv"><div class="ic" style="--c:${MODE[k].c};--ci:${MODE[k].ci}">${modeIcon(k)}</div><div><h4>${t.modes[k][0]}</h4><p>${t.modes[k][1]}</p></div></div>`).join("");
+  const CC = CCOL[country] || {};
+  $("modes").innerHTML = Object.keys(t.modes).map((k) => `<div class="mode rv"><div class="ic" style="--c:${CC[k] || MODE[k].c};--ci:${CC[k] ? "#fff" : MODE[k].ci}">${modeIcon(k)}</div><div><h4>${t.modes[k][0]}</h4><p>${t.modes[k][1]}</p></div></div>`).join("");
   cityMap();
   const WHY = [["dot.radiowaves.left.and.right", "var(--bus)", "var(--busInk)"], ["bell.fill", "var(--tram)", "#fff"], ["lock.iphone", "var(--ink)", "var(--paper)"], ["wifi", "var(--trolley)", "#fff"], ["tram.fill", "var(--county)", "#fff"], ["hophio.calendar", "#ff3b30", "#fff"], ["square.and.arrow.up", "var(--bus)", "var(--busInk)"], ["apps.iphone", "var(--trolley)", "#fff"], ["wheelchair.svg", "#0a84ff", "#fff"], ["location.fill", "var(--tram)", "#fff"]];
   // Six that the page says nowhere else (exit alert, Lock Screen and widget have their own places).
@@ -1586,7 +1889,7 @@ if (!location.hash) scrollTo(0, 0);
     // The real screen from the simulator (Tools/video/shots.sh → site-draft/shots-to-site.sh),
     // in the page's language and theme; the caption stays where a set is not taken yet.
     const im = document.getElementById("rimg"), name = ["live-city-2", "search-typing", "search-options", "pin-routes", "trip-walk", "la-full", "la-move", "tt-hours"][k];
-    const set = (typeof lang === "string" ? lang : "en") + "-" + (typeof siteDark === "function" && siteDark() ? "dark" : "light");
+    const set = (["et", "en", "ru"].includes(lang) ? lang : "en") + "-" + (typeof siteDark === "function" && siteDark() ? "dark" : "light");
     im.onload = () => { im.hidden = false; }; im.onerror = () => { im.hidden = true; };
     const rla = document.getElementById("rla");
     if (k === 5 || k === 6) { im.hidden = true; im.removeAttribute("src"); drawPocket(rla, k - 1); }   // the pin step (3) came in before them (29.11)

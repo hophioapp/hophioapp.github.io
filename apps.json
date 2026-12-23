@@ -7,9 +7,12 @@
       "status": "dev",
       "icon": "https://hophioapp.github.io/media/apps/hophio.png",
       "about": {
-        "en": "Tallinn transport, live. In beta on iPhone.",
-        "et": "Tallinna ühistransport elavalt. Beetaversioon iPhone'ile.",
-        "ru": "Транспорт Таллина вживую. Бета-версия для iPhone."
+        "en": "Public transport in Estonia, Finland, Sweden and Norway, live.",
+        "et": "Eesti, Soome, Rootsi ja Norra ühistransport reaalajas.",
+        "ru": "Общественный транспорт Эстонии, Финляндии, Швеции и Норвегии вживую.",
+        "fi": "Viron, Suomen, Ruotsin ja Norjan joukkoliikenne reaaliajassa.",
+        "sv": "Kollektivtrafik i Estland, Finland, Sverige och Norge i realtid.",
+        "nb": "Kollektivtransport i Estland, Finland, Sverige og Norge i sanntid."
       }
     },
     {
