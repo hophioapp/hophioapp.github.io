@@ -1,0 +1,8411 @@
+{
+ "regions": [
+  {
+   "id": "tallinn",
+   "names": {
+    "en": "Tallinn and Harju County",
+    "ru": "Таллин и Харьюмаа",
+    "et": "Tallinn ja Harjumaa",
+    "fi": "Tallinn ja Harjumaa",
+    "sv": "Tallinn ja Harjumaa",
+    "nb": "Tallinn ja Harjumaa"
+   },
+   "center": {
+    "lat": 59.437,
+    "lon": 24.754
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.064,
+     "lon": 24.069
+    },
+    "northEast": {
+     "lat": 59.588,
+     "lon": 25.675
+    }
+   },
+   "feeds": [
+    "tln",
+    "harju",
+    "ferry-tallinn-helsinki",
+    "fi-ferries"
+   ]
+  },
+  {
+   "id": "tartu",
+   "names": {
+    "en": "Tartu and Tartu County",
+    "ru": "Тарту и Тартумаа",
+    "et": "Tartu ja Tartumaa",
+    "fi": "Tartu ja Tartumaa",
+    "sv": "Tartu ja Tartumaa",
+    "nb": "Tartu ja Tartumaa"
+   },
+   "center": {
+    "lat": 58.378,
+    "lon": 26.729
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.078,
+     "lon": 25.958
+    },
+    "northEast": {
+     "lat": 58.762,
+     "lon": 27.457
+    }
+   },
+   "feeds": [
+    "tartu",
+    "tartumaa"
+   ]
+  },
+  {
+   "id": "parnu",
+   "names": {
+    "en": "Pärnu and Pärnu County",
+    "ru": "Пярну и Пярнумаа",
+    "et": "Pärnu ja Pärnumaa",
+    "fi": "Pärnu ja Pärnumaa",
+    "sv": "Pärnu ja Pärnumaa",
+    "nb": "Pärnu ja Pärnumaa"
+   },
+   "center": {
+    "lat": 58.385,
+    "lon": 24.497
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.957,
+     "lon": 23.572
+    },
+    "northEast": {
+     "lat": 59.157,
+     "lon": 26.195
+    }
+   },
+   "feeds": [
+    "parnu",
+    "parnumaa"
+   ]
+  },
+  {
+   "id": "ida_viru",
+   "names": {
+    "en": "Ida-Viru County",
+    "ru": "Ида-Вирумаа",
+    "et": "Ida-Virumaa",
+    "fi": "Ida-Virumaa",
+    "sv": "Ida-Virumaa",
+    "nb": "Ida-Virumaa"
+   },
+   "center": {
+    "lat": 59.365,
+    "lon": 27.419
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.96,
+     "lon": 26.528
+    },
+    "northEast": {
+     "lat": 59.477,
+     "lon": 28.244
+    }
+   },
+   "feeds": [
+    "narva",
+    "kohtla_jarve",
+    "ida_viru"
+   ]
+  },
+  {
+   "id": "laane_viru",
+   "names": {
+    "en": "Rakvere and Lääne-Viru County",
+    "ru": "Раквере и Ляэне-Вирумаа",
+    "et": "Rakvere ja Lääne-Virumaa",
+    "fi": "Rakvere ja Lääne-Virumaa",
+    "sv": "Rakvere ja Lääne-Virumaa",
+    "nb": "Rakvere ja Lääne-Virumaa"
+   },
+   "center": {
+    "lat": 59.347,
+    "lon": 26.356
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.913,
+     "lon": 25.581
+    },
+    "northEast": {
+     "lat": 59.605,
+     "lon": 27.008
+    }
+   },
+   "feeds": [
+    "rakvere",
+    "laane_virumaa"
+   ]
+  },
+  {
+   "id": "viljandi",
+   "names": {
+    "en": "Viljandi County",
+    "ru": "Вильяндимаа",
+    "et": "Viljandimaa",
+    "fi": "Viljandimaa",
+    "sv": "Viljandimaa",
+    "nb": "Viljandimaa"
+   },
+   "center": {
+    "lat": 58.364,
+    "lon": 25.597
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.021,
+     "lon": 24.917
+    },
+    "northEast": {
+     "lat": 58.668,
+     "lon": 26.076
+    }
+   },
+   "feeds": [
+    "viljandimaa"
+   ]
+  },
+  {
+   "id": "voru",
+   "names": {
+    "en": "Võru County",
+    "ru": "Вырумаа",
+    "et": "Võrumaa",
+    "fi": "Võrumaa",
+    "sv": "Võrumaa",
+    "nb": "Võrumaa"
+   },
+   "center": {
+    "lat": 57.834,
+    "lon": 27.019
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.563,
+     "lon": 26.473
+    },
+    "northEast": {
+     "lat": 58.101,
+     "lon": 27.631
+    }
+   },
+   "feeds": [
+    "vorumaa"
+   ]
+  },
+  {
+   "id": "polva",
+   "names": {
+    "en": "Põlva County",
+    "ru": "Пылвамаа",
+    "et": "Põlvamaa",
+    "fi": "Põlvamaa",
+    "sv": "Põlvamaa",
+    "nb": "Põlvamaa"
+   },
+   "center": {
+    "lat": 58.06,
+    "lon": 27.07
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.78,
+     "lon": 26.562
+    },
+    "northEast": {
+     "lat": 58.395,
+     "lon": 27.709
+    }
+   },
+   "feeds": [
+    "polvamaa"
+   ]
+  },
+  {
+   "id": "valga",
+   "names": {
+    "en": "Valga County",
+    "ru": "Валгамаа",
+    "et": "Valgamaa",
+    "fi": "Valgamaa",
+    "sv": "Valgamaa",
+    "nb": "Valgamaa"
+   },
+   "center": {
+    "lat": 57.777,
+    "lon": 26.047
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.586,
+     "lon": 25.133
+    },
+    "northEast": {
+     "lat": 58.389,
+     "lon": 26.871
+    }
+   },
+   "feeds": [
+    "valgamaa"
+   ]
+  },
+  {
+   "id": "jogeva",
+   "names": {
+    "en": "Jõgeva County",
+    "ru": "Йыгевамаа",
+    "et": "Jõgevamaa",
+    "fi": "Jõgevamaa",
+    "sv": "Jõgevamaa",
+    "nb": "Jõgevamaa"
+   },
+   "center": {
+    "lat": 58.746,
+    "lon": 26.394
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.369,
+     "lon": 24.728
+    },
+    "northEast": {
+     "lat": 59.352,
+     "lon": 27.143
+    }
+   },
+   "feeds": [
+    "jogevamaa"
+   ]
+  },
+  {
+   "id": "jarva",
+   "names": {
+    "en": "Järva County",
+    "ru": "Ярвамаа",
+    "et": "Järvamaa",
+    "fi": "Järvamaa",
+    "sv": "Järvamaa",
+    "nb": "Järvamaa"
+   },
+   "center": {
+    "lat": 58.886,
+    "lon": 25.557
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.61,
+     "lon": 25.214
+    },
+    "northEast": {
+     "lat": 59.276,
+     "lon": 26.243
+    }
+   },
+   "feeds": [
+    "jarvamaa"
+   ]
+  },
+  {
+   "id": "rapla",
+   "names": {
+    "en": "Rapla County",
+    "ru": "Рапламаа",
+    "et": "Raplamaa",
+    "fi": "Raplamaa",
+    "sv": "Raplamaa",
+    "nb": "Raplamaa"
+   },
+   "center": {
+    "lat": 59.007,
+    "lon": 24.793
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.706,
+     "lon": 24.165
+    },
+    "northEast": {
+     "lat": 59.422,
+     "lon": 25.222
+    }
+   },
+   "feeds": [
+    "raplamaa"
+   ]
+  },
+  {
+   "id": "saare",
+   "names": {
+    "en": "Saare County",
+    "ru": "Сааремаа",
+    "et": "Saaremaa",
+    "fi": "Saaremaa",
+    "sv": "Saaremaa",
+    "nb": "Saaremaa"
+   },
+   "center": {
+    "lat": 58.253,
+    "lon": 22.485
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.946,
+     "lon": 21.948
+    },
+    "northEast": {
+     "lat": 58.651,
+     "lon": 23.323
+    }
+   },
+   "feeds": [
+    "saaremaa"
+   ]
+  },
+  {
+   "id": "hiiu",
+   "names": {
+    "en": "Hiiu County",
+    "ru": "Хийумаа",
+    "et": "Hiiumaa",
+    "fi": "Hiiumaa",
+    "sv": "Hiiumaa",
+    "nb": "Hiiumaa"
+   },
+   "center": {
+    "lat": 58.997,
+    "lon": 22.75
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.668,
+     "lon": 22.091
+    },
+    "northEast": {
+     "lat": 59.038,
+     "lon": 23.081
+    }
+   },
+   "feeds": [
+    "hiiumaa"
+   ]
+  },
+  {
+   "id": "laane",
+   "names": {
+    "en": "Lääne County",
+    "ru": "Ляэнемаа",
+    "et": "Läänemaa",
+    "fi": "Läänemaa",
+    "sv": "Läänemaa",
+    "nb": "Läänemaa"
+   },
+   "center": {
+    "lat": 58.943,
+    "lon": 23.538
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.399,
+     "lon": 23.256
+    },
+    "northEast": {
+     "lat": 59.419,
+     "lon": 25.616
+    }
+   },
+   "feeds": [
+    "laanemaa"
+   ]
+  },
+  {
+   "id": "fi-ahvenanmaa",
+   "names": {
+    "en": "Åland (Mariehamn)",
+    "ru": "Аландские острова (Мариехамн)",
+    "et": "Ahvenamaa (Maarianhamina)",
+    "fi": "Ahvenanmaa",
+    "sv": "Ahvenanmaa",
+    "nb": "Ahvenanmaa"
+   },
+   "center": {
+    "lat": 60.209,
+    "lon": 19.99
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.766,
+     "lon": 19.512
+    },
+    "northEast": {
+     "lat": 60.505,
+     "lon": 22.252
+    }
+   },
+   "feeds": [
+    "fi-ahvenanmaa",
+    "fi-trains",
+    "fi-intercity",
+    "fi-ferries",
+    "ferry-nordic"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-etela-karjala",
+   "names": {
+    "en": "South Karelia (Lappeenranta)",
+    "ru": "Южная Карелия (Лаппеэнранта)",
+    "et": "Lõuna-Karjala (Lappeenranta)",
+    "fi": "Etelä-Karjala",
+    "sv": "Etelä-Karjala",
+    "nb": "Etelä-Karjala"
+   },
+   "center": {
+    "lat": 61.07,
+    "lon": 28.331
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 60.704,
+     "lon": 27.933
+    },
+    "northEast": {
+     "lat": 61.26,
+     "lon": 28.97
+    }
+   },
+   "feeds": [
+    "fi-etela-karjala",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-etela-pohjanmaa",
+   "names": {
+    "en": "South Ostrobothnia (Seinäjoki)",
+    "ru": "Южная Остроботния (Сейняйоки)",
+    "et": "Lõuna-Pohjanmaa (Seinäjoki)",
+    "fi": "Etelä-Pohjanmaa",
+    "sv": "Etelä-Pohjanmaa",
+    "nb": "Etelä-Pohjanmaa"
+   },
+   "center": {
+    "lat": 62.661,
+    "lon": 22.824
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.988,
+     "lon": 21.435
+    },
+    "northEast": {
+     "lat": 63.381,
+     "lon": 24.236
+    }
+   },
+   "feeds": [
+    "fi-etela-pohjanmaa",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-etela-savo",
+   "names": {
+    "en": "South Savo (Mikkeli)",
+    "ru": "Южное Саво (Миккели)",
+    "et": "Lõuna-Savo (Mikkeli)",
+    "fi": "Etelä-Savo",
+    "sv": "Etelä-Savo",
+    "nb": "Etelä-Savo"
+   },
+   "center": {
+    "lat": 61.692,
+    "lon": 27.267
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.342,
+     "lon": 26.523
+    },
+    "northEast": {
+     "lat": 62.138,
+     "lon": 28.207
+    }
+   },
+   "feeds": [
+    "fi-etela-savo",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-kainuu",
+   "names": {
+    "en": "Kainuu (Kajaani)",
+    "ru": "Кайнуу (Каяани)",
+    "et": "Kainuu (Kajaani)",
+    "fi": "Kainuu",
+    "sv": "Kainuu",
+    "nb": "Kainuu"
+   },
+   "center": {
+    "lat": 64.218,
+    "lon": 27.746
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 63.999,
+     "lon": 26.85
+    },
+    "northEast": {
+     "lat": 64.346,
+     "lon": 28.89
+    }
+   },
+   "feeds": [
+    "fi-kainuu",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-kanta-hame",
+   "names": {
+    "en": "Kanta-Häme (Hämeenlinna)",
+    "ru": "Канта-Хяме (Хямеэнлинна)",
+    "et": "Kanta-Häme (Hämeenlinna)",
+    "fi": "Kanta-Häme",
+    "sv": "Kanta-Häme",
+    "nb": "Kanta-Häme"
+   },
+   "center": {
+    "lat": 61.004,
+    "lon": 24.497
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 60.714,
+     "lon": 24.022
+    },
+    "northEast": {
+     "lat": 61.255,
+     "lon": 25.089
+    }
+   },
+   "feeds": [
+    "fi-kanta-hame",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-keski-pohjanmaa",
+   "names": {
+    "en": "Central Ostrobothnia (Kokkola)",
+    "ru": "Центральная Остроботния (Коккола)",
+    "et": "Kesk-Pohjanmaa (Kokkola)",
+    "fi": "Keski-Pohjanmaa",
+    "sv": "Keski-Pohjanmaa",
+    "nb": "Keski-Pohjanmaa"
+   },
+   "center": {
+    "lat": 63.819,
+    "lon": 23.686
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 63.2,
+     "lon": 22.872
+    },
+    "northEast": {
+     "lat": 64.275,
+     "lon": 24.762
+    }
+   },
+   "feeds": [
+    "fi-keski-pohjanmaa",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-keski-suomi",
+   "names": {
+    "en": "Central Finland (Jyväskylä)",
+    "ru": "Центральная Финляндия (Ювяскюля)",
+    "et": "Kesk-Soome (Jyväskylä)",
+    "fi": "Keski-Suomi",
+    "sv": "Keski-Suomi",
+    "nb": "Keski-Suomi"
+   },
+   "center": {
+    "lat": 62.269,
+    "lon": 25.754
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.893,
+     "lon": 25.163
+    },
+    "northEast": {
+     "lat": 62.81,
+     "lon": 26.508
+    }
+   },
+   "feeds": [
+    "fi-keski-suomi",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-kymenlaakso",
+   "names": {
+    "en": "Kymenlaakso (Kotka, Kouvola)",
+    "ru": "Кюменлааксо (Котка, Коувола)",
+    "et": "Kymenlaakso (Kotka, Kouvola)",
+    "fi": "Kymenlaakso",
+    "sv": "Kymenlaakso",
+    "nb": "Kymenlaakso"
+   },
+   "center": {
+    "lat": 60.7,
+    "lon": 26.836
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 60.421,
+     "lon": 26.368
+    },
+    "northEast": {
+     "lat": 61.181,
+     "lon": 27.365
+    }
+   },
+   "feeds": [
+    "fi-kymenlaakso",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-lappi",
+   "names": {
+    "en": "Lapland (Rovaniemi)",
+    "ru": "Лапландия (Рованиеми)",
+    "et": "Lapimaa (Rovaniemi)",
+    "fi": "Lappi",
+    "sv": "Lappi",
+    "nb": "Lappi"
+   },
+   "center": {
+    "lat": 66.501,
+    "lon": 25.714
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 66.35,
+     "lon": 25.344
+    },
+    "northEast": {
+     "lat": 66.565,
+     "lon": 25.969
+    }
+   },
+   "feeds": [
+    "fi-lappi",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pirkanmaa",
+   "names": {
+    "en": "Pirkanmaa (Tampere)",
+    "ru": "Пирканмаа (Тампере)",
+    "et": "Pirkanmaa (Tampere)",
+    "fi": "Pirkanmaa",
+    "sv": "Pirkanmaa",
+    "nb": "Pirkanmaa"
+   },
+   "center": {
+    "lat": 61.488,
+    "lon": 23.805
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.137,
+     "lon": 23.226
+    },
+    "northEast": {
+     "lat": 61.86,
+     "lon": 25.164
+    }
+   },
+   "feeds": [
+    "fi-pirkanmaa",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjanmaa",
+   "names": {
+    "en": "Ostrobothnia (Vaasa)",
+    "ru": "Остроботния (Вааса)",
+    "et": "Pohjanmaa (Vaasa)",
+    "fi": "Pohjanmaa",
+    "sv": "Pohjanmaa",
+    "nb": "Pohjanmaa"
+   },
+   "center": {
+    "lat": 63.091,
+    "lon": 21.648
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 62.97,
+     "lon": 21.49
+    },
+    "northEast": {
+     "lat": 63.17,
+     "lon": 22.171
+    }
+   },
+   "feeds": [
+    "fi-pohjanmaa",
+    "fi-trains",
+    "fi-intercity",
+    "fi-ferries",
+    "ferry-nordic"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjois-karjala",
+   "names": {
+    "en": "North Karelia (Joensuu)",
+    "ru": "Северная Карелия (Йоэнсуу)",
+    "et": "Põhja-Karjala (Joensuu)",
+    "fi": "Pohjois-Karjala",
+    "sv": "Pohjois-Karjala",
+    "nb": "Pohjois-Karjala"
+   },
+   "center": {
+    "lat": 62.618,
+    "lon": 29.829
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 62.085,
+     "lon": 28.939
+    },
+    "northEast": {
+     "lat": 63.33,
+     "lon": 30.965
+    }
+   },
+   "feeds": [
+    "fi-pohjois-karjala",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjois-pohjanmaa",
+   "names": {
+    "en": "North Ostrobothnia (Oulu)",
+    "ru": "Северная Остроботния (Оулу)",
+    "et": "Põhja-Pohjanmaa (Oulu)",
+    "fi": "Pohjois-Pohjanmaa",
+    "sv": "Pohjois-Pohjanmaa",
+    "nb": "Pohjois-Pohjanmaa"
+   },
+   "center": {
+    "lat": 65.013,
+    "lon": 25.513
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 64.744,
+     "lon": 24.702
+    },
+    "northEast": {
+     "lat": 65.385,
+     "lon": 26.132
+    }
+   },
+   "feeds": [
+    "fi-pohjois-pohjanmaa",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjois-savo",
+   "names": {
+    "en": "North Savo (Kuopio)",
+    "ru": "Северное Саво (Куопио)",
+    "et": "Põhja-Savo (Kuopio)",
+    "fi": "Pohjois-Savo",
+    "sv": "Pohjois-Savo",
+    "nb": "Pohjois-Savo"
+   },
+   "center": {
+    "lat": 62.919,
+    "lon": 27.672
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 62.614,
+     "lon": 26.403
+    },
+    "northEast": {
+     "lat": 63.337,
+     "lon": 28.464
+    }
+   },
+   "feeds": [
+    "fi-pohjois-savo",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-paijat-hame",
+   "names": {
+    "en": "Päijät-Häme (Lahti)",
+    "ru": "Пяйят-Хяме (Лахти)",
+    "et": "Päijät-Häme (Lahti)",
+    "fi": "Päijät-Häme",
+    "sv": "Päijät-Häme",
+    "nb": "Päijät-Häme"
+   },
+   "center": {
+    "lat": 60.985,
+    "lon": 25.658
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 60.684,
+     "lon": 24.983
+    },
+    "northEast": {
+     "lat": 61.364,
+     "lon": 26.101
+    }
+   },
+   "feeds": [
+    "fi-paijat-hame",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-satakunta",
+   "names": {
+    "en": "Satakunta (Pori)",
+    "ru": "Сатакунта (Пори)",
+    "et": "Satakunta (Pori)",
+    "fi": "Satakunta",
+    "sv": "Satakunta",
+    "nb": "Satakunta"
+   },
+   "center": {
+    "lat": 61.496,
+    "lon": 21.786
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.38,
+     "lon": 21.393
+    },
+    "northEast": {
+     "lat": 61.692,
+     "lon": 22.61
+    }
+   },
+   "feeds": [
+    "fi-satakunta",
+    "fi-trains",
+    "fi-intercity"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-uusimaa",
+   "names": {
+    "en": "Uusimaa (Helsinki)",
+    "ru": "Уусимаа (Хельсинки)",
+    "et": "Uusimaa (Helsingi)",
+    "fi": "Uusimaa",
+    "sv": "Uusimaa",
+    "nb": "Uusimaa"
+   },
+   "center": {
+    "lat": 60.233,
+    "lon": 24.921
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.958,
+     "lon": 23.215
+    },
+    "northEast": {
+     "lat": 60.622,
+     "lon": 25.531
+    }
+   },
+   "feeds": [
+    "fi-uusimaa",
+    "fi-trains",
+    "fi-intercity",
+    "ferry-tallinn-helsinki",
+    "fi-ferries"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-varsinais-suomi",
+   "names": {
+    "en": "Southwest Finland (Turku)",
+    "ru": "Исконная Финляндия (Турку)",
+    "et": "Varsinais-Suomi (Turu)",
+    "fi": "Varsinais-Suomi",
+    "sv": "Varsinais-Suomi",
+    "nb": "Varsinais-Suomi"
+   },
+   "center": {
+    "lat": 60.445,
+    "lon": 22.34
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 60.047,
+     "lon": 21.408
+    },
+    "northEast": {
+     "lat": 60.697,
+     "lon": 23.619
+    }
+   },
+   "feeds": [
+    "fi-varsinais-suomi",
+    "fi-trains",
+    "fi-intercity",
+    "fi-ferries",
+    "ferry-nordic"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "no-agder",
+   "names": {
+    "en": "Agder (Kristiansand)",
+    "ru": "Агдер (Кристиансанн)",
+    "et": "Agder (Kristiansand)",
+    "nb": "Agder",
+    "fi": "Agder",
+    "sv": "Agder"
+   },
+   "center": {
+    "lat": 58.345,
+    "lon": 8.0
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.995,
+     "lon": 6.505
+    },
+    "northEast": {
+     "lat": 59.505,
+     "lon": 9.271
+    }
+   },
+   "feeds": [
+    "no-agder",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-akershus",
+   "names": {
+    "en": "Akershus",
+    "ru": "Акерсхус",
+    "et": "Akershus",
+    "nb": "Akershus",
+    "fi": "Akershus",
+    "sv": "Akershus"
+   },
+   "center": {
+    "lat": 59.933,
+    "lon": 10.949
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.458,
+     "lon": 10.258
+    },
+    "northEast": {
+     "lat": 60.501,
+     "lon": 11.824
+    }
+   },
+   "feeds": [
+    "no-akershus",
+    "no-trains",
+    "no-intercity",
+    "no-shared"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-buskerud",
+   "names": {
+    "en": "Buskerud (Drammen)",
+    "ru": "Бускеруд (Драммен)",
+    "et": "Buskerud (Drammen)",
+    "nb": "Buskerud",
+    "fi": "Buskerud",
+    "sv": "Buskerud"
+   },
+   "center": {
+    "lat": 60.001,
+    "lon": 9.908
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.422,
+     "lon": 7.411
+    },
+    "northEast": {
+     "lat": 61.425,
+     "lon": 10.438
+    }
+   },
+   "feeds": [
+    "no-buskerud",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-finnmark",
+   "names": {
+    "en": "Finnmark",
+    "ru": "Финнмарк",
+    "et": "Finnmark",
+    "nb": "Finnmark",
+    "fi": "Finnmark",
+    "sv": "Finnmark"
+   },
+   "center": {
+    "lat": 70.066,
+    "lon": 24.983
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 68.956,
+     "lon": 21.013
+    },
+    "northEast": {
+     "lat": 71.059,
+     "lon": 31.058
+    }
+   },
+   "feeds": [
+    "no-finnmark",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-innlandet",
+   "names": {
+    "en": "Innlandet",
+    "ru": "Иннландет",
+    "et": "Innlandet",
+    "nb": "Innlandet",
+    "fi": "Innlandet",
+    "sv": "Innlandet"
+   },
+   "center": {
+    "lat": 60.892,
+    "lon": 10.675
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.939,
+     "lon": 8.139
+    },
+    "northEast": {
+     "lat": 62.591,
+     "lon": 12.581
+    }
+   },
+   "feeds": [
+    "no-innlandet",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-more-og-romsdal",
+   "names": {
+    "en": "Møre og Romsdal (Ålesund)",
+    "ru": "Мёре-ог-Ромсдал (Олесунн)",
+    "et": "Møre og Romsdal (Ålesund)",
+    "nb": "Møre og Romsdal",
+    "fi": "Møre og Romsdal",
+    "sv": "Møre og Romsdal"
+   },
+   "center": {
+    "lat": 62.623,
+    "lon": 7.091
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.898,
+     "lon": 5.43
+    },
+    "northEast": {
+     "lat": 63.684,
+     "lon": 9.861
+    }
+   },
+   "feeds": [
+    "no-more-og-romsdal",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-nordland",
+   "names": {
+    "en": "Nordland (Bodø)",
+    "ru": "Нурланн (Будё)",
+    "et": "Nordland (Bodø)",
+    "nb": "Nordland",
+    "fi": "Nordland",
+    "sv": "Nordland"
+   },
+   "center": {
+    "lat": 67.276,
+    "lon": 14.439
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 64.849,
+     "lon": 11.917
+    },
+    "northEast": {
+     "lat": 69.331,
+     "lon": 17.731
+    }
+   },
+   "feeds": [
+    "no-nordland",
+    "no-trains",
+    "no-intercity",
+    "se-trains"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-oslo",
+   "names": {
+    "en": "Oslo",
+    "ru": "Осло",
+    "et": "Oslo",
+    "nb": "Oslo",
+    "fi": "Oslo",
+    "sv": "Oslo"
+   },
+   "center": {
+    "lat": 59.926,
+    "lon": 10.785
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.707,
+     "lon": 10.518
+    },
+    "northEast": {
+     "lat": 60.054,
+     "lon": 11.066
+    }
+   },
+   "feeds": [
+    "no-oslo",
+    "no-trains",
+    "no-intercity",
+    "no-shared"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-rogaland",
+   "names": {
+    "en": "Rogaland (Stavanger)",
+    "ru": "Ругаланн (Ставангер)",
+    "et": "Rogaland (Stavanger)",
+    "nb": "Rogaland",
+    "fi": "Rogaland",
+    "sv": "Rogaland"
+   },
+   "center": {
+    "lat": 58.975,
+    "lon": 5.72
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.335,
+     "lon": 5.163
+    },
+    "northEast": {
+     "lat": 59.693,
+     "lon": 6.698
+    }
+   },
+   "feeds": [
+    "no-rogaland",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-telemark",
+   "names": {
+    "en": "Telemark",
+    "ru": "Телемарк",
+    "et": "Telemark",
+    "nb": "Telemark",
+    "fi": "Telemark",
+    "sv": "Telemark"
+   },
+   "center": {
+    "lat": 59.239,
+    "lon": 9.237
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.777,
+     "lon": 7.567
+    },
+    "northEast": {
+     "lat": 60.094,
+     "lon": 9.838
+    }
+   },
+   "feeds": [
+    "no-telemark",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-troms",
+   "names": {
+    "en": "Troms (Tromsø)",
+    "ru": "Тромс (Тромсё)",
+    "et": "Troms (Tromsø)",
+    "nb": "Troms",
+    "fi": "Troms",
+    "sv": "Troms"
+   },
+   "center": {
+    "lat": 69.321,
+    "lon": 18.735
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 68.471,
+     "lon": 15.977
+    },
+    "northEast": {
+     "lat": 70.253,
+     "lon": 23.189
+    }
+   },
+   "feeds": [
+    "no-troms",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-trondelag",
+   "names": {
+    "en": "Trøndelag (Trondheim)",
+    "ru": "Трёнделаг (Тронхейм)",
+    "et": "Trøndelag (Trondheim)",
+    "nb": "Trøndelag",
+    "fi": "Trøndelag",
+    "sv": "Trøndelag"
+   },
+   "center": {
+    "lat": 63.599,
+    "lon": 10.841
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 62.502,
+     "lon": 7.535
+    },
+    "northEast": {
+     "lat": 66.6,
+     "lon": 13.777
+    }
+   },
+   "feeds": [
+    "no-trondelag",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-vestfold",
+   "names": {
+    "en": "Vestfold",
+    "ru": "Вестфолл",
+    "et": "Vestfold",
+    "nb": "Vestfold",
+    "fi": "Vestfold",
+    "sv": "Vestfold"
+   },
+   "center": {
+    "lat": 59.256,
+    "lon": 10.235
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.96,
+     "lon": 9.833
+    },
+    "northEast": {
+     "lat": 59.726,
+     "lon": 10.526
+    }
+   },
+   "feeds": [
+    "no-vestfold",
+    "no-trains",
+    "no-intercity",
+    "ferry-nordic"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-vestland",
+   "names": {
+    "en": "Vestland (Bergen)",
+    "ru": "Вестланн (Берген)",
+    "et": "Vestland (Bergen)",
+    "nb": "Vestland",
+    "fi": "Vestland",
+    "sv": "Vestland"
+   },
+   "center": {
+    "lat": 60.598,
+    "lon": 5.483
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.481,
+     "lon": 4.712
+    },
+    "northEast": {
+     "lat": 62.113,
+     "lon": 7.74
+    }
+   },
+   "feeds": [
+    "no-vestland",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-ostfold",
+   "names": {
+    "en": "Østfold",
+    "ru": "Эстфолл",
+    "et": "Østfold",
+    "nb": "Østfold",
+    "fi": "Østfold",
+    "sv": "Østfold"
+   },
+   "center": {
+    "lat": 59.284,
+    "lon": 11.088
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.926,
+     "lon": 10.601
+    },
+    "northEast": {
+     "lat": 59.731,
+     "lon": 11.728
+    }
+   },
+   "feeds": [
+    "no-ostfold",
+    "no-trains",
+    "no-intercity"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "se-blekinge",
+   "names": {
+    "en": "Blekinge (Karlskrona)",
+    "ru": "Блекинге (Карлскруна)",
+    "et": "Blekinge (Karlskrona)",
+    "sv": "Blekinge län",
+    "fi": "Blekinge län",
+    "nb": "Blekinge län"
+   },
+   "center": {
+    "lat": 56.205,
+    "lon": 15.317
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.99,
+     "lon": 14.296
+    },
+    "northEast": {
+     "lat": 56.684,
+     "lon": 16.441
+    }
+   },
+   "feeds": [
+    "se-blekinge",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-dalarna",
+   "names": {
+    "en": "Dalarna",
+    "ru": "Даларна",
+    "et": "Dalarna",
+    "sv": "Dalarnas län",
+    "fi": "Dalarnas län",
+    "nb": "Dalarnas län"
+   },
+   "center": {
+    "lat": 60.564,
+    "lon": 15.312
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.984,
+     "lon": 12.377
+    },
+    "northEast": {
+     "lat": 61.882,
+     "lon": 16.485
+    }
+   },
+   "feeds": [
+    "se-dalarna",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-gotland",
+   "names": {
+    "en": "Gotland",
+    "ru": "Готланд",
+    "et": "Gotland",
+    "sv": "Gotlands län",
+    "fi": "Gotlands län",
+    "nb": "Gotlands län"
+   },
+   "center": {
+    "lat": 57.595,
+    "lon": 18.366
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.02,
+     "lon": 18.094
+    },
+    "northEast": {
+     "lat": 57.882,
+     "lon": 19.086
+    }
+   },
+   "feeds": [
+    "se-gotland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-gavleborg",
+   "names": {
+    "en": "Gävleborg (Gävle)",
+    "ru": "Евлеборг (Евле)",
+    "et": "Gävleborg (Gävle)",
+    "sv": "Gävleborgs län",
+    "fi": "Gävleborgs län",
+    "nb": "Gävleborgs län"
+   },
+   "center": {
+    "lat": 61.301,
+    "lon": 16.794
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 60.293,
+     "lon": 14.613
+    },
+    "northEast": {
+     "lat": 62.147,
+     "lon": 17.422
+    }
+   },
+   "feeds": [
+    "se-gavleborg",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-halland",
+   "names": {
+    "en": "Halland",
+    "ru": "Халланд",
+    "et": "Halland",
+    "sv": "Hallands län",
+    "fi": "Hallands län",
+    "nb": "Hallands län"
+   },
+   "center": {
+    "lat": 57.027,
+    "lon": 12.526
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.407,
+     "lon": 11.812
+    },
+    "northEast": {
+     "lat": 57.681,
+     "lon": 13.566
+    }
+   },
+   "feeds": [
+    "se-halland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-jamtland",
+   "names": {
+    "en": "Jämtland (Östersund)",
+    "ru": "Емтланд (Эстерсунд)",
+    "et": "Jämtland (Östersund)",
+    "sv": "Jämtlands län",
+    "fi": "Jämtlands län",
+    "nb": "Jämtlands län"
+   },
+   "center": {
+    "lat": 63.174,
+    "lon": 14.62
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 61.95,
+     "lon": 12.246
+    },
+    "northEast": {
+     "lat": 64.752,
+     "lon": 18.401
+    }
+   },
+   "feeds": [
+    "se-jamtland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-jonkoping",
+   "names": {
+    "en": "Jönköping",
+    "ru": "Йёнчёпинг",
+    "et": "Jönköping",
+    "sv": "Jönköpings län",
+    "fi": "Jönköpings län",
+    "nb": "Jönköpings län"
+   },
+   "center": {
+    "lat": 57.653,
+    "lon": 14.456
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.969,
+     "lon": 13.213
+    },
+    "northEast": {
+     "lat": 58.159,
+     "lon": 15.774
+    }
+   },
+   "feeds": [
+    "se-jonkoping",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-kalmar",
+   "names": {
+    "en": "Kalmar",
+    "ru": "Кальмар",
+    "et": "Kalmar",
+    "sv": "Kalmar län",
+    "fi": "Kalmar län",
+    "nb": "Kalmar län"
+   },
+   "center": {
+    "lat": 56.997,
+    "lon": 16.228
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.27,
+     "lon": 14.857
+    },
+    "northEast": {
+     "lat": 58.098,
+     "lon": 17.075
+    }
+   },
+   "feeds": [
+    "se-kalmar",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-kronoberg",
+   "names": {
+    "en": "Kronoberg (Växjö)",
+    "ru": "Крунуберг (Векшё)",
+    "et": "Kronoberg (Växjö)",
+    "sv": "Kronobergs län",
+    "fi": "Kronobergs län",
+    "nb": "Kronobergs län"
+   },
+   "center": {
+    "lat": 56.832,
+    "lon": 14.738
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.189,
+     "lon": 12.912
+    },
+    "northEast": {
+     "lat": 57.199,
+     "lon": 15.747
+    }
+   },
+   "feeds": [
+    "se-kronoberg",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-norrbotten",
+   "names": {
+    "en": "Norrbotten (Luleå)",
+    "ru": "Норрботтен (Лулео)",
+    "et": "Norrbotten (Luleå)",
+    "sv": "Norrbottens län",
+    "fi": "Norrbottens län",
+    "nb": "Norrbottens län"
+   },
+   "center": {
+    "lat": 65.811,
+    "lon": 21.756
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 64.041,
+     "lon": 17.179
+    },
+    "northEast": {
+     "lat": 68.446,
+     "lon": 24.166
+    }
+   },
+   "feeds": [
+    "se-norrbotten",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-skane",
+   "names": {
+    "en": "Skåne (Malmö)",
+    "ru": "Сконе (Мальмё)",
+    "et": "Skåne (Malmö)",
+    "sv": "Skåne län",
+    "fi": "Skåne län",
+    "nb": "Skåne län"
+   },
+   "center": {
+    "lat": 55.84,
+    "lon": 13.167
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.056,
+     "lon": 11.942
+    },
+    "northEast": {
+     "lat": 56.496,
+     "lon": 14.553
+    }
+   },
+   "feeds": [
+    "se-skane",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-stockholm",
+   "names": {
+    "en": "Stockholm",
+    "ru": "Стокгольм",
+    "et": "Stockholm",
+    "sv": "Stockholms län",
+    "fi": "Stockholms län",
+    "nb": "Stockholms län"
+   },
+   "center": {
+    "lat": 59.357,
+    "lon": 18.058
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.872,
+     "lon": 17.293
+    },
+    "northEast": {
+     "lat": 60.135,
+     "lon": 19.079
+    }
+   },
+   "feeds": [
+    "se-stockholm",
+    "se-trains",
+    "se-intercity",
+    "fi-ferries",
+    "ferry-nordic"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-sodermanland",
+   "names": {
+    "en": "Södermanland",
+    "ru": "Сёдерманланд",
+    "et": "Södermanland",
+    "sv": "Södermanlands län",
+    "fi": "Södermanlands län",
+    "nb": "Södermanlands län"
+   },
+   "center": {
+    "lat": 59.08,
+    "lon": 16.711
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.642,
+     "lon": 15.717
+    },
+    "northEast": {
+     "lat": 59.582,
+     "lon": 17.67
+    }
+   },
+   "feeds": [
+    "se-sodermanland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-uppsala",
+   "names": {
+    "en": "Uppsala",
+    "ru": "Уппсала",
+    "et": "Uppsala",
+    "sv": "Uppsala län",
+    "fi": "Uppsala län",
+    "nb": "Uppsala län"
+   },
+   "center": {
+    "lat": 59.934,
+    "lon": 17.611
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.473,
+     "lon": 16.855
+    },
+    "northEast": {
+     "lat": 60.757,
+     "lon": 18.569
+    }
+   },
+   "feeds": [
+    "se-uppsala",
+    "se-trains",
+    "se-intercity",
+    "fi-ferries",
+    "ferry-nordic"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-varmland",
+   "names": {
+    "en": "Värmland (Karlstad)",
+    "ru": "Вермланд (Карлстад)",
+    "et": "Värmland (Karlstad)",
+    "sv": "Värmlands län",
+    "fi": "Värmlands län",
+    "nb": "Värmlands län"
+   },
+   "center": {
+    "lat": 59.528,
+    "lon": 13.439
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.966,
+     "lon": 11.802
+    },
+    "northEast": {
+     "lat": 60.918,
+     "lon": 14.542
+    }
+   },
+   "feeds": [
+    "se-varmland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vasterbotten",
+   "names": {
+    "en": "Västerbotten (Umeå)",
+    "ru": "Вестерботтен (Умео)",
+    "et": "Västerbotten (Umeå)",
+    "sv": "Västerbottens län",
+    "fi": "Västerbottens län",
+    "nb": "Västerbottens län"
+   },
+   "center": {
+    "lat": 64.39,
+    "lon": 20.002
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 63.521,
+     "lon": 15.004
+    },
+    "northEast": {
+     "lat": 65.888,
+     "lon": 21.347
+    }
+   },
+   "feeds": [
+    "se-vasterbotten",
+    "se-trains",
+    "se-intercity",
+    "fi-ferries",
+    "ferry-nordic"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vasternorrland",
+   "names": {
+    "en": "Västernorrland (Sundsvall)",
+    "ru": "Вестерноррланд (Сундсвалль)",
+    "et": "Västernorrland (Sundsvall)",
+    "sv": "Västernorrlands län",
+    "fi": "Västernorrlands län",
+    "nb": "Västernorrlands län"
+   },
+   "center": {
+    "lat": 62.612,
+    "lon": 17.38
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 62.168,
+     "lon": 15.072
+    },
+    "northEast": {
+     "lat": 63.825,
+     "lon": 19.169
+    }
+   },
+   "feeds": [
+    "se-vasternorrland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vastmanland",
+   "names": {
+    "en": "Västmanland (Västerås)",
+    "ru": "Вестманланд (Вестерос)",
+    "et": "Västmanland (Västerås)",
+    "sv": "Västmanlands län",
+    "fi": "Västmanlands län",
+    "nb": "Västmanlands län"
+   },
+   "center": {
+    "lat": 59.824,
+    "lon": 16.498
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 59.354,
+     "lon": 15.517
+    },
+    "northEast": {
+     "lat": 60.225,
+     "lon": 17.617
+    }
+   },
+   "feeds": [
+    "se-vastmanland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vastra-gotaland",
+   "names": {
+    "en": "Västra Götaland (Gothenburg)",
+    "ru": "Вестра-Гёталанд (Гётеборг)",
+    "et": "Västra Götaland (Göteborg)",
+    "sv": "Västra Götalands län",
+    "fi": "Västra Götalands län",
+    "nb": "Västra Götalands län"
+   },
+   "center": {
+    "lat": 58.107,
+    "lon": 12.25
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.316,
+     "lon": 11.146
+    },
+    "northEast": {
+     "lat": 59.141,
+     "lon": 14.377
+    }
+   },
+   "feeds": [
+    "se-vastra-gotaland",
+    "se-trains",
+    "se-intercity",
+    "ferry-nordic"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-orebro",
+   "names": {
+    "en": "Örebro",
+    "ru": "Эребру",
+    "et": "Örebro",
+    "sv": "Örebro län",
+    "fi": "Örebro län",
+    "nb": "Örebro län"
+   },
+   "center": {
+    "lat": 59.305,
+    "lon": 15.136
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 58.8,
+     "lon": 14.265
+    },
+    "northEast": {
+     "lat": 60.094,
+     "lon": 15.784
+    }
+   },
+   "feeds": [
+    "se-orebro",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-ostergotland",
+   "names": {
+    "en": "Östergötland (Linköping)",
+    "ru": "Эстергётланд (Линчёпинг)",
+    "et": "Östergötland (Linköping)",
+    "sv": "Östergötlands län",
+    "fi": "Östergötlands län",
+    "nb": "Östergötlands län"
+   },
+   "center": {
+    "lat": 58.441,
+    "lon": 15.669
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 57.801,
+     "lon": 14.623
+    },
+    "northEast": {
+     "lat": 59.038,
+     "lon": 16.896
+    }
+   },
+   "feeds": [
+    "se-ostergotland",
+    "se-trains",
+    "se-intercity"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "dk-sjaelland",
+   "names": {
+    "en": "Copenhagen and Zealand",
+    "ru": "Копенгаген и Зеландия",
+    "et": "København og Sjælland",
+    "sv": "København og Sjælland",
+    "fi": "København og Sjælland",
+    "nb": "København og Sjælland"
+   },
+   "center": {
+    "lat": 55.676,
+    "lon": 12.568
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.5659,
+     "lon": 10.8753
+    },
+    "northEast": {
+     "lat": 56.1274,
+     "lon": 12.7995
+    }
+   },
+   "feeds": [
+    "dk-sjaelland",
+    "dk-trains"
+   ],
+   "country": "DK",
+   "timezone": "Europe/Copenhagen"
+  },
+  {
+   "id": "dk-fyn",
+   "names": {
+    "en": "Funen (Odense)",
+    "ru": "Фюн (Оденсе)",
+    "et": "Fyn (Odense)",
+    "sv": "Fyn (Odense)",
+    "fi": "Fyn (Odense)",
+    "nb": "Fyn (Odense)"
+   },
+   "center": {
+    "lat": 55.396,
+    "lon": 10.388
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.7229,
+     "lon": 9.687
+    },
+    "northEast": {
+     "lat": 55.6525,
+     "lon": 10.9587
+    }
+   },
+   "feeds": [
+    "dk-fyn",
+    "dk-trains"
+   ],
+   "country": "DK",
+   "timezone": "Europe/Copenhagen"
+  },
+  {
+   "id": "dk-sydjylland",
+   "names": {
+    "en": "South Jutland (Esbjerg)",
+    "ru": "Южная Ютландия (Эсбьерг)",
+    "et": "Sydjylland (Esbjerg)",
+    "sv": "Sydjylland (Esbjerg)",
+    "fi": "Sydjylland (Esbjerg)",
+    "nb": "Sydjylland (Esbjerg)"
+   },
+   "center": {
+    "lat": 55.467,
+    "lon": 8.452
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.7999,
+     "lon": 8.0715
+    },
+    "northEast": {
+     "lat": 55.971,
+     "lon": 10.0772
+    }
+   },
+   "feeds": [
+    "dk-sydjylland",
+    "dk-trains"
+   ],
+   "country": "DK",
+   "timezone": "Europe/Copenhagen"
+  },
+  {
+   "id": "dk-midtjylland",
+   "names": {
+    "en": "Central Jutland (Aarhus)",
+    "ru": "Центральная Ютландия (Орхус)",
+    "et": "Midtjylland (Aarhus)",
+    "sv": "Midtjylland (Aarhus)",
+    "fi": "Midtjylland (Aarhus)",
+    "nb": "Midtjylland (Aarhus)"
+   },
+   "center": {
+    "lat": 56.157,
+    "lon": 10.211
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.6734,
+     "lon": 8.0939
+    },
+    "northEast": {
+     "lat": 56.8466,
+     "lon": 11.6538
+    }
+   },
+   "feeds": [
+    "dk-midtjylland",
+    "dk-trains"
+   ],
+   "country": "DK",
+   "timezone": "Europe/Copenhagen"
+  },
+  {
+   "id": "dk-nordjylland",
+   "names": {
+    "en": "North Jutland (Aalborg)",
+    "ru": "Северная Ютландия (Ольборг)",
+    "et": "Nordjylland (Aalborg)",
+    "sv": "Nordjylland (Aalborg)",
+    "fi": "Nordjylland (Aalborg)",
+    "nb": "Nordjylland (Aalborg)"
+   },
+   "center": {
+    "lat": 57.048,
+    "lon": 9.919
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.5547,
+     "lon": 8.2079
+    },
+    "northEast": {
+     "lat": 57.7599,
+     "lon": 11.2326
+    }
+   },
+   "feeds": [
+    "dk-nordjylland",
+    "dk-trains"
+   ],
+   "country": "DK",
+   "timezone": "Europe/Copenhagen"
+  },
+  {
+   "id": "dk-bornholm",
+   "names": {
+    "en": "Bornholm",
+    "ru": "Борнхольм",
+    "et": "Bornholm",
+    "sv": "Bornholm",
+    "fi": "Bornholm",
+    "nb": "Bornholm"
+   },
+   "center": {
+    "lat": 55.1,
+    "lon": 14.706
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.9831,
+     "lon": 14.6928
+    },
+    "northEast": {
+     "lat": 55.297,
+     "lon": 15.1519
+    }
+   },
+   "feeds": [
+    "dk-bornholm",
+    "dk-trains"
+   ],
+   "country": "DK",
+   "timezone": "Europe/Copenhagen"
+  },
+  {
+   "id": "lu-luxembourg",
+   "names": {
+    "en": "Luxembourg",
+    "ru": "Люксембург",
+    "et": "Luxembourg",
+    "sv": "Luxembourg",
+    "fi": "Luxembourg",
+    "nb": "Luxembourg"
+   },
+   "center": {
+    "lat": 49.6,
+    "lon": 6.134
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.4479,
+     "lon": 5.7357
+    },
+    "northEast": {
+     "lat": 50.1828,
+     "lon": 6.5309
+    }
+   },
+   "feeds": [
+    "lu-luxembourg",
+    "lu-trains"
+   ],
+   "country": "LU",
+   "timezone": "Europe/Luxembourg"
+  },
+  {
+   "id": "lv-riga",
+   "names": {
+    "en": "Riga region",
+    "ru": "Рига и пригород",
+    "et": "Rīgas reģions",
+    "sv": "Rīgas reģions",
+    "fi": "Rīgas reģions",
+    "nb": "Rīgas reģions"
+   },
+   "center": {
+    "lat": 56.947,
+    "lon": 24.119
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.5408,
+     "lon": 22.4427
+    },
+    "northEast": {
+     "lat": 57.9905,
+     "lon": 25.5505
+    }
+   },
+   "feeds": [
+    "lv-riga",
+    "lv-trains",
+    "lv-intercity"
+   ],
+   "country": "LV",
+   "timezone": "Europe/Riga"
+  },
+  {
+   "id": "lv-vidzeme",
+   "names": {
+    "en": "Vidzeme",
+    "ru": "Видземе",
+    "et": "Vidzeme",
+    "sv": "Vidzeme",
+    "fi": "Vidzeme",
+    "nb": "Vidzeme"
+   },
+   "center": {
+    "lat": 57.522,
+    "lon": 25.441
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.5349,
+     "lon": 24.7851
+    },
+    "northEast": {
+     "lat": 58.0856,
+     "lon": 27.6927
+    }
+   },
+   "feeds": [
+    "lv-vidzeme",
+    "lv-trains",
+    "lv-intercity"
+   ],
+   "country": "LV",
+   "timezone": "Europe/Riga"
+  },
+  {
+   "id": "lv-kurzeme",
+   "names": {
+    "en": "Kurzeme",
+    "ru": "Курземе",
+    "et": "Kurzeme",
+    "sv": "Kurzeme",
+    "fi": "Kurzeme",
+    "nb": "Kurzeme"
+   },
+   "center": {
+    "lat": 56.524,
+    "lon": 21.017
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.0692,
+     "lon": 20.9621
+    },
+    "northEast": {
+     "lat": 57.7589,
+     "lon": 23.147
+    }
+   },
+   "feeds": [
+    "lv-kurzeme",
+    "lv-trains",
+    "lv-intercity"
+   ],
+   "country": "LV",
+   "timezone": "Europe/Riga"
+  },
+  {
+   "id": "lv-zemgale",
+   "names": {
+    "en": "Zemgale",
+    "ru": "Земгале",
+    "et": "Zemgale",
+    "sv": "Zemgale",
+    "fi": "Zemgale",
+    "nb": "Zemgale"
+   },
+   "center": {
+    "lat": 56.494,
+    "lon": 25.877
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 56.052,
+     "lon": 22.7106
+    },
+    "northEast": {
+     "lat": 56.8957,
+     "lon": 26.6249
+    }
+   },
+   "feeds": [
+    "lv-zemgale",
+    "lv-trains",
+    "lv-intercity"
+   ],
+   "country": "LV",
+   "timezone": "Europe/Riga"
+  },
+  {
+   "id": "lv-latgale",
+   "names": {
+    "en": "Latgale",
+    "ru": "Латгале",
+    "et": "Latgale",
+    "sv": "Latgale",
+    "fi": "Latgale",
+    "nb": "Latgale"
+   },
+   "center": {
+    "lat": 56.523,
+    "lon": 27.031
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.6747,
+     "lon": 25.8204
+    },
+    "northEast": {
+     "lat": 57.3705,
+     "lon": 28.2415
+    }
+   },
+   "feeds": [
+    "lv-latgale",
+    "lv-trains",
+    "lv-intercity"
+   ],
+   "country": "LV",
+   "timezone": "Europe/Riga"
+  },
+  {
+   "id": "ie-dublin",
+   "names": {
+    "en": "Dublin",
+    "ru": "Дублин",
+    "et": "Dublin",
+    "sv": "Dublin",
+    "fi": "Dublin",
+    "nb": "Dublin"
+   },
+   "center": {
+    "lat": 53.351,
+    "lon": -6.25
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.1782,
+     "lon": -6.5469
+    },
+    "northEast": {
+     "lat": 53.6347,
+     "lon": -5.9963
+    }
+   },
+   "feeds": [
+    "ie-dublin",
+    "ie-trains",
+    "ie-intercity"
+   ],
+   "country": "IE",
+   "timezone": "Europe/Dublin"
+  },
+  {
+   "id": "ie-leinster",
+   "names": {
+    "en": "Leinster",
+    "ru": "Ленстер",
+    "et": "Leinster",
+    "sv": "Leinster",
+    "fi": "Leinster",
+    "nb": "Leinster"
+   },
+   "center": {
+    "lat": 53.712,
+    "lon": -6.336
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.1229,
+     "lon": -8.0839
+    },
+    "northEast": {
+     "lat": 54.114,
+     "lon": -5.9981
+    }
+   },
+   "feeds": [
+    "ie-leinster",
+    "ie-trains",
+    "ie-intercity"
+   ],
+   "country": "IE",
+   "timezone": "Europe/Dublin"
+  },
+  {
+   "id": "ie-munster",
+   "names": {
+    "en": "Munster",
+    "ru": "Манстер",
+    "et": "Munster",
+    "sv": "Munster",
+    "fi": "Munster",
+    "nb": "Munster"
+   },
+   "center": {
+    "lat": 51.901,
+    "lon": -8.458
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.4199,
+     "lon": -10.579
+    },
+    "northEast": {
+     "lat": 53.1688,
+     "lon": -6.9501
+    }
+   },
+   "feeds": [
+    "ie-munster",
+    "ie-trains",
+    "ie-intercity"
+   ],
+   "country": "IE",
+   "timezone": "Europe/Dublin"
+  },
+  {
+   "id": "ie-connacht",
+   "names": {
+    "en": "Connacht",
+    "ru": "Коннахт",
+    "et": "Connacht",
+    "sv": "Connacht",
+    "fi": "Connacht",
+    "nb": "Connacht"
+   },
+   "center": {
+    "lat": 53.274,
+    "lon": -9.047
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.9682,
+     "lon": -10.3023
+    },
+    "northEast": {
+     "lat": 54.4743,
+     "lon": -7.5851
+    }
+   },
+   "feeds": [
+    "ie-connacht",
+    "ie-trains",
+    "ie-intercity"
+   ],
+   "country": "IE",
+   "timezone": "Europe/Dublin"
+  },
+  {
+   "id": "ie-ulster",
+   "names": {
+    "en": "Donegal, Cavan, Monaghan",
+    "ru": "Донегол, Каван, Монахан",
+    "et": "Donegal, Cavan, Monaghan",
+    "sv": "Donegal, Cavan, Monaghan",
+    "fi": "Donegal, Cavan, Monaghan",
+    "nb": "Donegal, Cavan, Monaghan"
+   },
+   "center": {
+    "lat": 54.954,
+    "lon": -7.729
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.7656,
+     "lon": -8.8057
+    },
+    "northEast": {
+     "lat": 55.3829,
+     "lon": -6.5504
+    }
+   },
+   "feeds": [
+    "ie-ulster",
+    "ie-trains",
+    "ie-intercity"
+   ],
+   "country": "IE",
+   "timezone": "Europe/Dublin"
+  },
+  {
+   "id": "nl-gr",
+   "names": {
+    "en": "Groningen",
+    "ru": "Гронинген",
+    "et": "Groningen",
+    "sv": "Groningen",
+    "fi": "Groningen",
+    "nb": "Groningen"
+   },
+   "center": {
+    "lat": 53.21,
+    "lon": 6.564
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.8382,
+     "lon": 6.1674
+    },
+    "northEast": {
+     "lat": 53.5764,
+     "lon": 7.2275
+    }
+   },
+   "feeds": [
+    "nl-gr",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-dr",
+   "names": {
+    "en": "Drenthe",
+    "ru": "Дренте",
+    "et": "Drenthe",
+    "sv": "Drenthe",
+    "fi": "Drenthe",
+    "nb": "Drenthe"
+   },
+   "center": {
+    "lat": 52.992,
+    "lon": 6.571
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.6122,
+     "lon": 6.1198
+    },
+    "northEast": {
+     "lat": 53.2036,
+     "lon": 7.0927
+    }
+   },
+   "feeds": [
+    "nl-dr",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-ut",
+   "names": {
+    "en": "Utrecht",
+    "ru": "Утрехт",
+    "et": "Utrecht",
+    "sv": "Utrecht",
+    "fi": "Utrecht",
+    "nb": "Utrecht"
+   },
+   "center": {
+    "lat": 52.09,
+    "lon": 5.11
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.8586,
+     "lon": 4.7923
+    },
+    "northEast": {
+     "lat": 52.3037,
+     "lon": 5.6273
+    }
+   },
+   "feeds": [
+    "nl-ut",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-fl",
+   "names": {
+    "en": "Flevoland",
+    "ru": "Флеволанд",
+    "et": "Flevoland",
+    "sv": "Flevoland",
+    "fi": "Flevoland",
+    "nb": "Flevoland"
+   },
+   "center": {
+    "lat": 52.375,
+    "lon": 5.218
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.2496,
+     "lon": 5.0604
+    },
+    "northEast": {
+     "lat": 52.844,
+     "lon": 6.0173
+    }
+   },
+   "feeds": [
+    "nl-fl",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-ov",
+   "names": {
+    "en": "Overijssel",
+    "ru": "Оверэйссел",
+    "et": "Overijssel",
+    "sv": "Overijssel",
+    "fi": "Overijssel",
+    "nb": "Overijssel"
+   },
+   "center": {
+    "lat": 52.222,
+    "lon": 6.89
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.1183,
+     "lon": 5.7779
+    },
+    "northEast": {
+     "lat": 52.8542,
+     "lon": 7.0723
+    }
+   },
+   "feeds": [
+    "nl-ov",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-nh",
+   "names": {
+    "en": "Noord-Holland",
+    "ru": "Северная Голландия",
+    "et": "Noord-Holland",
+    "sv": "Noord-Holland",
+    "fi": "Noord-Holland",
+    "nb": "Noord-Holland"
+   },
+   "center": {
+    "lat": 52.379,
+    "lon": 4.9
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.166,
+     "lon": 4.4776
+    },
+    "northEast": {
+     "lat": 53.2143,
+     "lon": 5.3773
+    }
+   },
+   "feeds": [
+    "nl-nh",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-ge",
+   "names": {
+    "en": "Gelderland",
+    "ru": "Гелдерланд",
+    "et": "Gelderland",
+    "sv": "Gelderland",
+    "fi": "Gelderland",
+    "nb": "Gelderland"
+   },
+   "center": {
+    "lat": 51.843,
+    "lon": 5.852
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.7336,
+     "lon": 4.9939
+    },
+    "northEast": {
+     "lat": 52.522,
+     "lon": 6.8328
+    }
+   },
+   "feeds": [
+    "nl-ge",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-zh",
+   "names": {
+    "en": "Zuid-Holland",
+    "ru": "Южная Голландия",
+    "et": "Zuid-Holland",
+    "sv": "Zuid-Holland",
+    "fi": "Zuid-Holland",
+    "nb": "Zuid-Holland"
+   },
+   "center": {
+    "lat": 51.925,
+    "lon": 4.469
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.6438,
+     "lon": 3.7737
+    },
+    "northEast": {
+     "lat": 52.3325,
+     "lon": 5.0314
+    }
+   },
+   "feeds": [
+    "nl-zh",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-fr",
+   "names": {
+    "en": "Fryslân",
+    "ru": "Фрисландия",
+    "et": "Fryslân",
+    "sv": "Fryslân",
+    "fi": "Fryslân",
+    "nb": "Fryslân"
+   },
+   "center": {
+    "lat": 53.196,
+    "lon": 5.792
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.7648,
+     "lon": 4.8184
+    },
+    "northEast": {
+     "lat": 53.5397,
+     "lon": 6.4276
+    }
+   },
+   "feeds": [
+    "nl-fr",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-nb",
+   "names": {
+    "en": "Noord-Brabant",
+    "ru": "Северный Брабант",
+    "et": "Noord-Brabant",
+    "sv": "Noord-Brabant",
+    "fi": "Noord-Brabant",
+    "nb": "Noord-Brabant"
+   },
+   "center": {
+    "lat": 51.443,
+    "lon": 5.48
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.2209,
+     "lon": 4.1903
+    },
+    "northEast": {
+     "lat": 51.8308,
+     "lon": 6.0481
+    }
+   },
+   "feeds": [
+    "nl-nb",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-li",
+   "names": {
+    "en": "Limburg",
+    "ru": "Лимбург",
+    "et": "Limburg",
+    "sv": "Limburg",
+    "fi": "Limburg",
+    "nb": "Limburg"
+   },
+   "center": {
+    "lat": 50.851,
+    "lon": 5.705
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.7505,
+     "lon": 5.566
+    },
+    "northEast": {
+     "lat": 51.7786,
+     "lon": 6.2267
+    }
+   },
+   "feeds": [
+    "nl-li",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "nl-ze",
+   "names": {
+    "en": "Zeeland",
+    "ru": "Зеландия",
+    "et": "Zeeland",
+    "sv": "Zeeland",
+    "fi": "Zeeland",
+    "nb": "Zeeland"
+   },
+   "center": {
+    "lat": 51.495,
+    "lon": 3.617
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.2002,
+     "lon": 3.3079
+    },
+    "northEast": {
+     "lat": 51.7815,
+     "lon": 4.2774
+    }
+   },
+   "feeds": [
+    "nl-ze",
+    "nl-trains",
+    "nl-intercity"
+   ],
+   "country": "NL",
+   "timezone": "Europe/Amsterdam"
+  },
+  {
+   "id": "ch-ag",
+   "names": {
+    "en": "Aargau",
+    "ru": "Аргау",
+    "et": "Aargau",
+    "sv": "Aargau",
+    "fi": "Aargau",
+    "nb": "Aargau"
+   },
+   "center": {
+    "lat": 47.379,
+    "lon": 8.084
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.1375,
+     "lon": 7.7135
+    },
+    "northEast": {
+     "lat": 47.6211,
+     "lon": 8.4551
+    }
+   },
+   "feeds": [
+    "ch-ag",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ar",
+   "names": {
+    "en": "Appenzell Ausserrhoden",
+    "ru": "Аппенцелль-Ауссерроден",
+    "et": "Appenzell Ausserrhoden",
+    "sv": "Appenzell Ausserrhoden",
+    "fi": "Appenzell Ausserrhoden",
+    "nb": "Appenzell Ausserrhoden"
+   },
+   "center": {
+    "lat": 47.373,
+    "lon": 9.418
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.2479,
+     "lon": 9.1911
+    },
+    "northEast": {
+     "lat": 47.4685,
+     "lon": 9.6297
+    }
+   },
+   "feeds": [
+    "ch-ar",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ai",
+   "names": {
+    "en": "Appenzell Innerrhoden",
+    "ru": "Аппенцелль-Иннерроден",
+    "et": "Appenzell Innerrhoden",
+    "sv": "Appenzell Innerrhoden",
+    "fi": "Appenzell Innerrhoden",
+    "nb": "Appenzell Innerrhoden"
+   },
+   "center": {
+    "lat": 47.336,
+    "lon": 9.464
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.234,
+     "lon": 9.3097
+    },
+    "northEast": {
+     "lat": 47.4387,
+     "lon": 9.6178
+    }
+   },
+   "feeds": [
+    "ch-ai",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-bl",
+   "names": {
+    "en": "Basel-Landschaft",
+    "ru": "Базель-Ланд",
+    "et": "Basel-Landschaft",
+    "sv": "Basel-Landschaft",
+    "fi": "Basel-Landschaft",
+    "nb": "Basel-Landschaft"
+   },
+   "center": {
+    "lat": 47.451,
+    "lon": 7.612
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.3382,
+     "lon": 7.3262
+    },
+    "northEast": {
+     "lat": 47.5644,
+     "lon": 7.9618
+    }
+   },
+   "feeds": [
+    "ch-bl",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-bs",
+   "names": {
+    "en": "Basel-Stadt",
+    "ru": "Базель-Штадт",
+    "et": "Basel-Stadt",
+    "sv": "Basel-Stadt",
+    "fi": "Basel-Stadt",
+    "nb": "Basel-Stadt"
+   },
+   "center": {
+    "lat": 47.547,
+    "lon": 7.589
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.5193,
+     "lon": 7.5547
+    },
+    "northEast": {
+     "lat": 47.6009,
+     "lon": 7.6933
+    }
+   },
+   "feeds": [
+    "ch-bs",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-be",
+   "names": {
+    "en": "Bern",
+    "ru": "Берн",
+    "et": "Bern",
+    "sv": "Bern",
+    "fi": "Bern",
+    "nb": "Bern"
+   },
+   "center": {
+    "lat": 46.949,
+    "lon": 7.438
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.3265,
+     "lon": 6.8615
+    },
+    "northEast": {
+     "lat": 47.3453,
+     "lon": 8.4551
+    }
+   },
+   "feeds": [
+    "ch-be",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-fr",
+   "names": {
+    "en": "Fribourg",
+    "ru": "Фрибур",
+    "et": "Fribourg",
+    "sv": "Fribourg",
+    "fi": "Fribourg",
+    "nb": "Fribourg"
+   },
+   "center": {
+    "lat": 46.802,
+    "lon": 7.15
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.4379,
+     "lon": 6.7419
+    },
+    "northEast": {
+     "lat": 47.0068,
+     "lon": 7.3802
+    }
+   },
+   "feeds": [
+    "ch-fr",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ge",
+   "names": {
+    "en": "Genève",
+    "ru": "Женева",
+    "et": "Genève",
+    "sv": "Genève",
+    "fi": "Genève",
+    "nb": "Genève"
+   },
+   "center": {
+    "lat": 46.211,
+    "lon": 6.142
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.1286,
+     "lon": 5.9559
+    },
+    "northEast": {
+     "lat": 46.3646,
+     "lon": 6.3103
+    }
+   },
+   "feeds": [
+    "ch-ge",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-gl",
+   "names": {
+    "en": "Glarus",
+    "ru": "Гларус",
+    "et": "Glarus",
+    "sv": "Glarus",
+    "fi": "Glarus",
+    "nb": "Glarus"
+   },
+   "center": {
+    "lat": 46.985,
+    "lon": 9.062
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.7965,
+     "lon": 8.8712
+    },
+    "northEast": {
+     "lat": 47.1733,
+     "lon": 9.2526
+    }
+   },
+   "feeds": [
+    "ch-gl",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-gr",
+   "names": {
+    "en": "Graubünden",
+    "ru": "Граубюнден",
+    "et": "Graubünden",
+    "sv": "Graubünden",
+    "fi": "Graubünden",
+    "nb": "Graubünden"
+   },
+   "center": {
+    "lat": 46.854,
+    "lon": 9.529
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.1696,
+     "lon": 8.6511
+    },
+    "northEast": {
+     "lat": 47.0651,
+     "lon": 10.4921
+    }
+   },
+   "feeds": [
+    "ch-gr",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ju",
+   "names": {
+    "en": "Jura",
+    "ru": "Юра",
+    "et": "Jura",
+    "sv": "Jura",
+    "fi": "Jura",
+    "nb": "Jura"
+   },
+   "center": {
+    "lat": 47.327,
+    "lon": 7.2
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.1504,
+     "lon": 6.8409
+    },
+    "northEast": {
+     "lat": 47.5045,
+     "lon": 7.5583
+    }
+   },
+   "feeds": [
+    "ch-ju",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-lu",
+   "names": {
+    "en": "Luzern",
+    "ru": "Люцерн",
+    "et": "Luzern",
+    "sv": "Luzern",
+    "fi": "Luzern",
+    "nb": "Luzern"
+   },
+   "center": {
+    "lat": 47.049,
+    "lon": 8.311
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.7752,
+     "lon": 7.8371
+    },
+    "northEast": {
+     "lat": 47.2872,
+     "lon": 8.5135
+    }
+   },
+   "feeds": [
+    "ch-lu",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ne",
+   "names": {
+    "en": "Neuchâtel",
+    "ru": "Невшатель",
+    "et": "Neuchâtel",
+    "sv": "Neuchâtel",
+    "fi": "Neuchâtel",
+    "nb": "Neuchâtel"
+   },
+   "center": {
+    "lat": 46.997,
+    "lon": 6.936
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.8466,
+     "lon": 6.4327
+    },
+    "northEast": {
+     "lat": 47.1656,
+     "lon": 7.0877
+    }
+   },
+   "feeds": [
+    "ch-ne",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-nw",
+   "names": {
+    "en": "Nidwalden",
+    "ru": "Нидвальден",
+    "et": "Nidwalden",
+    "sv": "Nidwalden",
+    "fi": "Nidwalden",
+    "nb": "Nidwalden"
+   },
+   "center": {
+    "lat": 46.896,
+    "lon": 8.397
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.7715,
+     "lon": 8.2181
+    },
+    "northEast": {
+     "lat": 47.02,
+     "lon": 8.575
+    }
+   },
+   "feeds": [
+    "ch-nw",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ow",
+   "names": {
+    "en": "Obwalden",
+    "ru": "Обвальден",
+    "et": "Obwalden",
+    "sv": "Obwalden",
+    "fi": "Obwalden",
+    "nb": "Obwalden"
+   },
+   "center": {
+    "lat": 46.867,
+    "lon": 8.275
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.7532,
+     "lon": 8.0422
+    },
+    "northEast": {
+     "lat": 46.9804,
+     "lon": 8.5069
+    }
+   },
+   "feeds": [
+    "ch-ow",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-sh",
+   "names": {
+    "en": "Schaffhausen",
+    "ru": "Шаффхаузен",
+    "et": "Schaffhausen",
+    "sv": "Schaffhausen",
+    "fi": "Schaffhausen",
+    "nb": "Schaffhausen"
+   },
+   "center": {
+    "lat": 47.698,
+    "lon": 8.633
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.5524,
+     "lon": 8.4046
+    },
+    "northEast": {
+     "lat": 47.8085,
+     "lon": 8.8762
+    }
+   },
+   "feeds": [
+    "ch-sh",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-sz",
+   "names": {
+    "en": "Schwyz",
+    "ru": "Швиц",
+    "et": "Schwyz",
+    "sv": "Schwyz",
+    "fi": "Schwyz",
+    "nb": "Schwyz"
+   },
+   "center": {
+    "lat": 47.054,
+    "lon": 8.697
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.8853,
+     "lon": 8.3889
+    },
+    "northEast": {
+     "lat": 47.2226,
+     "lon": 9.0047
+    }
+   },
+   "feeds": [
+    "ch-sz",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-so",
+   "names": {
+    "en": "Solothurn",
+    "ru": "Золотурн",
+    "et": "Solothurn",
+    "sv": "Solothurn",
+    "fi": "Solothurn",
+    "nb": "Solothurn"
+   },
+   "center": {
+    "lat": 47.296,
+    "lon": 7.697
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.0745,
+     "lon": 7.3404
+    },
+    "northEast": {
+     "lat": 47.5026,
+     "lon": 8.0314
+    }
+   },
+   "feeds": [
+    "ch-so",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-sg",
+   "names": {
+    "en": "St. Gallen",
+    "ru": "Санкт-Галлен",
+    "et": "St. Gallen",
+    "sv": "St. Gallen",
+    "fi": "St. Gallen",
+    "nb": "St. Gallen"
+   },
+   "center": {
+    "lat": 47.423,
+    "lon": 9.369
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.8729,
+     "lon": 8.7957
+    },
+    "northEast": {
+     "lat": 47.5497,
+     "lon": 9.6739
+    }
+   },
+   "feeds": [
+    "ch-sg",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-tg",
+   "names": {
+    "en": "Thurgau",
+    "ru": "Тургау",
+    "et": "Thurgau",
+    "sv": "Thurgau",
+    "fi": "Thurgau",
+    "nb": "Thurgau"
+   },
+   "center": {
+    "lat": 47.536,
+    "lon": 9.087
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.3759,
+     "lon": 8.668
+    },
+    "northEast": {
+     "lat": 47.6954,
+     "lon": 9.5069
+    }
+   },
+   "feeds": [
+    "ch-tg",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ti",
+   "names": {
+    "en": "Ticino",
+    "ru": "Тичино",
+    "et": "Ticino",
+    "sv": "Ticino",
+    "fi": "Ticino",
+    "nb": "Ticino"
+   },
+   "center": {
+    "lat": 46.006,
+    "lon": 8.947
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 45.818,
+     "lon": 8.3823
+    },
+    "northEast": {
+     "lat": 46.6325,
+     "lon": 9.1594
+    }
+   },
+   "feeds": [
+    "ch-ti",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-ur",
+   "names": {
+    "en": "Uri",
+    "ru": "Ури",
+    "et": "Uri",
+    "sv": "Uri",
+    "fi": "Uri",
+    "nb": "Uri"
+   },
+   "center": {
+    "lat": 46.761,
+    "lon": 8.678
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.5276,
+     "lon": 8.3981
+    },
+    "northEast": {
+     "lat": 46.9934,
+     "lon": 8.9573
+    }
+   },
+   "feeds": [
+    "ch-ur",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-vs",
+   "names": {
+    "en": "Valais",
+    "ru": "Вале",
+    "et": "Valais",
+    "sv": "Valais",
+    "fi": "Valais",
+    "nb": "Valais"
+   },
+   "center": {
+    "lat": 46.227,
+    "lon": 7.359
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 45.8587,
+     "lon": 6.771
+    },
+    "northEast": {
+     "lat": 46.654,
+     "lon": 8.478
+    }
+   },
+   "feeds": [
+    "ch-vs",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-vd",
+   "names": {
+    "en": "Vaud",
+    "ru": "Во",
+    "et": "Vaud",
+    "sv": "Vaud",
+    "fi": "Vaud",
+    "nb": "Vaud"
+   },
+   "center": {
+    "lat": 46.517,
+    "lon": 6.629
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.1871,
+     "lon": 6.0639
+    },
+    "northEast": {
+     "lat": 46.9869,
+     "lon": 7.2492
+    }
+   },
+   "feeds": [
+    "ch-vd",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-zg",
+   "names": {
+    "en": "Zug",
+    "ru": "Цуг",
+    "et": "Zug",
+    "sv": "Zug",
+    "fi": "Zug",
+    "nb": "Zug"
+   },
+   "center": {
+    "lat": 47.175,
+    "lon": 8.516
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.081,
+     "lon": 8.3948
+    },
+    "northEast": {
+     "lat": 47.2484,
+     "lon": 8.7012
+    }
+   },
+   "feeds": [
+    "ch-zg",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "ch-zh",
+   "names": {
+    "en": "Zürich",
+    "ru": "Цюрих",
+    "et": "Zürich",
+    "sv": "Zürich",
+    "fi": "Zürich",
+    "nb": "Zürich"
+   },
+   "center": {
+    "lat": 47.379,
+    "lon": 8.537
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.1596,
+     "lon": 8.3577
+    },
+    "northEast": {
+     "lat": 47.6944,
+     "lon": 8.985
+    }
+   },
+   "feeds": [
+    "ch-zh",
+    "ch-trains",
+    "ch-intercity"
+   ],
+   "country": "CH",
+   "timezone": "Europe/Zurich"
+  },
+  {
+   "id": "cz-praha",
+   "names": {
+    "en": "Prague",
+    "ru": "Прага",
+    "et": "Praha",
+    "sv": "Praha",
+    "fi": "Praha",
+    "nb": "Praha"
+   },
+   "center": {
+    "lat": 50.083,
+    "lon": 14.436
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.9419,
+     "lon": 14.2256
+    },
+    "northEast": {
+     "lat": 50.1772,
+     "lon": 14.7068
+    }
+   },
+   "feeds": [
+    "cz-praha",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-stredocesky",
+   "names": {
+    "en": "Central Bohemia",
+    "ru": "Среднечешский край",
+    "et": "Středočeský kraj",
+    "sv": "Středočeský kraj",
+    "fi": "Středočeský kraj",
+    "nb": "Středočeský kraj"
+   },
+   "center": {
+    "lat": 49.986,
+    "lon": 14.502
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.5013,
+     "lon": 13.3967
+    },
+    "northEast": {
+     "lat": 50.619,
+     "lon": 15.5355
+    }
+   },
+   "feeds": [
+    "cz-stredocesky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-jihocesky",
+   "names": {
+    "en": "South Bohemia",
+    "ru": "Южночешский край",
+    "et": "Jihočeský kraj",
+    "sv": "Jihočeský kraj",
+    "fi": "Jihočeský kraj",
+    "nb": "Jihočeský kraj"
+   },
+   "center": {
+    "lat": 48.974,
+    "lon": 14.489
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.5518,
+     "lon": 13.536
+    },
+    "northEast": {
+     "lat": 49.6211,
+     "lon": 15.6039
+    }
+   },
+   "feeds": [
+    "cz-jihocesky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-plzensky",
+   "names": {
+    "en": "Plzeň Region",
+    "ru": "Пльзенский край",
+    "et": "Plzeňský kraj",
+    "sv": "Plzeňský kraj",
+    "fi": "Plzeňský kraj",
+    "nb": "Plzeňský kraj"
+   },
+   "center": {
+    "lat": 49.744,
+    "lon": 13.389
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.9414,
+     "lon": 12.4006
+    },
+    "northEast": {
+     "lat": 50.1043,
+     "lon": 13.8404
+    }
+   },
+   "feeds": [
+    "cz-plzensky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-karlovarsky",
+   "names": {
+    "en": "Karlovy Vary Region",
+    "ru": "Карловарский край",
+    "et": "Karlovarský kraj",
+    "sv": "Karlovarský kraj",
+    "fi": "Karlovarský kraj",
+    "nb": "Karlovarský kraj"
+   },
+   "center": {
+    "lat": 50.236,
+    "lon": 12.867
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.8904,
+     "lon": 12.0906
+    },
+    "northEast": {
+     "lat": 50.4603,
+     "lon": 13.3018
+    }
+   },
+   "feeds": [
+    "cz-karlovarsky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-ustecky",
+   "names": {
+    "en": "Ústí Region",
+    "ru": "Устецкий край",
+    "et": "Ústecký kraj",
+    "sv": "Ústecký kraj",
+    "fi": "Ústecký kraj",
+    "nb": "Ústecký kraj"
+   },
+   "center": {
+    "lat": 50.659,
+    "lon": 14.044
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.0769,
+     "lon": 12.941
+    },
+    "northEast": {
+     "lat": 51.0553,
+     "lon": 14.6528
+    }
+   },
+   "feeds": [
+    "cz-ustecky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-liberecky",
+   "names": {
+    "en": "Liberec Region",
+    "ru": "Либерецкий край",
+    "et": "Liberecký kraj",
+    "sv": "Liberecký kraj",
+    "fi": "Liberecký kraj",
+    "nb": "Liberecký kraj"
+   },
+   "center": {
+    "lat": 50.761,
+    "lon": 15.046
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.4719,
+     "lon": 14.3428
+    },
+    "northEast": {
+     "lat": 51.0232,
+     "lon": 15.6322
+    }
+   },
+   "feeds": [
+    "cz-liberecky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-kralovehradecky",
+   "names": {
+    "en": "Hradec Králové Region",
+    "ru": "Краловеградецкий край",
+    "et": "Královéhradecký kraj",
+    "sv": "Královéhradecký kraj",
+    "fi": "Královéhradecký kraj",
+    "nb": "Královéhradecký kraj"
+   },
+   "center": {
+    "lat": 50.215,
+    "lon": 15.81
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.0385,
+     "lon": 15.1042
+    },
+    "northEast": {
+     "lat": 50.7805,
+     "lon": 16.5854
+    }
+   },
+   "feeds": [
+    "cz-kralovehradecky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-pardubicky",
+   "names": {
+    "en": "Pardubice Region",
+    "ru": "Пардубицкий край",
+    "et": "Pardubický kraj",
+    "sv": "Pardubický kraj",
+    "fi": "Pardubický kraj",
+    "nb": "Pardubický kraj"
+   },
+   "center": {
+    "lat": 50.032,
+    "lon": 15.757
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.5721,
+     "lon": 15.3628
+    },
+    "northEast": {
+     "lat": 50.2076,
+     "lon": 16.8673
+    }
+   },
+   "feeds": [
+    "cz-pardubicky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-vysocina",
+   "names": {
+    "en": "Vysočina",
+    "ru": "Высочина",
+    "et": "Kraj Vysočina",
+    "sv": "Kraj Vysočina",
+    "fi": "Kraj Vysočina",
+    "nb": "Kraj Vysočina"
+   },
+   "center": {
+    "lat": 49.416,
+    "lon": 15.599
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.9376,
+     "lon": 14.8882
+    },
+    "northEast": {
+     "lat": 49.8611,
+     "lon": 16.4183
+    }
+   },
+   "feeds": [
+    "cz-vysocina",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-jihomoravsky",
+   "names": {
+    "en": "South Moravia",
+    "ru": "Южноморавский край",
+    "et": "Jihomoravský kraj",
+    "sv": "Jihomoravský kraj",
+    "fi": "Jihomoravský kraj",
+    "nb": "Jihomoravský kraj"
+   },
+   "center": {
+    "lat": 49.19,
+    "lon": 16.611
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.6165,
+     "lon": 15.5424
+    },
+    "northEast": {
+     "lat": 49.6333,
+     "lon": 17.6469
+    }
+   },
+   "feeds": [
+    "cz-jihomoravsky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-olomoucky",
+   "names": {
+    "en": "Olomouc Region",
+    "ru": "Оломоуцкий край",
+    "et": "Olomoucký kraj",
+    "sv": "Olomoucký kraj",
+    "fi": "Olomoucký kraj",
+    "nb": "Olomoucký kraj"
+   },
+   "center": {
+    "lat": 49.591,
+    "lon": 17.279
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.2688,
+     "lon": 16.712
+    },
+    "northEast": {
+     "lat": 50.4495,
+     "lon": 17.9181
+    }
+   },
+   "feeds": [
+    "cz-olomoucky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-moravskoslezsky",
+   "names": {
+    "en": "Moravian-Silesian Region",
+    "ru": "Моравско-Силезский край",
+    "et": "Moravskoslezský kraj",
+    "sv": "Moravskoslezský kraj",
+    "fi": "Moravskoslezský kraj",
+    "nb": "Moravskoslezský kraj"
+   },
+   "center": {
+    "lat": 49.852,
+    "lon": 18.267
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.3928,
+     "lon": 17.1465
+    },
+    "northEast": {
+     "lat": 50.328,
+     "lon": 18.8592
+    }
+   },
+   "feeds": [
+    "cz-moravskoslezsky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "cz-zlinsky",
+   "names": {
+    "en": "Zlín Region",
+    "ru": "Злинский край",
+    "et": "Zlínský kraj",
+    "sv": "Zlínský kraj",
+    "fi": "Zlínský kraj",
+    "nb": "Zlínský kraj"
+   },
+   "center": {
+    "lat": 49.227,
+    "lon": 17.659
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.8542,
+     "lon": 17.1098
+    },
+    "northEast": {
+     "lat": 49.5398,
+     "lon": 18.4156
+    }
+   },
+   "feeds": [
+    "cz-zlinsky",
+    "cz-trains",
+    "cz-intercity"
+   ],
+   "country": "CZ",
+   "timezone": "Europe/Prague"
+  },
+  {
+   "id": "fr-ile-de-france",
+   "names": {
+    "en": "Île-de-France",
+    "ru": "Иль-де-Франс",
+    "et": "Île-de-France",
+    "sv": "Île-de-France",
+    "fi": "Île-de-France",
+    "nb": "Île-de-France"
+   },
+   "center": {
+    "lat": 48.845,
+    "lon": 2.374
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.1205,
+     "lon": 1.4465
+    },
+    "northEast": {
+     "lat": 49.2413,
+     "lon": 3.5585
+    }
+   },
+   "feeds": [
+    "fr-ile-de-france",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-centre-val-de-loire",
+   "names": {
+    "en": "Centre-Val de Loire",
+    "ru": "Центр – Долина Луары",
+    "et": "Centre-Val de Loire",
+    "sv": "Centre-Val de Loire",
+    "fi": "Centre-Val de Loire",
+    "nb": "Centre-Val de Loire"
+   },
+   "center": {
+    "lat": 47.39,
+    "lon": 0.693
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.3472,
+     "lon": 0.053
+    },
+    "northEast": {
+     "lat": 48.941,
+     "lon": 3.1286
+    }
+   },
+   "feeds": [
+    "fr-centre-val-de-loire",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-bourgogne-franche-comte",
+   "names": {
+    "en": "Bourgogne-Franche-Comté",
+    "ru": "Бургундия – Франш-Конте",
+    "et": "Bourgogne-Franche-Comté",
+    "sv": "Bourgogne-Franche-Comté",
+    "fi": "Bourgogne-Franche-Comté",
+    "nb": "Bourgogne-Franche-Comté"
+   },
+   "center": {
+    "lat": 47.323,
+    "lon": 5.027
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.1559,
+     "lon": 2.8452
+    },
+    "northEast": {
+     "lat": 48.3991,
+     "lon": 7.1435
+    }
+   },
+   "feeds": [
+    "fr-bourgogne-franche-comte",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-normandie",
+   "names": {
+    "en": "Normandie",
+    "ru": "Нормандия",
+    "et": "Normandie",
+    "sv": "Normandie",
+    "fi": "Normandie",
+    "nb": "Normandie"
+   },
+   "center": {
+    "lat": 49.493,
+    "lon": 0.125
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.1799,
+     "lon": -1.9481
+    },
+    "northEast": {
+     "lat": 50.0709,
+     "lon": 1.8027
+    }
+   },
+   "feeds": [
+    "fr-normandie",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-hauts-de-france",
+   "names": {
+    "en": "Hauts-de-France",
+    "ru": "О-де-Франс",
+    "et": "Hauts-de-France",
+    "sv": "Hauts-de-France",
+    "fi": "Hauts-de-France",
+    "nb": "Hauts-de-France"
+   },
+   "center": {
+    "lat": 50.637,
+    "lon": 3.07
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.8394,
+     "lon": 1.3816
+    },
+    "northEast": {
+     "lat": 51.089,
+     "lon": 4.2557
+    }
+   },
+   "feeds": [
+    "fr-hauts-de-france",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-grand-est",
+   "names": {
+    "en": "Grand Est",
+    "ru": "Гранд-Эст",
+    "et": "Grand Est",
+    "sv": "Grand Est",
+    "fi": "Grand Est",
+    "nb": "Grand Est"
+   },
+   "center": {
+    "lat": 48.585,
+    "lon": 7.734
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.4202,
+     "lon": 3.3834
+    },
+    "northEast": {
+     "lat": 50.1691,
+     "lon": 8.2333
+    }
+   },
+   "feeds": [
+    "fr-grand-est",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-pays-de-la-loire",
+   "names": {
+    "en": "Pays de la Loire",
+    "ru": "Земли Луары",
+    "et": "Pays de la Loire",
+    "sv": "Pays de la Loire",
+    "fi": "Pays de la Loire",
+    "nb": "Pays de la Loire"
+   },
+   "center": {
+    "lat": 47.217,
+    "lon": -1.542
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 46.2666,
+     "lon": -2.5589
+    },
+    "northEast": {
+     "lat": 48.568,
+     "lon": 0.9166
+    }
+   },
+   "feeds": [
+    "fr-pays-de-la-loire",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-bretagne",
+   "names": {
+    "en": "Bretagne",
+    "ru": "Бретань",
+    "et": "Bretagne",
+    "sv": "Bretagne",
+    "fi": "Bretagne",
+    "nb": "Bretagne"
+   },
+   "center": {
+    "lat": 48.104,
+    "lon": -1.673
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.2784,
+     "lon": -5.1403
+    },
+    "northEast": {
+     "lat": 48.882,
+     "lon": -1.0158
+    }
+   },
+   "feeds": [
+    "fr-bretagne",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-nouvelle-aquitaine",
+   "names": {
+    "en": "Nouvelle-Aquitaine",
+    "ru": "Новая Аквитания",
+    "et": "Nouvelle-Aquitaine",
+    "sv": "Nouvelle-Aquitaine",
+    "fi": "Nouvelle-Aquitaine",
+    "nb": "Nouvelle-Aquitaine"
+   },
+   "center": {
+    "lat": 44.826,
+    "lon": -0.557
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.7775,
+     "lon": -1.7924
+    },
+    "northEast": {
+     "lat": 47.1758,
+     "lon": 2.6116
+    }
+   },
+   "feeds": [
+    "fr-nouvelle-aquitaine",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-occitanie",
+   "names": {
+    "en": "Occitanie",
+    "ru": "Окситания",
+    "et": "Occitanie",
+    "sv": "Occitanie",
+    "fi": "Occitanie",
+    "nb": "Occitanie"
+   },
+   "center": {
+    "lat": 43.611,
+    "lon": 1.454
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.3337,
+     "lon": -0.3272
+    },
+    "northEast": {
+     "lat": 45.0467,
+     "lon": 4.8456
+    }
+   },
+   "feeds": [
+    "fr-occitanie",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-auvergne-rhone-alpes",
+   "names": {
+    "en": "Auvergne-Rhône-Alpes",
+    "ru": "Овернь – Рона – Альпы",
+    "et": "Auvergne-Rhône-Alpes",
+    "sv": "Auvergne-Rhône-Alpes",
+    "fi": "Auvergne-Rhône-Alpes",
+    "nb": "Auvergne-Rhône-Alpes"
+   },
+   "center": {
+    "lat": 45.76,
+    "lon": 4.86
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 44.1157,
+     "lon": 2.0629
+    },
+    "northEast": {
+     "lat": 46.804,
+     "lon": 7.1859
+    }
+   },
+   "feeds": [
+    "fr-auvergne-rhone-alpes",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-provence-alpes-cote-d-azur",
+   "names": {
+    "en": "Provence-Alpes-Côte d'Azur",
+    "ru": "Прованс – Альпы – Лазурный Берег",
+    "et": "Provence-Alpes-Côte d'Azur",
+    "sv": "Provence-Alpes-Côte d'Azur",
+    "fi": "Provence-Alpes-Côte d'Azur",
+    "nb": "Provence-Alpes-Côte d'Azur"
+   },
+   "center": {
+    "lat": 43.303,
+    "lon": 5.38
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.9818,
+     "lon": 4.2303
+    },
+    "northEast": {
+     "lat": 45.1268,
+     "lon": 7.7188
+    }
+   },
+   "feeds": [
+    "fr-provence-alpes-cote-d-azur",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "fr-corse",
+   "names": {
+    "en": "Corse",
+    "ru": "Корсика",
+    "et": "Corse",
+    "sv": "Corse",
+    "fi": "Corse",
+    "nb": "Corse"
+   },
+   "center": {
+    "lat": 42.701,
+    "lon": 9.453
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.3624,
+     "lon": 8.5397
+    },
+    "northEast": {
+     "lat": 43.0114,
+     "lon": 9.56
+    }
+   },
+   "feeds": [
+    "fr-corse",
+    "fr-trains",
+    "fr-intercity"
+   ],
+   "country": "FR",
+   "timezone": "Europe/Paris"
+  },
+  {
+   "id": "pt-lisboa",
+   "names": {
+    "en": "Lisbon and Setúbal",
+    "ru": "Лиссабон и Сетубал",
+    "et": "Lisboa e Setúbal",
+    "sv": "Lisboa e Setúbal",
+    "fi": "Lisboa e Setúbal",
+    "nb": "Lisboa e Setúbal"
+   },
+   "center": {
+    "lat": 38.716,
+    "lon": -9.121
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 37.7495,
+     "lon": -9.5005
+    },
+    "northEast": {
+     "lat": 39.3177,
+     "lon": -8.1297
+    }
+   },
+   "feeds": [
+    "pt-lisboa",
+    "pt-trains"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pt-porto",
+   "names": {
+    "en": "Porto",
+    "ru": "Порту",
+    "et": "Porto",
+    "sv": "Porto",
+    "fi": "Porto",
+    "nb": "Porto"
+   },
+   "center": {
+    "lat": 41.146,
+    "lon": -8.61
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.0014,
+     "lon": -8.789
+    },
+    "northEast": {
+     "lat": 41.472,
+     "lon": -7.8756
+    }
+   },
+   "feeds": [
+    "pt-porto",
+    "pt-trains"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pt-norte",
+   "names": {
+    "en": "North",
+    "ru": "Север",
+    "et": "Norte",
+    "sv": "Norte",
+    "fi": "Norte",
+    "nb": "Norte"
+   },
+   "center": {
+    "lat": 41.549,
+    "lon": -8.434
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.025,
+     "lon": -8.8806
+    },
+    "northEast": {
+     "lat": 42.1539,
+     "lon": -6.1892
+    }
+   },
+   "feeds": [
+    "pt-norte",
+    "pt-trains"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pt-centro",
+   "names": {
+    "en": "Centre",
+    "ru": "Центр",
+    "et": "Centro",
+    "sv": "Centro",
+    "fi": "Centro",
+    "nb": "Centro"
+   },
+   "center": {
+    "lat": 40.225,
+    "lon": -8.441
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 38.7321,
+     "lon": -9.4091
+    },
+    "northEast": {
+     "lat": 41.2144,
+     "lon": -6.781
+    }
+   },
+   "feeds": [
+    "pt-centro",
+    "pt-trains"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pt-alentejo",
+   "names": {
+    "en": "Alentejo",
+    "ru": "Алентежу",
+    "et": "Alentejo",
+    "sv": "Alentejo",
+    "fi": "Alentejo",
+    "nb": "Alentejo"
+   },
+   "center": {
+    "lat": 38.56,
+    "lon": -7.907
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 37.3189,
+     "lon": -8.8195
+    },
+    "northEast": {
+     "lat": 39.6637,
+     "lon": -6.9315
+    }
+   },
+   "feeds": [
+    "pt-trains"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pt-algarve",
+   "names": {
+    "en": "Algarve",
+    "ru": "Алгарве",
+    "et": "Algarve",
+    "sv": "Algarve",
+    "fi": "Algarve",
+    "nb": "Algarve"
+   },
+   "center": {
+    "lat": 37.02,
+    "lon": -7.941
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 36.9618,
+     "lon": -8.997
+    },
+    "northEast": {
+     "lat": 37.5291,
+     "lon": -7.3933
+    }
+   },
+   "feeds": [
+    "pt-algarve",
+    "pt-trains"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pt-madeira",
+   "names": {
+    "en": "Madeira",
+    "ru": "Мадейра",
+    "et": "Madeira",
+    "sv": "Madeira",
+    "fi": "Madeira",
+    "nb": "Madeira"
+   },
+   "center": {
+    "lat": 32.647,
+    "lon": -16.91
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 30.1375,
+     "lon": -17.2657
+    },
+    "northEast": {
+     "lat": 33.1073,
+     "lon": -15.8551
+    }
+   },
+   "feeds": [
+    "pt-madeira"
+   ],
+   "country": "PT",
+   "timezone": "Europe/Lisbon"
+  },
+  {
+   "id": "pl-dolnoslaskie",
+   "names": {
+    "en": "Lower Silesia",
+    "ru": "Нижняя Силезия",
+    "et": "Dolnośląskie",
+    "sv": "Dolnośląskie",
+    "fi": "Dolnośląskie",
+    "nb": "Dolnośląskie"
+   },
+   "center": {
+    "lat": 51.098,
+    "lon": 17.038
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.0964,
+     "lon": 14.8174
+    },
+    "northEast": {
+     "lat": 51.8047,
+     "lon": 17.7953
+    }
+   },
+   "feeds": [
+    "pl-dolnoslaskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-kujawsko-pomorskie",
+   "names": {
+    "en": "Kuyavia-Pomerania",
+    "ru": "Куявия и Поморье",
+    "et": "Kujawsko-Pomorskie",
+    "sv": "Kujawsko-Pomorskie",
+    "fi": "Kujawsko-Pomorskie",
+    "nb": "Kujawsko-Pomorskie"
+   },
+   "center": {
+    "lat": 53.135,
+    "lon": 17.992
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.3306,
+     "lon": 17.2473
+    },
+    "northEast": {
+     "lat": 53.7811,
+     "lon": 19.7616
+    }
+   },
+   "feeds": [
+    "pl-kujawsko-pomorskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-lubelskie",
+   "names": {
+    "en": "Lublin",
+    "ru": "Люблинское",
+    "et": "Lubelskie",
+    "sv": "Lubelskie",
+    "fi": "Lubelskie",
+    "nb": "Lubelskie"
+   },
+   "center": {
+    "lat": 51.231,
+    "lon": 22.569
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.2518,
+     "lon": 21.6155
+    },
+    "northEast": {
+     "lat": 52.2878,
+     "lon": 24.1457
+    }
+   },
+   "feeds": [
+    "pl-lubelskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-lubuskie",
+   "names": {
+    "en": "Lubusz",
+    "ru": "Любушское",
+    "et": "Lubuskie",
+    "sv": "Lubuskie",
+    "fi": "Lubuskie",
+    "nb": "Lubuskie"
+   },
+   "center": {
+    "lat": 51.947,
+    "lon": 15.512
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.3634,
+     "lon": 14.5346
+    },
+    "northEast": {
+     "lat": 53.1239,
+     "lon": 16.4168
+    }
+   },
+   "feeds": [
+    "pl-lubuskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-lodzkie",
+   "names": {
+    "en": "Łódź",
+    "ru": "Лодзинское",
+    "et": "Łódzkie",
+    "sv": "Łódzkie",
+    "fi": "Łódzkie",
+    "nb": "Łódzkie"
+   },
+   "center": {
+    "lat": 51.77,
+    "lon": 19.47
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.8433,
+     "lon": 18.0749
+    },
+    "northEast": {
+     "lat": 52.393,
+     "lon": 20.6593
+    }
+   },
+   "feeds": [
+    "pl-lodzkie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-malopolskie",
+   "names": {
+    "en": "Lesser Poland",
+    "ru": "Малая Польша",
+    "et": "Małopolskie",
+    "sv": "Małopolskie",
+    "fi": "Małopolskie",
+    "nb": "Małopolskie"
+   },
+   "center": {
+    "lat": 50.068,
+    "lon": 19.948
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.1795,
+     "lon": 19.0831
+    },
+    "northEast": {
+     "lat": 50.5205,
+     "lon": 21.4217
+    }
+   },
+   "feeds": [
+    "pl-malopolskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-mazowieckie",
+   "names": {
+    "en": "Masovia",
+    "ru": "Мазовия",
+    "et": "Mazowieckie",
+    "sv": "Mazowieckie",
+    "fi": "Mazowieckie",
+    "nb": "Mazowieckie"
+   },
+   "center": {
+    "lat": 52.229,
+    "lon": 21.003
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.0131,
+     "lon": 19.2592
+    },
+    "northEast": {
+     "lat": 53.4809,
+     "lon": 23.1284
+    }
+   },
+   "feeds": [
+    "pl-mazowieckie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-opolskie",
+   "names": {
+    "en": "Opole",
+    "ru": "Опольское",
+    "et": "Opolskie",
+    "sv": "Opolskie",
+    "fi": "Opolskie",
+    "nb": "Opolskie"
+   },
+   "center": {
+    "lat": 50.662,
+    "lon": 17.928
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.9725,
+     "lon": 16.9079
+    },
+    "northEast": {
+     "lat": 51.1946,
+     "lon": 18.6955
+    }
+   },
+   "feeds": [
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-podkarpackie",
+   "names": {
+    "en": "Subcarpathia",
+    "ru": "Подкарпатье",
+    "et": "Podkarpackie",
+    "sv": "Podkarpackie",
+    "fi": "Podkarpackie",
+    "nb": "Podkarpackie"
+   },
+   "center": {
+    "lat": 50.043,
+    "lon": 22.006
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.0024,
+     "lon": 21.14
+    },
+    "northEast": {
+     "lat": 50.8205,
+     "lon": 23.5479
+    }
+   },
+   "feeds": [
+    "pl-podkarpackie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-podlaskie",
+   "names": {
+    "en": "Podlaskie",
+    "ru": "Подляшье",
+    "et": "Podlaskie",
+    "sv": "Podlaskie",
+    "fi": "Podlaskie",
+    "nb": "Podlaskie"
+   },
+   "center": {
+    "lat": 53.134,
+    "lon": 23.135
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.28,
+     "lon": 21.5928
+    },
+    "northEast": {
+     "lat": 54.4104,
+     "lon": 23.9463
+    }
+   },
+   "feeds": [
+    "pl-podlaskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-pomorskie",
+   "names": {
+    "en": "Pomerania",
+    "ru": "Поморье",
+    "et": "Pomorskie",
+    "sv": "Pomorskie",
+    "fi": "Pomorskie",
+    "nb": "Pomorskie"
+   },
+   "center": {
+    "lat": 54.356,
+    "lon": 18.644
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.491,
+     "lon": 16.6997
+    },
+    "northEast": {
+     "lat": 54.8346,
+     "lon": 19.6486
+    }
+   },
+   "feeds": [
+    "pl-pomorskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-slaskie",
+   "names": {
+    "en": "Silesia",
+    "ru": "Силезия",
+    "et": "Śląskie",
+    "sv": "Śląskie",
+    "fi": "Śląskie",
+    "nb": "Śląskie"
+   },
+   "center": {
+    "lat": 50.258,
+    "lon": 19.017
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.3948,
+     "lon": 18.035
+    },
+    "northEast": {
+     "lat": 51.0994,
+     "lon": 19.973
+    }
+   },
+   "feeds": [
+    "pl-slaskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-swietokrzyskie",
+   "names": {
+    "en": "Świętokrzyskie",
+    "ru": "Свентокшиское",
+    "et": "Świętokrzyskie",
+    "sv": "Świętokrzyskie",
+    "fi": "Świętokrzyskie",
+    "nb": "Świętokrzyskie"
+   },
+   "center": {
+    "lat": 50.875,
+    "lon": 20.618
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.1855,
+     "lon": 19.7043
+    },
+    "northEast": {
+     "lat": 51.3424,
+     "lon": 21.8688
+    }
+   },
+   "feeds": [
+    "pl-swietokrzyskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-warminsko-mazurskie",
+   "names": {
+    "en": "Warmia-Masuria",
+    "ru": "Вармия и Мазуры",
+    "et": "Warmińsko-Mazurskie",
+    "sv": "Warmińsko-Mazurskie",
+    "fi": "Warmińsko-Mazurskie",
+    "nb": "Warmińsko-Mazurskie"
+   },
+   "center": {
+    "lat": 53.786,
+    "lon": 20.498
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.1391,
+     "lon": 19.1276
+    },
+    "northEast": {
+     "lat": 54.4424,
+     "lon": 22.8058
+    }
+   },
+   "feeds": [
+    "pl-warminsko-mazurskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-wielkopolskie",
+   "names": {
+    "en": "Greater Poland",
+    "ru": "Великая Польша",
+    "et": "Wielkopolskie",
+    "sv": "Wielkopolskie",
+    "fi": "Wielkopolskie",
+    "nb": "Wielkopolskie"
+   },
+   "center": {
+    "lat": 52.402,
+    "lon": 16.912
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.1038,
+     "lon": 15.7763
+    },
+    "northEast": {
+     "lat": 53.6559,
+     "lon": 19.105
+    }
+   },
+   "feeds": [
+    "pl-wielkopolskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "pl-zachodniopomorskie",
+   "names": {
+    "en": "West Pomerania",
+    "ru": "Западное Поморье",
+    "et": "Zachodniopomorskie",
+    "sv": "Zachodniopomorskie",
+    "fi": "Zachodniopomorskie",
+    "nb": "Zachodniopomorskie"
+   },
+   "center": {
+    "lat": 53.418,
+    "lon": 14.549
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.6247,
+     "lon": 14.123
+    },
+    "northEast": {
+     "lat": 54.57,
+     "lon": 16.9821
+    }
+   },
+   "feeds": [
+    "pl-zachodniopomorskie",
+    "pl-trains"
+   ],
+   "country": "PL",
+   "timezone": "Europe/Warsaw"
+  },
+  {
+   "id": "lt-utena",
+   "names": {
+    "en": "Utena county",
+    "ru": "Утена",
+    "et": "Utenos apskritis",
+    "sv": "Utenos apskritis",
+    "fi": "Utenos apskritis",
+    "nb": "Utenos apskritis"
+   },
+   "center": {
+    "lat": 55.499,
+    "lon": 25.596
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.0316,
+     "lon": 24.6528
+    },
+    "northEast": {
+     "lat": 55.9445,
+     "lon": 26.8355
+    }
+   },
+   "feeds": [
+    "lt-utena",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-marijampole",
+   "names": {
+    "en": "Marijampolė county",
+    "ru": "Мариямполе",
+    "et": "Marijampolės apskritis",
+    "sv": "Marijampolės apskritis",
+    "fi": "Marijampolės apskritis",
+    "nb": "Marijampolės apskritis"
+   },
+   "center": {
+    "lat": 54.557,
+    "lon": 23.365
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.2533,
+     "lon": 22.5892
+    },
+    "northEast": {
+     "lat": 55.1051,
+     "lon": 23.7937
+    }
+   },
+   "feeds": [
+    "lt-marijampole",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-vilnius",
+   "names": {
+    "en": "Vilnius county",
+    "ru": "Вильнюс и уезд",
+    "et": "Vilniaus apskritis",
+    "sv": "Vilniaus apskritis",
+    "fi": "Vilniaus apskritis",
+    "nb": "Vilniaus apskritis"
+   },
+   "center": {
+    "lat": 54.67,
+    "lon": 25.285
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.1277,
+     "lon": 24.385
+    },
+    "northEast": {
+     "lat": 55.5177,
+     "lon": 26.7589
+    }
+   },
+   "feeds": [
+    "lt-vilnius",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-panevezys",
+   "names": {
+    "en": "Panevėžys county",
+    "ru": "Паневежис",
+    "et": "Panevėžio apskritis",
+    "sv": "Panevėžio apskritis",
+    "fi": "Panevėžio apskritis",
+    "nb": "Panevėžio apskritis"
+   },
+   "center": {
+    "lat": 55.745,
+    "lon": 24.355
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.3872,
+     "lon": 23.8796
+    },
+    "northEast": {
+     "lat": 56.4503,
+     "lon": 26.046
+    }
+   },
+   "feeds": [
+    "lt-panevezys",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-kaunas",
+   "names": {
+    "en": "Kaunas county",
+    "ru": "Каунас и уезд",
+    "et": "Kauno apskritis",
+    "sv": "Kauno apskritis",
+    "fi": "Kauno apskritis",
+    "nb": "Kauno apskritis"
+   },
+   "center": {
+    "lat": 54.886,
+    "lon": 23.932
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.4554,
+     "lon": 22.67
+    },
+    "northEast": {
+     "lat": 55.5767,
+     "lon": 24.8115
+    }
+   },
+   "feeds": [
+    "lt-kaunas",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-alytus",
+   "names": {
+    "en": "Alytus county",
+    "ru": "Алитус",
+    "et": "Alytaus apskritis",
+    "sv": "Alytaus apskritis",
+    "fi": "Alytaus apskritis",
+    "nb": "Alytaus apskritis"
+   },
+   "center": {
+    "lat": 54.413,
+    "lon": 24.011
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.8968,
+     "lon": 23.3118
+    },
+    "northEast": {
+     "lat": 54.5628,
+     "lon": 25.0256
+    }
+   },
+   "feeds": [
+    "lt-alytus",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-klaipeda",
+   "names": {
+    "en": "Klaipėda county",
+    "ru": "Клайпеда",
+    "et": "Klaipėdos apskritis",
+    "sv": "Klaipėdos apskritis",
+    "fi": "Klaipėdos apskritis",
+    "nb": "Klaipėdos apskritis"
+   },
+   "center": {
+    "lat": 55.721,
+    "lon": 21.136
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.1806,
+     "lon": 20.9537
+    },
+    "northEast": {
+     "lat": 56.3853,
+     "lon": 22.0248
+    }
+   },
+   "feeds": [
+    "lt-klaipeda",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-telsiai",
+   "names": {
+    "en": "Telšiai county",
+    "ru": "Тельшяй",
+    "et": "Telšių apskritis",
+    "sv": "Telšių apskritis",
+    "fi": "Telšių apskritis",
+    "nb": "Telšių apskritis"
+   },
+   "center": {
+    "lat": 56.313,
+    "lon": 22.34
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.5969,
+     "lon": 21.5119
+    },
+    "northEast": {
+     "lat": 56.4324,
+     "lon": 22.7377
+    }
+   },
+   "feeds": [
+    "lt-telsiai",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-siauliai",
+   "names": {
+    "en": "Šiauliai county",
+    "ru": "Шяуляй",
+    "et": "Šiaulių apskritis",
+    "sv": "Šiaulių apskritis",
+    "fi": "Šiaulių apskritis",
+    "nb": "Šiaulių apskritis"
+   },
+   "center": {
+    "lat": 55.923,
+    "lon": 23.314
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.4644,
+     "lon": 22.4663
+    },
+    "northEast": {
+     "lat": 56.4145,
+     "lon": 24.1823
+    }
+   },
+   "feeds": [
+    "lt-siauliai",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "lt-taurage",
+   "names": {
+    "en": "Tauragė county",
+    "ru": "Таураге",
+    "et": "Tauragės apskritis",
+    "sv": "Tauragės apskritis",
+    "fi": "Tauragės apskritis",
+    "nb": "Tauragės apskritis"
+   },
+   "center": {
+    "lat": 55.256,
+    "lon": 22.292
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 55.0241,
+     "lon": 21.65
+    },
+    "northEast": {
+     "lat": 55.6888,
+     "lon": 23.5044
+    }
+   },
+   "feeds": [
+    "lt-taurage",
+    "lt-trains",
+    "lt-intercity"
+   ],
+   "country": "LT",
+   "timezone": "Europe/Vilnius"
+  },
+  {
+   "id": "is-capital",
+   "names": {
+    "en": "Capital Region",
+    "ru": "Рейкьявик",
+    "et": "Höfuðborgarsvæðið",
+    "sv": "Höfuðborgarsvæðið",
+    "fi": "Höfuðborgarsvæðið",
+    "nb": "Höfuðborgarsvæðið"
+   },
+   "center": {
+    "lat": 64.147,
+    "lon": -21.936
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 63.9774,
+     "lon": -22.1255
+    },
+    "northEast": {
+     "lat": 64.3842,
+     "lon": -21.1827
+    }
+   },
+   "feeds": [
+    "is-capital",
+    "is-intercity"
+   ],
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik"
+  },
+  {
+   "id": "is-west",
+   "names": {
+    "en": "West and Westfjords",
+    "ru": "Запад",
+    "et": "Vesturland og Vestfirðir",
+    "sv": "Vesturland og Vestfirðir",
+    "fi": "Vesturland og Vestfirðir",
+    "nb": "Vesturland og Vestfirðir"
+   },
+   "center": {
+    "lat": 64.32,
+    "lon": -22.07
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 64.2985,
+     "lon": -24.5317
+    },
+    "northEast": {
+     "lat": 66.4693,
+     "lon": -19.8794
+    }
+   },
+   "feeds": [
+    "is-west",
+    "is-intercity"
+   ],
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik"
+  },
+  {
+   "id": "is-north",
+   "names": {
+    "en": "North Iceland",
+    "ru": "Север",
+    "et": "Norðurland",
+    "sv": "Norðurland",
+    "fi": "Norðurland",
+    "nb": "Norðurland"
+   },
+   "center": {
+    "lat": 65.684,
+    "lon": -18.088
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 64.6309,
+     "lon": -21.1144
+    },
+    "northEast": {
+     "lat": 66.5664,
+     "lon": -14.5305
+    }
+   },
+   "feeds": [
+    "is-north",
+    "is-intercity"
+   ],
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik"
+  },
+  {
+   "id": "is-east",
+   "names": {
+    "en": "East Iceland",
+    "ru": "Восток",
+    "et": "Austurland",
+    "sv": "Austurland",
+    "fi": "Austurland",
+    "nb": "Austurland"
+   },
+   "center": {
+    "lat": 65.259,
+    "lon": -14.407
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 63.771,
+     "lon": -17.3598
+    },
+    "northEast": {
+     "lat": 65.9543,
+     "lon": -13.4951
+    }
+   },
+   "feeds": [
+    "is-east",
+    "is-intercity"
+   ],
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik"
+  },
+  {
+   "id": "is-south",
+   "names": {
+    "en": "South Iceland",
+    "ru": "Юг",
+    "et": "Suðurland og Suðurnes",
+    "sv": "Suðurland og Suðurnes",
+    "fi": "Suðurland og Suðurnes",
+    "nb": "Suðurland og Suðurnes"
+   },
+   "center": {
+    "lat": 63.994,
+    "lon": -22.552
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 63.2962,
+     "lon": -22.7536
+    },
+    "northEast": {
+     "lat": 64.8622,
+     "lon": -17.303
+    }
+   },
+   "feeds": [
+    "is-south",
+    "is-intercity"
+   ],
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik"
+  },
+  {
+   "id": "be-brussels",
+   "names": {
+    "en": "Brussels",
+    "ru": "Брюссель",
+    "et": "Brussel – Bruxelles",
+    "sv": "Brussel – Bruxelles",
+    "fi": "Brussel – Bruxelles",
+    "nb": "Brussel – Bruxelles"
+   },
+   "center": {
+    "lat": 50.846,
+    "lon": 4.357
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.7637,
+     "lon": 4.2447
+    },
+    "northEast": {
+     "lat": 50.9132,
+     "lon": 4.4823
+    }
+   },
+   "feeds": [
+    "be-brussels",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-antwerpen",
+   "names": {
+    "en": "Antwerp",
+    "ru": "Антверпен",
+    "et": "Antwerpen",
+    "sv": "Antwerpen",
+    "fi": "Antwerpen",
+    "nb": "Antwerpen"
+   },
+   "center": {
+    "lat": 51.217,
+    "lon": 4.421
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.9902,
+     "lon": 4.1733
+    },
+    "northEast": {
+     "lat": 51.5046,
+     "lon": 5.261
+    }
+   },
+   "feeds": [
+    "be-antwerpen",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-limburg",
+   "names": {
+    "en": "Limburg",
+    "ru": "Лимбург",
+    "et": "Limburg",
+    "sv": "Limburg",
+    "fi": "Limburg",
+    "nb": "Limburg"
+   },
+   "center": {
+    "lat": 50.931,
+    "lon": 5.328
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.6955,
+     "lon": 4.9803
+    },
+    "northEast": {
+     "lat": 51.3002,
+     "lon": 5.9111
+    }
+   },
+   "feeds": [
+    "be-limburg",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-oost-vlaanderen",
+   "names": {
+    "en": "East Flanders",
+    "ru": "Восточная Фландрия",
+    "et": "Oost-Vlaanderen",
+    "sv": "Oost-Vlaanderen",
+    "fi": "Oost-Vlaanderen",
+    "nb": "Oost-Vlaanderen"
+   },
+   "center": {
+    "lat": 51.036,
+    "lon": 3.711
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.721,
+     "lon": 3.3313
+    },
+    "northEast": {
+     "lat": 51.353,
+     "lon": 4.3302
+    }
+   },
+   "feeds": [
+    "be-oost-vlaanderen",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-vlaams-brabant",
+   "names": {
+    "en": "Flemish Brabant",
+    "ru": "Фламандский Брабант",
+    "et": "Vlaams-Brabant",
+    "sv": "Vlaams-Brabant",
+    "fi": "Vlaams-Brabant",
+    "nb": "Vlaams-Brabant"
+   },
+   "center": {
+    "lat": 50.882,
+    "lon": 4.716
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.6877,
+     "lon": 3.8893
+    },
+    "northEast": {
+     "lat": 51.0496,
+     "lon": 5.1879
+    }
+   },
+   "feeds": [
+    "be-vlaams-brabant",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-west-vlaanderen",
+   "names": {
+    "en": "West Flanders",
+    "ru": "Западная Фландрия",
+    "et": "West-Vlaanderen",
+    "sv": "West-Vlaanderen",
+    "fi": "West-Vlaanderen",
+    "nb": "West-Vlaanderen"
+   },
+   "center": {
+    "lat": 51.197,
+    "lon": 3.217
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.7083,
+     "lon": 2.5454
+    },
+    "northEast": {
+     "lat": 51.3681,
+     "lon": 3.5237
+    }
+   },
+   "feeds": [
+    "be-west-vlaanderen",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-brabant-wallon",
+   "names": {
+    "en": "Walloon Brabant",
+    "ru": "Валлонский Брабант",
+    "et": "Brabant wallon",
+    "sv": "Brabant wallon",
+    "fi": "Brabant wallon",
+    "nb": "Brabant wallon"
+   },
+   "center": {
+    "lat": 50.666,
+    "lon": 4.555
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.5254,
+     "lon": 4.0912
+    },
+    "northEast": {
+     "lat": 50.8073,
+     "lon": 5.0197
+    }
+   },
+   "feeds": [
+    "be-brabant-wallon",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-hainaut",
+   "names": {
+    "en": "Hainaut",
+    "ru": "Эно",
+    "et": "Hainaut",
+    "sv": "Hainaut",
+    "fi": "Hainaut",
+    "nb": "Hainaut"
+   },
+   "center": {
+    "lat": 50.405,
+    "lon": 4.439
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.9418,
+     "lon": 2.8422
+    },
+    "northEast": {
+     "lat": 50.8108,
+     "lon": 4.6171
+    }
+   },
+   "feeds": [
+    "be-hainaut",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-liege",
+   "names": {
+    "en": "Liège",
+    "ru": "Льеж",
+    "et": "Liège",
+    "sv": "Liège",
+    "fi": "Liège",
+    "nb": "Liège"
+   },
+   "center": {
+    "lat": 50.625,
+    "lon": 5.567
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.1299,
+     "lon": 4.9795
+    },
+    "northEast": {
+     "lat": 50.812,
+     "lon": 6.408
+    }
+   },
+   "feeds": [
+    "be-liege",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-luxembourg",
+   "names": {
+    "en": "Luxembourg (province)",
+    "ru": "Люксембург (провинция)",
+    "et": "Luxembourg (province)",
+    "sv": "Luxembourg (province)",
+    "fi": "Luxembourg (province)",
+    "nb": "Luxembourg (province)"
+   },
+   "center": {
+    "lat": 49.681,
+    "lon": 5.81
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.497,
+     "lon": 4.9688
+    },
+    "northEast": {
+     "lat": 50.4305,
+     "lon": 6.0345
+    }
+   },
+   "feeds": [
+    "be-luxembourg",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "be-namur",
+   "names": {
+    "en": "Namur",
+    "ru": "Намюр",
+    "et": "Namur",
+    "sv": "Namur",
+    "fi": "Namur",
+    "nb": "Namur"
+   },
+   "center": {
+    "lat": 50.469,
+    "lon": 4.862
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.7855,
+     "lon": 4.2859
+    },
+    "northEast": {
+     "lat": 50.6481,
+     "lon": 5.4026
+    }
+   },
+   "feeds": [
+    "be-namur",
+    "be-trains",
+    "be-intercity"
+   ],
+   "country": "BE",
+   "timezone": "Europe/Brussels"
+  },
+  {
+   "id": "it-piemonte",
+   "names": {
+    "en": "Piedmont",
+    "ru": "Пьемонт",
+    "et": "Piemonte",
+    "sv": "Piemonte",
+    "fi": "Piemonte",
+    "nb": "Piemonte"
+   },
+   "center": {
+    "lat": 45.061,
+    "lon": 7.677
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 44.0603,
+     "lon": 6.6266
+    },
+    "northEast": {
+     "lat": 46.4644,
+     "lon": 9.2135
+    }
+   },
+   "feeds": [
+    "it-piemonte",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-aosta",
+   "names": {
+    "en": "Aosta Valley",
+    "ru": "Валле-д’Аоста",
+    "et": "Valle d'Aosta",
+    "sv": "Valle d'Aosta",
+    "fi": "Valle d'Aosta",
+    "nb": "Valle d'Aosta"
+   },
+   "center": {
+    "lat": 45.735,
+    "lon": 7.324
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 45.467,
+     "lon": 6.8013
+    },
+    "northEast": {
+     "lat": 45.9878,
+     "lon": 7.939
+    }
+   },
+   "feeds": [
+    "it-aosta",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-lombardia",
+   "names": {
+    "en": "Lombardy",
+    "ru": "Ломбардия",
+    "et": "Lombardia",
+    "sv": "Lombardia",
+    "fi": "Lombardia",
+    "nb": "Lombardia"
+   },
+   "center": {
+    "lat": 45.486,
+    "lon": 9.205
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 44.6797,
+     "lon": 8.4978
+    },
+    "northEast": {
+     "lat": 46.6351,
+     "lon": 11.4267
+    }
+   },
+   "feeds": [
+    "it-lombardia",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-trentino",
+   "names": {
+    "en": "Trentino-South Tyrol",
+    "ru": "Трентино – Южный Тироль",
+    "et": "Trentino-Alto Adige",
+    "sv": "Trentino-Alto Adige",
+    "fi": "Trentino-Alto Adige",
+    "nb": "Trentino-Alto Adige"
+   },
+   "center": {
+    "lat": 46.072,
+    "lon": 11.119
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 45.6735,
+     "lon": 10.3818
+    },
+    "northEast": {
+     "lat": 47.0918,
+     "lon": 12.4776
+    }
+   },
+   "feeds": [
+    "it-trentino",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-veneto",
+   "names": {
+    "en": "Veneto",
+    "ru": "Венето",
+    "et": "Veneto",
+    "sv": "Veneto",
+    "fi": "Veneto",
+    "nb": "Veneto"
+   },
+   "center": {
+    "lat": 45.442,
+    "lon": 12.321
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 44.7907,
+     "lon": 10.6236
+    },
+    "northEast": {
+     "lat": 46.6805,
+     "lon": 13.101
+    }
+   },
+   "feeds": [
+    "it-veneto",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-friuli",
+   "names": {
+    "en": "Friuli-Venezia Giulia",
+    "ru": "Фриули – Венеция-Джулия",
+    "et": "Friuli Venezia Giulia",
+    "sv": "Friuli Venezia Giulia",
+    "fi": "Friuli Venezia Giulia",
+    "nb": "Friuli Venezia Giulia"
+   },
+   "center": {
+    "lat": 45.657,
+    "lon": 13.772
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 45.5825,
+     "lon": 12.3212
+    },
+    "northEast": {
+     "lat": 46.6472,
+     "lon": 13.9189
+    }
+   },
+   "feeds": [
+    "it-friuli",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-liguria",
+   "names": {
+    "en": "Liguria",
+    "ru": "Лигурия",
+    "et": "Liguria",
+    "sv": "Liguria",
+    "fi": "Liguria",
+    "nb": "Liguria"
+   },
+   "center": {
+    "lat": 44.418,
+    "lon": 8.921
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 43.7757,
+     "lon": 7.4952
+    },
+    "northEast": {
+     "lat": 44.676,
+     "lon": 10.0709
+    }
+   },
+   "feeds": [
+    "it-liguria",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-emilia",
+   "names": {
+    "en": "Emilia-Romagna",
+    "ru": "Эмилия-Романья",
+    "et": "Emilia-Romagna",
+    "sv": "Emilia-Romagna",
+    "fi": "Emilia-Romagna",
+    "nb": "Emilia-Romagna"
+   },
+   "center": {
+    "lat": 44.506,
+    "lon": 11.342
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 43.7319,
+     "lon": 9.1979
+    },
+    "northEast": {
+     "lat": 45.1391,
+     "lon": 12.7556
+    }
+   },
+   "feeds": [
+    "it-emilia",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-toscana",
+   "names": {
+    "en": "Tuscany",
+    "ru": "Тоскана",
+    "et": "Toscana",
+    "sv": "Toscana",
+    "fi": "Toscana",
+    "nb": "Toscana"
+   },
+   "center": {
+    "lat": 43.777,
+    "lon": 11.247
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.2377,
+     "lon": 9.6867
+    },
+    "northEast": {
+     "lat": 44.4727,
+     "lon": 12.3713
+    }
+   },
+   "feeds": [
+    "it-toscana",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-umbria",
+   "names": {
+    "en": "Umbria",
+    "ru": "Умбрия",
+    "et": "Umbria",
+    "sv": "Umbria",
+    "fi": "Umbria",
+    "nb": "Umbria"
+   },
+   "center": {
+    "lat": 43.104,
+    "lon": 12.376
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.3641,
+     "lon": 11.8919
+    },
+    "northEast": {
+     "lat": 43.6173,
+     "lon": 13.2642
+    }
+   },
+   "feeds": [
+    "it-umbria",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-marche",
+   "names": {
+    "en": "Marche",
+    "ru": "Марке",
+    "et": "Marche",
+    "sv": "Marche",
+    "fi": "Marche",
+    "nb": "Marche"
+   },
+   "center": {
+    "lat": 43.607,
+    "lon": 13.498
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.6872,
+     "lon": 12.1859
+    },
+    "northEast": {
+     "lat": 43.9685,
+     "lon": 13.9167
+    }
+   },
+   "feeds": [
+    "it-marche",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-lazio",
+   "names": {
+    "en": "Lazio",
+    "ru": "Лацио",
+    "et": "Lazio",
+    "sv": "Lazio",
+    "fi": "Lazio",
+    "nb": "Lazio"
+   },
+   "center": {
+    "lat": 41.901,
+    "lon": 12.502
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 40.7849,
+     "lon": 11.4498
+    },
+    "northEast": {
+     "lat": 42.8387,
+     "lon": 14.0275
+    }
+   },
+   "feeds": [
+    "it-lazio",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-abruzzo",
+   "names": {
+    "en": "Abruzzo",
+    "ru": "Абруццо",
+    "et": "Abruzzo",
+    "sv": "Abruzzo",
+    "fi": "Abruzzo",
+    "nb": "Abruzzo"
+   },
+   "center": {
+    "lat": 42.467,
+    "lon": 14.205
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.6821,
+     "lon": 13.0185
+    },
+    "northEast": {
+     "lat": 42.8947,
+     "lon": 14.7822
+    }
+   },
+   "feeds": [
+    "it-abruzzo",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-molise",
+   "names": {
+    "en": "Molise",
+    "ru": "Молизе",
+    "et": "Molise",
+    "sv": "Molise",
+    "fi": "Molise",
+    "nb": "Molise"
+   },
+   "center": {
+    "lat": 41.558,
+    "lon": 14.667
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.364,
+     "lon": 13.941
+    },
+    "northEast": {
+     "lat": 42.0698,
+     "lon": 15.1615
+    }
+   },
+   "feeds": [
+    "it-molise",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-campania",
+   "names": {
+    "en": "Campania",
+    "ru": "Кампания",
+    "et": "Campania",
+    "sv": "Campania",
+    "fi": "Campania",
+    "nb": "Campania"
+   },
+   "center": {
+    "lat": 40.852,
+    "lon": 14.273
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 39.9906,
+     "lon": 13.7621
+    },
+    "northEast": {
+     "lat": 41.5074,
+     "lon": 15.8064
+    }
+   },
+   "feeds": [
+    "it-campania",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-puglia",
+   "names": {
+    "en": "Apulia",
+    "ru": "Апулия",
+    "et": "Puglia",
+    "sv": "Puglia",
+    "fi": "Puglia",
+    "nb": "Puglia"
+   },
+   "center": {
+    "lat": 41.118,
+    "lon": 16.869
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 39.7896,
+     "lon": 14.9341
+    },
+    "northEast": {
+     "lat": 42.1258,
+     "lon": 18.5202
+    }
+   },
+   "feeds": [
+    "it-puglia",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-basilicata",
+   "names": {
+    "en": "Basilicata",
+    "ru": "Базиликата",
+    "et": "Basilicata",
+    "sv": "Basilicata",
+    "fi": "Basilicata",
+    "nb": "Basilicata"
+   },
+   "center": {
+    "lat": 40.63,
+    "lon": 15.807
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 39.8948,
+     "lon": 15.335
+    },
+    "northEast": {
+     "lat": 41.1399,
+     "lon": 16.8665
+    }
+   },
+   "feeds": [
+    "it-basilicata",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-calabria",
+   "names": {
+    "en": "Calabria",
+    "ru": "Калабрия",
+    "et": "Calabria",
+    "sv": "Calabria",
+    "fi": "Calabria",
+    "nb": "Calabria"
+   },
+   "center": {
+    "lat": 38.103,
+    "lon": 15.636
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 37.9158,
+     "lon": 15.6297
+    },
+    "northEast": {
+     "lat": 40.1439,
+     "lon": 17.2051
+    }
+   },
+   "feeds": [
+    "it-calabria",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-sicilia",
+   "names": {
+    "en": "Sicily",
+    "ru": "Сицилия",
+    "et": "Sicilia",
+    "sv": "Sicilia",
+    "fi": "Sicilia",
+    "nb": "Sicilia"
+   },
+   "center": {
+    "lat": 38.109,
+    "lon": 13.368
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 35.4929,
+     "lon": 11.9257
+    },
+    "northEast": {
+     "lat": 38.812,
+     "lon": 15.6516
+    }
+   },
+   "feeds": [
+    "it-sicilia",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "it-sardegna",
+   "names": {
+    "en": "Sardinia",
+    "ru": "Сардиния",
+    "et": "Sardegna",
+    "sv": "Sardegna",
+    "fi": "Sardegna",
+    "nb": "Sardegna"
+   },
+   "center": {
+    "lat": 39.216,
+    "lon": 9.108
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 38.8641,
+     "lon": 8.1307
+    },
+    "northEast": {
+     "lat": 41.3086,
+     "lon": 9.8284
+    }
+   },
+   "feeds": [
+    "it-sardegna",
+    "it-trains",
+    "it-intercity"
+   ],
+   "country": "IT",
+   "timezone": "Europe/Rome"
+  },
+  {
+   "id": "gb-northeast",
+   "names": {
+    "en": "North East",
+    "ru": "Северо-Восток Англии",
+    "et": "North East",
+    "sv": "North East",
+    "fi": "North East",
+    "nb": "North East"
+   },
+   "center": {
+    "lat": 54.968,
+    "lon": -1.623
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.4515,
+     "lon": -2.6898
+    },
+    "northEast": {
+     "lat": 55.8112,
+     "lon": -0.7919
+    }
+   },
+   "feeds": [
+    "gb-northeast",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-northwest",
+   "names": {
+    "en": "North West",
+    "ru": "Северо-Запад Англии",
+    "et": "North West",
+    "sv": "North West",
+    "fi": "North West",
+    "nb": "North West"
+   },
+   "center": {
+    "lat": 53.402,
+    "lon": -2.988
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.9472,
+     "lon": -3.6389
+    },
+    "northEast": {
+     "lat": 55.189,
+     "lon": -1.9096
+    }
+   },
+   "feeds": [
+    "gb-northwest",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-yorkshire",
+   "names": {
+    "en": "Yorkshire and the Humber",
+    "ru": "Йоркшир и Хамбер",
+    "et": "Yorkshire and the Humber",
+    "sv": "Yorkshire and the Humber",
+    "fi": "Yorkshire and the Humber",
+    "nb": "Yorkshire and the Humber"
+   },
+   "center": {
+    "lat": 53.38,
+    "lon": -1.464
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.3016,
+     "lon": -2.5647
+    },
+    "northEast": {
+     "lat": 54.5582,
+     "lon": 0.1479
+    }
+   },
+   "feeds": [
+    "gb-yorkshire",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-eastmidlands",
+   "names": {
+    "en": "East Midlands",
+    "ru": "Восточный Мидленд",
+    "et": "East Midlands",
+    "sv": "East Midlands",
+    "fi": "East Midlands",
+    "nb": "East Midlands"
+   },
+   "center": {
+    "lat": 52.638,
+    "lon": -1.131
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.9774,
+     "lon": -2.0338
+    },
+    "northEast": {
+     "lat": 53.6143,
+     "lon": 0.3556
+    }
+   },
+   "feeds": [
+    "gb-eastmidlands",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-westmidlands",
+   "names": {
+    "en": "West Midlands",
+    "ru": "Западный Мидленд",
+    "et": "West Midlands",
+    "sv": "West Midlands",
+    "fi": "West Midlands",
+    "nb": "West Midlands"
+   },
+   "center": {
+    "lat": 52.476,
+    "lon": -1.888
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.8261,
+     "lon": -3.2355
+    },
+    "northEast": {
+     "lat": 53.2262,
+     "lon": -1.175
+    }
+   },
+   "feeds": [
+    "gb-westmidlands",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-east",
+   "names": {
+    "en": "East of England",
+    "ru": "Восток Англии",
+    "et": "East of England",
+    "sv": "East of England",
+    "fi": "East of England",
+    "nb": "East of England"
+   },
+   "center": {
+    "lat": 52.629,
+    "lon": 1.295
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.4523,
+     "lon": -0.7452
+    },
+    "northEast": {
+     "lat": 52.9873,
+     "lon": 1.7636
+    }
+   },
+   "feeds": [
+    "gb-east",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-london",
+   "names": {
+    "en": "London",
+    "ru": "Лондон",
+    "et": "London",
+    "sv": "London",
+    "fi": "London",
+    "nb": "London"
+   },
+   "center": {
+    "lat": 51.508,
+    "lon": -0.129
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.2868,
+     "lon": -0.5097
+    },
+    "northEast": {
+     "lat": 51.6919,
+     "lon": 0.334
+    }
+   },
+   "feeds": [
+    "gb-london",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-southeast",
+   "names": {
+    "en": "South East",
+    "ru": "Юго-Восток Англии",
+    "et": "South East",
+    "sv": "South East",
+    "fi": "South East",
+    "nb": "South East"
+   },
+   "center": {
+    "lat": 51.754,
+    "lon": -1.262
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.5751,
+     "lon": -1.9568
+    },
+    "northEast": {
+     "lat": 52.195,
+     "lon": 1.446
+    }
+   },
+   "feeds": [
+    "gb-southeast",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-southwest",
+   "names": {
+    "en": "South West",
+    "ru": "Юго-Запад Англии",
+    "et": "South West",
+    "sv": "South West",
+    "fi": "South West",
+    "nb": "South West"
+   },
+   "center": {
+    "lat": 51.459,
+    "lon": -2.593
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.8823,
+     "lon": -6.3603
+    },
+    "northEast": {
+     "lat": 52.1126,
+     "lon": -1.4857
+    }
+   },
+   "feeds": [
+    "gb-southwest",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-wales",
+   "names": {
+    "en": "Wales",
+    "ru": "Уэльс",
+    "et": "Wales",
+    "sv": "Wales",
+    "fi": "Wales",
+    "nb": "Wales"
+   },
+   "center": {
+    "lat": 51.476,
+    "lon": -3.178
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.3813,
+     "lon": -5.3526
+    },
+    "northEast": {
+     "lat": 53.4298,
+     "lon": -2.6504
+    }
+   },
+   "feeds": [
+    "gb-wales",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "gb-scotland",
+   "names": {
+    "en": "Scotland",
+    "ru": "Шотландия",
+    "et": "Scotland",
+    "sv": "Scotland",
+    "fi": "Scotland",
+    "nb": "Scotland"
+   },
+   "center": {
+    "lat": 55.865,
+    "lon": -4.251
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 54.6332,
+     "lon": -8.6152
+    },
+    "northEast": {
+     "lat": 60.8457,
+     "lon": -0.7664
+    }
+   },
+   "feeds": [
+    "gb-scotland",
+    "gb-trains",
+    "gb-intercity"
+   ],
+   "country": "GB",
+   "timezone": "Europe/London"
+  },
+  {
+   "id": "es-an",
+   "names": {
+    "en": "Andalusia",
+    "ru": "Андалусия",
+    "et": "Andalucía",
+    "sv": "Andalucía",
+    "fi": "Andalucía",
+    "nb": "Andalucía"
+   },
+   "center": {
+    "lat": 37.392,
+    "lon": -5.975
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 35.2655,
+     "lon": -7.5229
+    },
+    "northEast": {
+     "lat": 38.7291,
+     "lon": -1.6301
+    }
+   },
+   "feeds": [
+    "es-an",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-ar",
+   "names": {
+    "en": "Aragon",
+    "ru": "Арагон",
+    "et": "Aragón",
+    "sv": "Aragón",
+    "fi": "Aragón",
+    "nb": "Aragón"
+   },
+   "center": {
+    "lat": 41.659,
+    "lon": -0.911
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 39.8474,
+     "lon": -2.1737
+    },
+    "northEast": {
+     "lat": 42.9245,
+     "lon": 0.7713
+    }
+   },
+   "feeds": [
+    "es-ar",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-as",
+   "names": {
+    "en": "Asturias",
+    "ru": "Астурия",
+    "et": "Asturias",
+    "sv": "Asturias",
+    "fi": "Asturias",
+    "nb": "Asturias"
+   },
+   "center": {
+    "lat": 43.538,
+    "lon": -5.676
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.8826,
+     "lon": -7.1825
+    },
+    "northEast": {
+     "lat": 43.6606,
+     "lon": -4.5113
+    }
+   },
+   "feeds": [
+    "es-as",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-cn",
+   "names": {
+    "en": "Canary Islands",
+    "ru": "Канарские острова",
+    "et": "Canarias",
+    "sv": "Canarias",
+    "fi": "Canarias",
+    "nb": "Canarias"
+   },
+   "center": {
+    "lat": 28.104,
+    "lon": -15.413
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 27.6377,
+     "lon": -18.1608
+    },
+    "northEast": {
+     "lat": 29.416,
+     "lon": -13.4192
+    }
+   },
+   "feeds": [
+    "es-cn"
+   ],
+   "country": "ES",
+   "timezone": "Atlantic/Canary"
+  },
+  {
+   "id": "es-cb",
+   "names": {
+    "en": "Cantabria",
+    "ru": "Кантабрия",
+    "et": "Cantabria",
+    "sv": "Cantabria",
+    "fi": "Cantabria",
+    "nb": "Cantabria"
+   },
+   "center": {
+    "lat": 43.458,
+    "lon": -3.811
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.7581,
+     "lon": -4.8517
+    },
+    "northEast": {
+     "lat": 43.5137,
+     "lon": -3.1496
+    }
+   },
+   "feeds": [
+    "es-cb",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-cl",
+   "names": {
+    "en": "Castile and León",
+    "ru": "Кастилия и Леон",
+    "et": "Castilla y León",
+    "sv": "Castilla y León",
+    "fi": "Castilla y León",
+    "nb": "Castilla y León"
+   },
+   "center": {
+    "lat": 41.642,
+    "lon": -4.727
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 40.0834,
+     "lon": -7.077
+    },
+    "northEast": {
+     "lat": 43.2382,
+     "lon": -1.7754
+    }
+   },
+   "feeds": [
+    "es-cl",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-cm",
+   "names": {
+    "en": "Castilla-La Mancha",
+    "ru": "Кастилия – Ла-Манча",
+    "et": "Castilla-La Mancha",
+    "sv": "Castilla-La Mancha",
+    "fi": "Castilla-La Mancha",
+    "nb": "Castilla-La Mancha"
+   },
+   "center": {
+    "lat": 38.999,
+    "lon": -1.848
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 38.0224,
+     "lon": -5.4061
+    },
+    "northEast": {
+     "lat": 41.3276,
+     "lon": -0.9158
+    }
+   },
+   "feeds": [
+    "es-cm",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-ct",
+   "names": {
+    "en": "Catalonia",
+    "ru": "Каталония",
+    "et": "Cataluña",
+    "sv": "Cataluña",
+    "fi": "Cataluña",
+    "nb": "Cataluña"
+   },
+   "center": {
+    "lat": 41.38,
+    "lon": 2.141
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 40.523,
+     "lon": 0.1592
+    },
+    "northEast": {
+     "lat": 42.8614,
+     "lon": 3.3223
+    }
+   },
+   "feeds": [
+    "es-ct",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-ex",
+   "names": {
+    "en": "Extremadura",
+    "ru": "Эстремадура",
+    "et": "Extremadura",
+    "sv": "Extremadura",
+    "fi": "Extremadura",
+    "nb": "Extremadura"
+   },
+   "center": {
+    "lat": 38.891,
+    "lon": -6.982
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 37.941,
+     "lon": -7.545
+    },
+    "northEast": {
+     "lat": 40.4866,
+     "lon": -4.6479
+    }
+   },
+   "feeds": [
+    "es-ex",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-ga",
+   "names": {
+    "en": "Galicia",
+    "ru": "Галисия",
+    "et": "Galicia",
+    "sv": "Galicia",
+    "fi": "Galicia",
+    "nb": "Galicia"
+   },
+   "center": {
+    "lat": 42.234,
+    "lon": -8.714
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.8072,
+     "lon": -9.301
+    },
+    "northEast": {
+     "lat": 43.7914,
+     "lon": -6.734
+    }
+   },
+   "feeds": [
+    "es-ga",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-ib",
+   "names": {
+    "en": "Balearic Islands",
+    "ru": "Балеарские острова",
+    "et": "Illes Balears",
+    "sv": "Illes Balears",
+    "fi": "Illes Balears",
+    "nb": "Illes Balears"
+   },
+   "center": {
+    "lat": 39.576,
+    "lon": 2.654
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 38.6404,
+     "lon": 1.2062
+    },
+    "northEast": {
+     "lat": 40.0895,
+     "lon": 4.3278
+    }
+   },
+   "feeds": [
+    "es-ib",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-ri",
+   "names": {
+    "en": "La Rioja",
+    "ru": "Риоха",
+    "et": "La Rioja",
+    "sv": "La Rioja",
+    "fi": "La Rioja",
+    "nb": "La Rioja"
+   },
+   "center": {
+    "lat": 42.457,
+    "lon": -2.442
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.9191,
+     "lon": -3.1343
+    },
+    "northEast": {
+     "lat": 42.6443,
+     "lon": -1.679
+    }
+   },
+   "feeds": [
+    "es-ri",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-md",
+   "names": {
+    "en": "Madrid",
+    "ru": "Мадрид",
+    "et": "Madrid",
+    "sv": "Madrid",
+    "fi": "Madrid",
+    "nb": "Madrid"
+   },
+   "center": {
+    "lat": 40.406,
+    "lon": -3.691
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 39.8847,
+     "lon": -4.5791
+    },
+    "northEast": {
+     "lat": 41.165,
+     "lon": -3.053
+    }
+   },
+   "feeds": [
+    "es-md",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-mc",
+   "names": {
+    "en": "Murcia",
+    "ru": "Мурсия",
+    "et": "Murcia",
+    "sv": "Murcia",
+    "fi": "Murcia",
+    "nb": "Murcia"
+   },
+   "center": {
+    "lat": 37.975,
+    "lon": -1.131
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 37.3741,
+     "lon": -2.3444
+    },
+    "northEast": {
+     "lat": 38.7551,
+     "lon": -0.6881
+    }
+   },
+   "feeds": [
+    "es-mc",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-nc",
+   "names": {
+    "en": "Navarre",
+    "ru": "Наварра",
+    "et": "Navarra",
+    "sv": "Navarra",
+    "fi": "Navarra",
+    "nb": "Navarra"
+   },
+   "center": {
+    "lat": 42.825,
+    "lon": -1.661
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 41.9099,
+     "lon": -2.5001
+    },
+    "northEast": {
+     "lat": 43.3148,
+     "lon": -0.7239
+    }
+   },
+   "feeds": [
+    "es-nc",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-pv",
+   "names": {
+    "en": "Basque Country",
+    "ru": "Страна Басков",
+    "et": "País Vasco",
+    "sv": "País Vasco",
+    "fi": "País Vasco",
+    "nb": "País Vasco"
+   },
+   "center": {
+    "lat": 43.26,
+    "lon": -2.929
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 42.4729,
+     "lon": -3.4501
+    },
+    "northEast": {
+     "lat": 43.4569,
+     "lon": -1.7299
+    }
+   },
+   "feeds": [
+    "es-pv",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "es-vc",
+   "names": {
+    "en": "Valencian Community",
+    "ru": "Валенсия",
+    "et": "Comunitat Valenciana",
+    "sv": "Comunitat Valenciana",
+    "fi": "Comunitat Valenciana",
+    "nb": "Comunitat Valenciana"
+   },
+   "center": {
+    "lat": 39.467,
+    "lon": -0.377
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 37.8438,
+     "lon": -1.5289
+    },
+    "northEast": {
+     "lat": 40.7886,
+     "lon": 0.5147
+    }
+   },
+   "feeds": [
+    "es-vc",
+    "es-trains",
+    "es-intercity"
+   ],
+   "country": "ES",
+   "timezone": "Europe/Madrid"
+  },
+  {
+   "id": "de-hamburg",
+   "names": {
+    "en": "Hamburg",
+    "ru": "Гамбург",
+    "et": "Hamburg",
+    "sv": "Hamburg",
+    "fi": "Hamburg",
+    "nb": "Hamburg"
+   },
+   "center": {
+    "lat": 53.553,
+    "lon": 10.007
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.3957,
+     "lon": 8.4199
+    },
+    "northEast": {
+     "lat": 53.9636,
+     "lon": 10.326
+    }
+   },
+   "feeds": [
+    "de-hamburg",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-schleswig-holstein",
+   "names": {
+    "en": "Schleswig-Holstein",
+    "ru": "Шлезвиг-Гольштейн",
+    "et": "Schleswig-Holstein",
+    "sv": "Schleswig-Holstein",
+    "fi": "Schleswig-Holstein",
+    "nb": "Schleswig-Holstein"
+   },
+   "center": {
+    "lat": 54.315,
+    "lon": 10.132
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.3599,
+     "lon": 7.8691
+    },
+    "northEast": {
+     "lat": 55.0583,
+     "lon": 11.3127
+    }
+   },
+   "feeds": [
+    "de-schleswig-holstein",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-niedersachsen",
+   "names": {
+    "en": "Lower Saxony",
+    "ru": "Нижняя Саксония",
+    "et": "Niedersachsen",
+    "sv": "Niedersachsen",
+    "fi": "Niedersachsen",
+    "nb": "Niedersachsen"
+   },
+   "center": {
+    "lat": 52.377,
+    "lon": 9.741
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.2952,
+     "lon": 6.6393
+    },
+    "northEast": {
+     "lat": 53.8921,
+     "lon": 11.5978
+    }
+   },
+   "feeds": [
+    "de-niedersachsen",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-bremen",
+   "names": {
+    "en": "Bremen",
+    "ru": "Бремен",
+    "et": "Bremen",
+    "sv": "Bremen",
+    "fi": "Bremen",
+    "nb": "Bremen"
+   },
+   "center": {
+    "lat": 53.083,
+    "lon": 8.814
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.011,
+     "lon": 8.4817
+    },
+    "northEast": {
+     "lat": 53.6076,
+     "lon": 8.9909
+    }
+   },
+   "feeds": [
+    "de-bremen",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-mecklenburg-vorpommern",
+   "names": {
+    "en": "Mecklenburg-Western Pomerania",
+    "ru": "Мекленбург – Передняя Померания",
+    "et": "Mecklenburg-Vorpommern",
+    "sv": "Mecklenburg-Vorpommern",
+    "fi": "Mecklenburg-Vorpommern",
+    "nb": "Mecklenburg-Vorpommern"
+   },
+   "center": {
+    "lat": 54.079,
+    "lon": 12.131
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 53.1103,
+     "lon": 10.5937
+    },
+    "northEast": {
+     "lat": 54.6849,
+     "lon": 14.4124
+    }
+   },
+   "feeds": [
+    "de-mecklenburg-vorpommern",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-berlin",
+   "names": {
+    "en": "Berlin",
+    "ru": "Берлин",
+    "et": "Berlin",
+    "sv": "Berlin",
+    "fi": "Berlin",
+    "nb": "Berlin"
+   },
+   "center": {
+    "lat": 52.525,
+    "lon": 13.369
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 52.3382,
+     "lon": 13.0883
+    },
+    "northEast": {
+     "lat": 52.6749,
+     "lon": 13.7596
+    }
+   },
+   "feeds": [
+    "de-berlin",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-brandenburg",
+   "names": {
+    "en": "Brandenburg",
+    "ru": "Бранденбург",
+    "et": "Brandenburg",
+    "sv": "Brandenburg",
+    "fi": "Brandenburg",
+    "nb": "Brandenburg"
+   },
+   "center": {
+    "lat": 51.751,
+    "lon": 14.324
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 51.359,
+     "lon": 11.2657
+    },
+    "northEast": {
+     "lat": 53.5586,
+     "lon": 14.7649
+    }
+   },
+   "feeds": [
+    "de-brandenburg",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-sachsen-anhalt",
+   "names": {
+    "en": "Saxony-Anhalt",
+    "ru": "Саксония-Анхальт",
+    "et": "Sachsen-Anhalt",
+    "sv": "Sachsen-Anhalt",
+    "fi": "Sachsen-Anhalt",
+    "nb": "Sachsen-Anhalt"
+   },
+   "center": {
+    "lat": 52.131,
+    "lon": 11.627
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.938,
+     "lon": 10.5612
+    },
+    "northEast": {
+     "lat": 53.0417,
+     "lon": 13.1871
+    }
+   },
+   "feeds": [
+    "de-sachsen-anhalt",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-sachsen",
+   "names": {
+    "en": "Saxony",
+    "ru": "Саксония",
+    "et": "Sachsen",
+    "sv": "Sachsen",
+    "fi": "Sachsen",
+    "nb": "Sachsen"
+   },
+   "center": {
+    "lat": 51.345,
+    "lon": 12.382
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.1718,
+     "lon": 11.8715
+    },
+    "northEast": {
+     "lat": 51.685,
+     "lon": 15.0418
+    }
+   },
+   "feeds": [
+    "de-sachsen",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-thueringen",
+   "names": {
+    "en": "Thuringia",
+    "ru": "Тюрингия",
+    "et": "Thüringen",
+    "sv": "Thüringen",
+    "fi": "Thüringen",
+    "nb": "Thüringen"
+   },
+   "center": {
+    "lat": 50.972,
+    "lon": 11.038
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.2048,
+     "lon": 9.8773
+    },
+    "northEast": {
+     "lat": 51.649,
+     "lon": 12.6541
+    }
+   },
+   "feeds": [
+    "de-thueringen",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-hessen",
+   "names": {
+    "en": "Hesse",
+    "ru": "Гессен",
+    "et": "Hessen",
+    "sv": "Hessen",
+    "fi": "Hessen",
+    "nb": "Hessen"
+   },
+   "center": {
+    "lat": 50.107,
+    "lon": 8.663
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.3956,
+     "lon": 7.7725
+    },
+    "northEast": {
+     "lat": 51.6574,
+     "lon": 10.2358
+    }
+   },
+   "feeds": [
+    "de-hessen",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-nordrhein-westfalen",
+   "names": {
+    "en": "North Rhine-Westphalia",
+    "ru": "Северный Рейн – Вестфалия",
+    "et": "Nordrhein-Westfalen",
+    "sv": "Nordrhein-Westfalen",
+    "fi": "Nordrhein-Westfalen",
+    "nb": "Nordrhein-Westfalen"
+   },
+   "center": {
+    "lat": 50.943,
+    "lon": 6.959
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 50.323,
+     "lon": 5.8668
+    },
+    "northEast": {
+     "lat": 52.5314,
+     "lon": 9.4603
+    }
+   },
+   "feeds": [
+    "de-nordrhein-westfalen",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-rheinland-pfalz",
+   "names": {
+    "en": "Rhineland-Palatinate",
+    "ru": "Рейнланд-Пфальц",
+    "et": "Rheinland-Pfalz",
+    "sv": "Rheinland-Pfalz",
+    "fi": "Rheinland-Pfalz",
+    "nb": "Rheinland-Pfalz"
+   },
+   "center": {
+    "lat": 50.001,
+    "lon": 8.258
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 48.9666,
+     "lon": 6.1124
+    },
+    "northEast": {
+     "lat": 50.9423,
+     "lon": 8.5082
+    }
+   },
+   "feeds": [
+    "de-rheinland-pfalz",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-saarland",
+   "names": {
+    "en": "Saarland",
+    "ru": "Саар",
+    "et": "Saarland",
+    "sv": "Saarland",
+    "fi": "Saarland",
+    "nb": "Saarland"
+   },
+   "center": {
+    "lat": 49.241,
+    "lon": 6.991
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 49.1121,
+     "lon": 6.357
+    },
+    "northEast": {
+     "lat": 49.6394,
+     "lon": 7.4038
+    }
+   },
+   "feeds": [
+    "de-saarland",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-baden-wuerttemberg",
+   "names": {
+    "en": "Baden-Württemberg",
+    "ru": "Баден-Вюртемберг",
+    "et": "Baden-Württemberg",
+    "sv": "Baden-Württemberg",
+    "fi": "Baden-Württemberg",
+    "nb": "Baden-Württemberg"
+   },
+   "center": {
+    "lat": 48.783,
+    "lon": 9.181
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.5324,
+     "lon": 7.5119
+    },
+    "northEast": {
+     "lat": 49.7915,
+     "lon": 10.4951
+    }
+   },
+   "feeds": [
+    "de-baden-wuerttemberg",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  },
+  {
+   "id": "de-bayern",
+   "names": {
+    "en": "Bavaria",
+    "ru": "Бавария",
+    "et": "Bayern",
+    "sv": "Bayern",
+    "fi": "Bayern",
+    "nb": "Bayern"
+   },
+   "center": {
+    "lat": 48.141,
+    "lon": 11.557
+   },
+   "bounds": {
+    "southWest": {
+     "lat": 47.2703,
+     "lon": 8.9765
+    },
+    "northEast": {
+     "lat": 50.5642,
+     "lon": 13.8395
+    }
+   },
+   "feeds": [
+    "de-bayern",
+    "de-trains",
+    "de-intercity"
+   ],
+   "country": "DE",
+   "timezone": "Europe/Berlin"
+  }
+ ]
+}

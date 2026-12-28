@@ -1,0 +1,3863 @@
+{
+ "feeds": [
+  {
+   "id": "tln",
+   "url": "https://transport.tallinn.ee/data/gtfs.zip",
+   "publisher": "Tallinna Linnavalitsus / Tallinna Linnatranspordi AS",
+   "attribution": "Timetables: Tallinn City Government open data (transport.tallinn.ee)",
+   "cityOperatorNameHints": [
+    "Tallinn",
+    "TLT"
+   ],
+   "maxAgeDays": 1,
+   "required": true,
+   "approximateMegabytes": 2.6
+  },
+  {
+   "id": "harju",
+   "url": "https://eu-gtfs.remix.com/harjumaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "maxAgeDays": 7,
+   "approximateMegabytes": 9.3
+  },
+  {
+   "id": "elron",
+   "url": "https://eu-gtfs.remix.com/elron.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium) · Elron",
+   "attribution": "Train timetables: Estonian public transport register open data",
+   "maxAgeDays": 7,
+   "defaultEnabled": false,
+   "approximateMegabytes": 1.3,
+   "layer": "train"
+  },
+  {
+   "id": "tartu",
+   "url": "https://eu-gtfs.remix.com/tartu.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "City timetables: Estonian public transport register open data",
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "approximateMegabytes": 1.8
+  },
+  {
+   "id": "parnu",
+   "url": "https://eu-gtfs.remix.com/parnu.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "City timetables: Estonian public transport register open data",
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "approximateMegabytes": 1.3
+  },
+  {
+   "id": "narva",
+   "url": "https://eu-gtfs.remix.com/narva.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "City timetables: Estonian public transport register open data",
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "approximateMegabytes": 0.7
+  },
+  {
+   "id": "kohtla_jarve",
+   "url": "https://eu-gtfs.remix.com/kohtla_jarve.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "City timetables: Estonian public transport register open data",
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "approximateMegabytes": 0.6
+  },
+  {
+   "id": "rakvere",
+   "url": "https://eu-gtfs.remix.com/rakvere.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "City timetables: Estonian public transport register open data",
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "approximateMegabytes": 0.1
+  },
+  {
+   "id": "tartumaa",
+   "url": "https://eu-gtfs.remix.com/tartumaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 4.3
+  },
+  {
+   "id": "parnumaa",
+   "url": "https://eu-gtfs.remix.com/parnumaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 3.8
+  },
+  {
+   "id": "ida_viru",
+   "url": "https://eu-gtfs.remix.com/ida_viru.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 3.6
+  },
+  {
+   "id": "laane_virumaa",
+   "url": "https://eu-gtfs.remix.com/laane_virumaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 2.5
+  },
+  {
+   "id": "viljandimaa",
+   "url": "https://eu-gtfs.remix.com/viljandimaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 3.3
+  },
+  {
+   "id": "vorumaa",
+   "url": "https://eu-gtfs.remix.com/vorumaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 2.7
+  },
+  {
+   "id": "polvamaa",
+   "url": "https://eu-gtfs.remix.com/polvamaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 3.1
+  },
+  {
+   "id": "valgamaa",
+   "url": "https://eu-gtfs.remix.com/valgamaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 2.4
+  },
+  {
+   "id": "jogevamaa",
+   "url": "https://eu-gtfs.remix.com/jogevamaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 2.6
+  },
+  {
+   "id": "jarvamaa",
+   "url": "https://eu-gtfs.remix.com/jarvamaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 2.6
+  },
+  {
+   "id": "raplamaa",
+   "url": "https://eu-gtfs.remix.com/raplamaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 1.7
+  },
+  {
+   "id": "saaremaa",
+   "url": "https://eu-gtfs.remix.com/saaremaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 2.3
+  },
+  {
+   "id": "hiiumaa",
+   "url": "https://eu-gtfs.remix.com/hiiumaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 1.6
+  },
+  {
+   "id": "laanemaa",
+   "url": "https://eu-gtfs.remix.com/laanemaa.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "County timetables: Estonian public transport register open data",
+   "approximateMegabytes": 1.5
+  },
+  {
+   "id": "tslaevad",
+   "url": "https://eu-gtfs.remix.com/tslaevad.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium) · TS Laevad",
+   "attribution": "Ferry timetables: Estonian public transport register open data",
+   "defaultEnabled": true,
+   "approximateMegabytes": 0.4,
+   "layer": "ferry"
+  },
+  {
+   "id": "kaugliinid",
+   "url": "https://eu-gtfs.remix.com/kaugliinid.zip",
+   "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium)",
+   "attribution": "Intercity timetables: Estonian public transport register open data",
+   "defaultEnabled": false,
+   "approximateMegabytes": 6.0,
+   "layer": "intercity"
+  },
+  {
+   "id": "flix",
+   "url": "https://hophioapp.github.io/feeds/flix-ee.zip",
+   "publisher": "FlixMobility Tech GmbH (FlixBus)",
+   "attribution": "International coaches: FlixBus open timetable (ODbL), trips through Estonia",
+   "maxAgeDays": 7,
+   "defaultEnabled": false,
+   "approximateMegabytes": 0.1,
+   "layer": "intercity"
+  },
+  {
+   "id": "fi-ahvenanmaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-ahvenanmaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-etela-karjala",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-karjala.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.9,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-etela-pohjanmaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-pohjanmaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.4,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-etela-savo",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-etela-savo.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-kainuu",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kainuu.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-kanta-hame",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kanta-hame.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-keski-pohjanmaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-keski-pohjanmaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-keski-suomi",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-keski-suomi.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.5,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-kymenlaakso",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-kymenlaakso.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-lappi",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-lappi.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pirkanmaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pirkanmaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.7,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjanmaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjanmaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjois-karjala",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-karjala.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.1,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjois-pohjanmaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-pohjanmaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.8,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-pohjois-savo",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-pohjois-savo.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.4,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-paijat-hame",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-paijat-hame.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-satakunta",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-satakunta.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.5,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-uusimaa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-uusimaa.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 32.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-varsinais-suomi",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-varsinais-suomi.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "fi-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-intercity.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.0,
+   "country": "FI",
+   "timezone": "Europe/Helsinki",
+   "layer": "intercity"
+  },
+  {
+   "id": "fi-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-trains.zip",
+   "publisher": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "attribution": "Fintraffic (CC BY 4.0); Fintraffic / digitraffic.fi (CC BY 4.0); Föli (CC BY 4.0); HSL (CC BY 4.0); Tampereen kaupunki / Nysse (CC BY 4.0); Waltti (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.6,
+   "country": "FI",
+   "timezone": "Europe/Helsinki",
+   "layer": "train"
+  },
+  {
+   "id": "no-agder",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-agder.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.7,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-akershus",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-akershus.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.1,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-buskerud",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-buskerud.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-finnmark",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-finnmark.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-innlandet",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-innlandet.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-more-og-romsdal",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-more-og-romsdal.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-nordland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-nordland.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.4,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-oslo",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-oslo.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-shared",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-shared.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-rogaland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-rogaland.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.8,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-telemark",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-telemark.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-troms",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-troms.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.1,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-trondelag",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-trondelag.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.4,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-vestfold",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-vestfold.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-vestland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-vestland.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 14.9,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "no-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-intercity.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 15.9,
+   "country": "NO",
+   "timezone": "Europe/Oslo",
+   "layer": "intercity"
+  },
+  {
+   "id": "no-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-trains.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 14.2,
+   "country": "NO",
+   "timezone": "Europe/Oslo",
+   "layer": "train"
+  },
+  {
+   "id": "no-ostfold",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/no-ostfold.zip",
+   "publisher": "Entur (NLOD)",
+   "attribution": "Entur (NLOD)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "NO",
+   "timezone": "Europe/Oslo"
+  },
+  {
+   "id": "se-blekinge",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-blekinge.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.4,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-dalarna",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-dalarna.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-gotland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-gotland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.7,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-gavleborg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-gavleborg.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-halland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-halland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-jamtland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-jamtland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-jonkoping",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-jonkoping.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-kalmar",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-kalmar.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.9,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-kronoberg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-kronoberg.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-norrbotten",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-norrbotten.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.6,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-skane",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-skane.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 12.9,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-stockholm",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-stockholm.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 31.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-sodermanland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-sodermanland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 11.0,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-uppsala",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-uppsala.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.1,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-varmland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-varmland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.5,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vasterbotten",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vasterbotten.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 12.7,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vasternorrland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vasternorrland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.9,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vastmanland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vastmanland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.3,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-vastra-gotaland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-vastra-gotaland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 28.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-intercity.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "country": "SE",
+   "timezone": "Europe/Stockholm",
+   "layer": "intercity"
+  },
+  {
+   "id": "se-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-trains.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.8,
+   "country": "SE",
+   "timezone": "Europe/Stockholm",
+   "layer": "train"
+  },
+  {
+   "id": "se-orebro",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-orebro.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.4,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "se-ostergotland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/se-ostergotland.zip",
+   "publisher": "Trafiklab / Samtrafiken (CC0)",
+   "attribution": "Trafiklab / Samtrafiken (CC0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.2,
+   "cityOperatorNameHints": [
+    "*"
+   ],
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "ferry-tallinn-helsinki",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/ferry-tallinn-helsinki.zip",
+   "publisher": "Tallink (booking timetables)",
+   "attribution": "Ferries Tallinn – Helsinki: Tallink, Viking Line and Eckerö Line timetables",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "EE",
+   "timezone": "Europe/Tallinn"
+  },
+  {
+   "id": "fi-ferries",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/fi-ferries.zip",
+   "publisher": "Fintraffic (CC BY 4.0)",
+   "attribution": "Ferries between Finland, Sweden and Estonia: Fintraffic (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.5,
+   "country": "FI",
+   "timezone": "Europe/Helsinki"
+  },
+  {
+   "id": "ferry-nordic",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/ferry-nordic.zip",
+   "publisher": "Wasaline, Eckerö Linjen, Finnlines (timetables)",
+   "attribution": "Ferries Sweden – Finland: Wasaline, Eckerö Linjen and Finnlines timetables",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "SE",
+   "timezone": "Europe/Stockholm"
+  },
+  {
+   "id": "dk-bornholm",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-bornholm.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.3,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "dk-fyn",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-fyn.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.4,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "dk-midtjylland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-midtjylland.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.8,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "dk-nordjylland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-nordjylland.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "dk-sjaelland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-sjaelland.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 15.4,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "dk-sydjylland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-sydjylland.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.0,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "dk-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/dk-trains.zip",
+   "publisher": "Rejseplanen (CC BY 4.0)",
+   "attribution": "Rejseplanen (CC BY 4.0)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.5,
+   "country": "DK",
+   "timezone": "Europe/Copenhagen",
+   "layer": "train"
+  },
+  {
+   "id": "lu-luxembourg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lu-luxembourg.zip",
+   "publisher": "Administration des transports publics, data.public.lu – CC BY",
+   "attribution": "Administration des transports publics, data.public.lu – CC BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 13.8,
+   "country": "LU",
+   "timezone": "Europe/Luxembourg",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lu-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lu-trains.zip",
+   "publisher": "Administration des transports publics, data.public.lu – CC BY",
+   "attribution": "Administration des transports publics, data.public.lu – CC BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.9,
+   "country": "LU",
+   "timezone": "Europe/Luxembourg",
+   "layer": "train"
+  },
+  {
+   "id": "lv-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-intercity.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.1,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "layer": "intercity"
+  },
+  {
+   "id": "lv-kurzeme",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-kurzeme.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.3,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lv-latgale",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-latgale.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.1,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lv-riga",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-riga.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.8,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lv-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-trains.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.5,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "layer": "train"
+  },
+  {
+   "id": "lv-vidzeme",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-vidzeme.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.9,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lv-zemgale",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lv-zemgale.zip",
+   "publisher": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "attribution": "VSIA Autotransporta direkcija, Rīgas satiksme, Vivi – CC0 1.0; Daugavpils satiksme; Rēzeknes satiksme; Hansabuss, Ventspils reiss, Jēkabpils autobusu parks – pieturas.lv",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.2,
+   "country": "LV",
+   "timezone": "Europe/Riga",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ie-connacht",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-connacht.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.9,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ie-dublin",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-dublin.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 44.6,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ie-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-intercity.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.7,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "layer": "intercity"
+  },
+  {
+   "id": "ie-leinster",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-leinster.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 15.8,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ie-munster",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-munster.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 20.8,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ie-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-trains.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.5,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "layer": "train"
+  },
+  {
+   "id": "ie-ulster",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ie-ulster.zip",
+   "publisher": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "attribution": "National Transport Authority (Transport for Ireland) – CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.1,
+   "country": "IE",
+   "timezone": "Europe/Dublin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-dr",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-dr.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-fl",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-fl.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-fr",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-fr.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.5,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-ge",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-ge.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.8,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-gr",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-gr.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.3,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-intercity.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.6,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "layer": "intercity"
+  },
+  {
+   "id": "nl-li",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-li.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.8,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-nb",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-nb.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 10.4,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-nh",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-nh.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 16.7,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-ov",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-ov.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.3,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-trains.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.5,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "layer": "train"
+  },
+  {
+   "id": "nl-ut",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-ut.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 15.5,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-ze",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-ze.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.4,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "nl-zh",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/nl-zh.zip",
+   "publisher": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "attribution": "OVapi, NDOV Loket – CC0 1.0, line paths ODbL 1.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 21.4,
+   "country": "NL",
+   "timezone": "Europe/Amsterdam",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ag",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ag.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.5,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ai",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ai.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ar",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ar.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-be",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-be.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-bl",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-bl.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.3,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-bs",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-bs.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-fr",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-fr.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.0,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ge",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ge.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.9,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-gl",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-gl.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.2,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-gr",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-gr.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.0,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-intercity.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "layer": "intercity"
+  },
+  {
+   "id": "ch-ju",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ju.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.5,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-lu",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-lu.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.0,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ne",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ne.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.0,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-nw",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-nw.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.2,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ow",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ow.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.2,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-sg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-sg.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.8,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-sh",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-sh.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-so",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-so.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-sz",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-sz.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-tg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-tg.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.4,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-ti",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ti.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-trains.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 25.7,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "layer": "train"
+  },
+  {
+   "id": "ch-ur",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-ur.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.2,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-vd",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-vd.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.3,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-vs",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-vs.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.0,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-zg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-zg.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.7,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "ch-zh",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/ch-zh.zip",
+   "publisher": "opentransportdata.swiss",
+   "attribution": "opentransportdata.swiss",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 12.2,
+   "country": "CH",
+   "timezone": "Europe/Zurich",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-intercity.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.3,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "layer": "intercity"
+  },
+  {
+   "id": "cz-jihocesky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-jihocesky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.5,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-jihomoravsky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-jihomoravsky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 13.6,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-karlovarsky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-karlovarsky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.7,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-kralovehradecky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-kralovehradecky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.8,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-liberecky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-liberecky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.4,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-moravskoslezsky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-moravskoslezsky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 11.6,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-olomoucky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-olomoucky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.3,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-pardubicky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-pardubicky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.2,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-plzensky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-plzensky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.3,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-praha",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-praha.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 25.2,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-stredocesky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-stredocesky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 28.7,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-trains.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.7,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "layer": "train"
+  },
+  {
+   "id": "cz-ustecky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-ustecky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.7,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-vysocina",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-vysocina.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.5,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "cz-zlinsky",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/cz-zlinsky.zip",
+   "publisher": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "attribution": "Oběhy, PID (ROPID), IDS JMK (KORDIS JMK), DELFI e.V. – CC BY 4.0, © OpenStreetMap contributors",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.9,
+   "country": "CZ",
+   "timezone": "Europe/Prague",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-auvergne-rhone-alpes",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-auvergne-rhone-alpes.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 94.3,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-bourgogne-franche-comte",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-bourgogne-franche-comte.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 21.6,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-bretagne",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-bretagne.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 37.1,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-centre-val-de-loire",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-centre-val-de-loire.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 24.5,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-corse",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-corse.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.4,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-grand-est",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-grand-est.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 51.0,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-hauts-de-france",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-hauts-de-france.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 75.5,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-ile-de-france",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-ile-de-france.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 136.7,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-intercity.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.2,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "layer": "intercity"
+  },
+  {
+   "id": "fr-normandie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-normandie.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 30.5,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-nouvelle-aquitaine",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-nouvelle-aquitaine.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 56.6,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-occitanie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-occitanie.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 33.4,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-pays-de-la-loire",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-pays-de-la-loire.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 27.1,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-provence-alpes-cote-d-azur",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-provence-alpes-cote-d-azur.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 59.9,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "fr-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/fr-trains.zip",
+   "publisher": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "attribution": "transport.data.gouv.fr, data.grandlyon.com (SYTRAL Mobilités, TCL) – Licence Ouverte 2.0, ODbL, Licence Mobilités",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 20.1,
+   "country": "FR",
+   "timezone": "Europe/Paris",
+   "layer": "train"
+  },
+  {
+   "id": "pt-algarve",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-algarve.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.1,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pt-centro",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-centro.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.1,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pt-lisboa",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-lisboa.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 25.8,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pt-madeira",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-madeira.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.7,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pt-norte",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-norte.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.1,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pt-porto",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-porto.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 11.7,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pt-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pt-trains.zip",
+   "publisher": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "attribution": "CP, Fertagus, Carris Metropolitana, Carris, Metropolitano de Lisboa, Metro Transportes do Sul, Transportes Coletivos do Barreiro, Cascais Próxima, STCP, Metro do Porto, Unir, Metrobus Porto and Metro Mondego (brutemaps), Transportes Urbanos de Braga, SIGA Madeira, Vamus Algarve, Próximo Faro, Tavira, Vai e Vem Portimão, Giro Albufeira, Olhão, A Onda Lagos, Autna, Busway CIRAveiro, SIT Metropolitano da Região de Coimbra, Move Alto Tâmega e Barroso, CIM Região de Leiria, Mobilis Leiria, POMBUS Pombal, CIM do Tâmega e Sousa, Apanha-me! Loulé, Guimabus, Mov Cávado, Transdev & Avic Cávado, Ave Mobilidade, TUBA Barcelos, MobiAve Famalicão, CIM Terras de Trás-os-Montes (CC BY-SA 4.0) – CC BY 4.0, ODbL; IMT NAP Portugal",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.9,
+   "country": "PT",
+   "timezone": "Europe/Lisbon",
+   "layer": "train"
+  },
+  {
+   "id": "pl-dolnoslaskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-dolnoslaskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.1,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-kujawsko-pomorskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-kujawsko-pomorskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.0,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-lodzkie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-lodzkie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.1,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-lubelskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-lubelskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.6,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-lubuskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-lubuskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.8,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-malopolskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-malopolskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.9,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-mazowieckie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-mazowieckie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 13.4,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-podkarpackie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-podkarpackie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.9,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-podlaskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-podlaskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.8,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-pomorskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-pomorskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.3,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-slaskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-slaskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 12.4,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-swietokrzyskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-swietokrzyskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.7,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-trains.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 20.5,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "layer": "train"
+  },
+  {
+   "id": "pl-warminsko-mazurskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-warminsko-mazurskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.5,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-wielkopolskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-wielkopolskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.0,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "pl-zachodniopomorskie",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/pl-zachodniopomorskie.zip",
+   "publisher": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "attribution": "ZTP w Krakowie, ZTM GZM, ZTM w Gdańsku, ZKM Gdynia, ZTM Warszawa (mkuran.pl), WKD, ZTM Poznań, MPK Wrocław, ZDiT Łódź – Open Data Łódź, ZDiTM Szczecin, ZDiTM Lublin, ZDMiKP Bydgoszcz, BKM Białystok, MZK Toruń, MZDiK Radom, ZTM Rzeszów (Gmina Miasto Rzeszów nie ponosi odpowiedzialności), ZTM Kielce, ZKM Elbląg, MZK Ełk, MZK Wejherowo, MZK Gorzów Wielkopolski, MPK Częstochowa, ZIM Słupsk, ZDiK Tarnów, MPK Legnica, MZK Zielona Góra, MPK Siedlce, Bezpłatna Komunikacja Miejska w Żorach, Gmina Miejska Tczew, Miejski Zakład Komunikacji w Lesznie, Żyrardowskie Przewozy Autobusowe, Koleje Małopolskie, PKS w Rzeszowie, MKS Krosno, PKP PLK (kasznia.net) – dane przetworzone, CC BY 4.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.9,
+   "country": "PL",
+   "timezone": "Europe/Warsaw",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-alytus",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-alytus.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.8,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-intercity.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.1,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "layer": "intercity"
+  },
+  {
+   "id": "lt-kaunas",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-kaunas.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.3,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-klaipeda",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-klaipeda.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.6,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-marijampole",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-marijampole.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.3,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-panevezys",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-panevezys.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.8,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-siauliai",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-siauliai.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.6,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-taurage",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-taurage.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-telsiai",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-telsiai.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.4,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-trains.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.2,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "layer": "train"
+  },
+  {
+   "id": "lt-utena",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-utena.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.7,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "lt-vilnius",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/lt-vilnius.zip",
+   "publisher": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "attribution": "Lietuvos transporto saugos administracija (LTSA) – CC BY 4.0; SĮ „Susisiekimo paslaugos“ (judu.lt)",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.0,
+   "country": "LT",
+   "timezone": "Europe/Vilnius",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "is-capital",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/is-capital.zip",
+   "publisher": "Based on data from ASHB",
+   "attribution": "Based on data from ASHB",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "is-east",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/is-east.zip",
+   "publisher": "Based on data from ASHB",
+   "attribution": "Based on data from ASHB",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.2,
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "is-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/is-intercity.zip",
+   "publisher": "Based on data from ASHB",
+   "attribution": "Based on data from ASHB",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "layer": "intercity"
+  },
+  {
+   "id": "is-north",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/is-north.zip",
+   "publisher": "Based on data from ASHB",
+   "attribution": "Based on data from ASHB",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "is-south",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/is-south.zip",
+   "publisher": "Based on data from ASHB",
+   "attribution": "Based on data from ASHB",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "is-west",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/is-west.zip",
+   "publisher": "Based on data from ASHB",
+   "attribution": "Based on data from ASHB",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "IS",
+   "timezone": "Atlantic/Reykjavik",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-antwerpen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-antwerpen.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 17.9,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-brabant-wallon",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-brabant-wallon.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.4,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-brussels",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-brussels.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 10.7,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-hainaut",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-hainaut.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.4,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-intercity.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.9,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "layer": "intercity"
+  },
+  {
+   "id": "be-liege",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-liege.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.4,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-limburg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-limburg.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 5.2,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-luxembourg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-luxembourg.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.0,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-namur",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-namur.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.8,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-oost-vlaanderen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-oost-vlaanderen.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 13.3,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-trains.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.8,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "layer": "train"
+  },
+  {
+   "id": "be-vlaams-brabant",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-vlaams-brabant.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 11.5,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "be-west-vlaanderen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/be-west-vlaanderen.zip",
+   "publisher": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "attribution": "Source: NMBS-SNCB, De Lijn, LETEC, STIB-MIVB – Open Data",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.4,
+   "country": "BE",
+   "timezone": "Europe/Brussels",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-abruzzo",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-abruzzo.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.2,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-aosta",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-aosta.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.0,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-basilicata",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-basilicata.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.3,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-calabria",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-calabria.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.5,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-campania",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-campania.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 16.7,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-emilia",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-emilia.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 16.3,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-friuli",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-friuli.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.7,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-intercity.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.1,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "layer": "intercity"
+  },
+  {
+   "id": "it-lazio",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-lazio.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 55.0,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-liguria",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-liguria.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 10.0,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-lombardia",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-lombardia.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 33.6,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-marche",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-marche.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.2,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-molise",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-molise.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-piemonte",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-piemonte.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.6,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-puglia",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-puglia.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.6,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-sardegna",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-sardegna.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 11.2,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-sicilia",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-sicilia.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.6,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-toscana",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-toscana.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 34.5,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-trains.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 15.9,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "layer": "train"
+  },
+  {
+   "id": "it-trentino",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-trentino.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 10.9,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-umbria",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-umbria.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.1,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "it-veneto",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/it-veneto.zip",
+   "publisher": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "attribution": "Trenitalia, Trenord, ATM Milano, Roma Mobilità, AMT Genova, TPER Bologna, TPER Ferrara, Marconi Express Bologna, Mobilità di Marca, GEST Firenze, Trasporto Ferroviario Toscano, Toremar, EAV Napoli, STP Brindisi, SGM Lecce, AMTS Catania, ATM Messina, AMAT Palermo, ARST Sardegna, CTM Cagliari, ASPO Olbia, ACTV Venezia, Autolinee Toscane, Trentino trasporti, altoadigemobilità (STA), Cotral, Regione Calabria, Comune di Marsala, Comune di Cerignola – STC – CC BY 4.0, IODL 2.0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 13.3,
+   "country": "IT",
+   "timezone": "Europe/Rome",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-east",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-east.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 34.4,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-eastmidlands",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-eastmidlands.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 31.9,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-intercity.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 17.0,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "layer": "intercity"
+  },
+  {
+   "id": "gb-london",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-london.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 175.5,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-northeast",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-northeast.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 26.1,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-northwest",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-northwest.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 83.9,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-scotland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-scotland.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 92.1,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-southeast",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-southeast.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 62.9,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-southwest",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-southwest.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 43.6,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-trains.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "layer": "train"
+  },
+  {
+   "id": "gb-wales",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-wales.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 19.9,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-westmidlands",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-westmidlands.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 49.9,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "gb-yorkshire",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/gb-yorkshire.zip",
+   "publisher": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "attribution": "Bus Open Data Service (Department for Transport). Powered by TfL Open Data. Contains OS data © Crown copyright and database rights. Trains: Network Rail, Open Government Licence v3.0.",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 45.8,
+   "country": "GB",
+   "timezone": "Europe/London",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-an",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-an.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 17.8,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-ar",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-ar.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.5,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-as",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-as.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 9.0,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-cb",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-cb.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.4,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-cl",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-cl.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 4.6,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-cm",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-cm.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.3,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-cn",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-cn.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.6,
+   "country": "ES",
+   "timezone": "Atlantic/Canary",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-ct",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-ct.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 35.8,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-ex",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-ex.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 1.2,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-ga",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-ga.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 22.7,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-ib",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-ib.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.0,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-intercity.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.1,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "layer": "intercity"
+  },
+  {
+   "id": "es-mc",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-mc.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.8,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-md",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-md.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 35.6,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-nc",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-nc.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 2.2,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-pv",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-pv.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 12.3,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-ri",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-ri.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 0.8,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "es-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-trains.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 6.2,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "layer": "train"
+  },
+  {
+   "id": "es-vc",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/es-vc.zip",
+   "publisher": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "attribution": "Powered by MITRAMS, Powered by CRTM, Vitrasa / Concello de Vigo – ODC-BY",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 16.1,
+   "country": "ES",
+   "timezone": "Europe/Madrid",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-baden-wuerttemberg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-baden-wuerttemberg.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 77.7,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-bayern",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-bayern.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 103.3,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-berlin",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-berlin.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 19.4,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-brandenburg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-brandenburg.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 14.1,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-bremen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-bremen.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 3.5,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-hamburg",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-hamburg.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 8.3,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-hessen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-hessen.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 37.7,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-intercity",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-intercity.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 10.8,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "layer": "intercity"
+  },
+  {
+   "id": "de-mecklenburg-vorpommern",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-mecklenburg-vorpommern.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 11.9,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-niedersachsen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-niedersachsen.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 52.0,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-nordrhein-westfalen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-nordrhein-westfalen.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 132.4,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-rheinland-pfalz",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-rheinland-pfalz.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 35.1,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-saarland",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-saarland.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 7.2,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-sachsen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-sachsen.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 27.8,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-sachsen-anhalt",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-sachsen-anhalt.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 13.9,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-schleswig-holstein",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-schleswig-holstein.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 16.4,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-thueringen",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-thueringen.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 17.3,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "cityOperatorNameHints": [
+    "*"
+   ]
+  },
+  {
+   "id": "de-trains",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/de-trains.zip",
+   "publisher": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "attribution": "DELFI e.V., Hamburger Verkehrsverbund GmbH, nah.sh, VBB, OpenData ÖPNV NRW, VRS, VMT, NVBW – CC BY 4.0, dl-de/by-2-0",
+   "maxAgeDays": 2,
+   "approximateMegabytes": 46.6,
+   "country": "DE",
+   "timezone": "Europe/Berlin",
+   "layer": "train"
+  }
+ ]
+}
