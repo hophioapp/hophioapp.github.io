@@ -7,12 +7,12 @@
       "status": "dev",
       "icon": "https://hophioapp.github.io/media/apps/hophio.png",
       "about": {
-        "en": "Public transport in Estonia, Finland, Sweden and Norway, live.",
-        "et": "Eesti, Soome, Rootsi ja Norra ühistransport reaalajas.",
-        "ru": "Общественный транспорт Эстонии, Финляндии, Швеции и Норвегии вживую.",
-        "fi": "Viron, Suomen, Ruotsin ja Norjan joukkoliikenne reaaliajassa.",
-        "sv": "Kollektivtrafik i Estland, Finland, Sverige och Norge i realtid.",
-        "nb": "Kollektivtransport i Estland, Finland, Sverige og Norge i sanntid."
+        "en": "Public transport in 21 European countries.",
+        "et": "21 Euroopa riigi ühistransport.",
+        "ru": "Общественный транспорт 21 страны Европы.",
+        "fi": "21 Euroopan maan joukkoliikenne.",
+        "sv": "Kollektivtrafik i 21 europeiska länder.",
+        "nb": "Kollektivtransport i 21 europeiske land."
       }
     },
     {
