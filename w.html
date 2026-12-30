@@ -22,7 +22,7 @@
   /* "On my way": a shared ride, as the trip card in HOPHIO shows it — the line's badge with
      the rider's face, where they get off and when they are there. Light or dark like the phone. */
   :root { color-scheme: light dark; --bg:#f2f2f7; --card:#fff; --ink:#000; --sub:#6e6e73; --fill:rgba(120,120,128,.12); --sep:rgba(60,60,67,.18);
-          --tram:#fd5f1d; --trolley:#0263d6; --bus:#00e2b4; --busInk:#052921; --county:#8b5cf6; --night:#2443c4; --train:#fd5f1d; --accent:#0a84ff; }
+          --tram:#fd5f1d; --trolley:#0263d6; --bus:#00e2b4; --busInk:#052921; --county:#8b5cf6; --night:#2443c4; --train:#fd5f1d; --metro:#FF6319; --ferry:#13A6C4; --accent:#0a84ff; }
   @media (prefers-color-scheme: dark) { :root { --bg:#000; --card:#1c1c1e; --ink:#fff; --sub:#9c9ca2; --fill:rgba(120,120,128,.24); --sep:rgba(84,84,88,.6); } }
   * { box-sizing:border-box; }
   body { margin:0; min-height:100svh; background:var(--bg); color:var(--ink); display:flex; flex-direction:column; align-items:center; justify-content:space-between;
@@ -78,27 +78,28 @@
   var T = {
     en: { who: "On my way", to: "To %", ride: "On my way", off: "Getting off at %", offAt: "at %", lThere: "There about", calc: "worked out at %", min: "in % min", now: "now", arrived: "Should be there by now",
           open: "Watch it live in HOPHIO", get: "Download on the App Store", note: "Only the vehicle the sender is riding is shown. The sender won't appear on the map.",
-          modes: { tram: "tram", trolley: "trolleybus", bus: "bus", county: "county bus", night: "night bus", train: "train" } },
+          modes: { tram: "tram", trolley: "trolleybus", bus: "bus", county: "county bus", night: "night bus", train: "train", metro: "metro", ferry: "ferry" } },
     et: { who: "Olen teel", to: "Sihtkoht: %", ride: "Olen teel", off: "Väljub peatuses %", offAt: "kell %", lThere: "Kohal umbes", calc: "arvutatud kell %", min: "% min pärast", now: "kohe", arrived: "Peaks juba kohal olema",
           open: "Vaata elavalt HOPHIOs", get: "Laadi alla App Store'ist", note: "Näha on ainult sõiduk, millega saatja sõidab. Saatjat kaardil ei näidata.",
-          modes: { tram: "tramm", trolley: "troll", bus: "buss", county: "maakonnabuss", night: "öine buss", train: "rong" } },
+          modes: { tram: "tramm", trolley: "troll", bus: "buss", county: "maakonnabuss", night: "öine buss", train: "rong", metro: "metroo", ferry: "praam" } },
     ru: { who: "Я в пути", to: "Еду в %", ride: "Я в пути", off: "Выхожу на %", offAt: "в %", lThere: "На месте примерно", calc: "рассчитано в %", min: "через % мин", now: "сейчас", arrived: "Уже должен быть на месте",
           open: "Смотреть вживую в HOPHIO", get: "Скачать в App Store", note: "Видно только транспорт, на котором едет отправитель. Сам он на карте отображаться не будет.",
-          modes: { tram: "трамвай", trolley: "троллейбус", bus: "автобус", county: "автобус Харьюмаа", night: "ночной автобус", train: "поезд" } },
+          modes: { tram: "трамвай", trolley: "троллейбус", bus: "автобус", county: "автобус Харьюмаа", night: "ночной автобус", train: "поезд", metro: "метро", ferry: "паром" } },
   }[lang];
   var MODE = { tram: ["var(--tram)", "#fff"], trolley: ["var(--trolley)", "#fff"], bus: ["var(--bus)", "var(--busInk)"],
-               county: ["var(--county)", "#fff"], night: ["var(--night)", "#fff"], train: ["var(--train)", "#fff"] };
+               county: ["var(--county)", "#fff"], night: ["var(--night)", "#fff"], train: ["var(--train)", "#fff"], metro: ["var(--metro)", "#fff"], ferry: ["var(--ferry)", "#fff"] };
   // The rider's face from the app (RiderSmiley): head, smile, two eyes.
   var FACE = '<svg viewBox="0 0 1 1"><circle cx=".5" cy=".5" r=".45" fill="none" stroke="currentColor" stroke-width=".1"/><path d="M.29 .58Q.5 .82 .71 .58" fill="none" stroke="currentColor" stroke-width=".1" stroke-linecap="round"/><ellipse class="eyeW" cx=".36" cy=".39" rx=".075" ry=".075" fill="currentColor"/><ellipse cx=".64" cy=".39" rx=".075" ry=".075" fill="currentColor"/></svg>';
   var f = function (s, v) { return s.replace("%", v); };
   var $ = function (id) { return document.getElementById(id); };
-  var m = MODE[q.get("m")] ? q.get("m") : "tram", line = q.get("l") || "", stop = q.get("s") || "", to = q.get("to") || "";
+  // 29.12: k – the kind itself (metro, ferry); m is what the older page shows for it. A metro ride was a "train", a ferry a "bus".
+  var m = MODE[q.get("k")] ? q.get("k") : MODE[q.get("m")] ? q.get("m") : "tram", line = q.get("l") || "", stop = q.get("s") || "", to = q.get("to") || "";
   var tOff = +q.get("t") * 1000 || 0, tThere = +q.get("a") * 1000 || tOff;
   var clock = function (ms) { var d = new Date(ms); return ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); };
   document.documentElement.lang = lang;
   $("who").textContent = T.who;
   $("title").textContent = to || T.ride;
-  var b = $("badge"); b.style.background = MODE[m][0]; b.style.color = MODE[m][1]; b.innerHTML = FACE + line;
+  var b = $("badge"); b.style.background = MODE[m][0]; b.style.color = MODE[m][1]; b.innerHTML = FACE; b.appendChild(document.createTextNode(line));   // 29.12: the line comes from the address – text, never markup
   $("off").textContent = stop ? f(T.off, stop) : T.modes[m] + " " + line;
   $("offAt").textContent = T.modes[m] + " " + line + (tOff ? " · " + f(T.offAt, clock(tOff)) : "");
   // 06.12 (Sergei): the times are worked out when the ride is shared – said so (≈ and when),

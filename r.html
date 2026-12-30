@@ -76,7 +76,7 @@
   if (at > Date.now()) { var d = new Date(at); $("whenBox").hidden = false; $("lLeave").textContent = T.leave;
     $("leave").textContent = ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); }
   var keep = new URLSearchParams(q); keep.delete("lang");
-  $("app").textContent = T.app; $("app").href = "hophio://route?" + keep.toString();
+  $("app").textContent = T.app; $("app").href = "hophio://route?" + keep.toString().replace(/\+/g, "%20");   // 29.12: a space went to the app as "+" – «Tallinna+bussijaam»
   $("maps").textContent = T.maps; $("maps").href = "https://maps.apple.com/?daddr=" + encodeURIComponent(to) + "&dirflg=r";
   $("get").textContent = T.get; $("get").href = "./?lang=" + lang + "#apps";
   document.title = "HOPHIO · " + name;
