@@ -24,6 +24,9 @@
     {
       "id": "elron",
       "url": "https://eu-gtfs.remix.com/elron.zip",
+      "fallbackURLs": [
+       "https://hophioapp.github.io/feeds/elron-1.1.zip"
+      ],
       "publisher": "Ühistranspordiregister (Regionaal- ja Põllumajandusministeerium) · Elron",
       "attribution": "Train timetables: Estonian public transport register open data",
       "maxAgeDays": 7,
