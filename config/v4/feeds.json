@@ -2,9 +2,12 @@
  "feeds": [
   {
    "id": "tln",
-   "url": "https://transport.tallinn.ee/data/gtfs.zip",
+   "url": "https://github.com/hophioapp/hophio-data/releases/download/countries/tallinn-city.zip",
+   "fallbackURLs": [
+    "https://transport.tallinn.ee/data/gtfs.zip"
+   ],
    "publisher": "Tallinna Linnavalitsus / Tallinna Linnatranspordi AS",
-   "attribution": "Timetables: Tallinn City Government open data (transport.tallinn.ee)",
+   "attribution": "Timetables: Tallinn City Government open data (transport.tallinn.ee); Estonian public transport register",
    "cityOperatorNameHints": [
     "Tallinn",
     "TLT"
