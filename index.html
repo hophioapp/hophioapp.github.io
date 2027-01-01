@@ -319,7 +319,7 @@ body.bigphone{overflow:hidden}
 .di .x .pill{justify-self:start}
 .di .x .tt{grid-column:1/-1;font:700 19px/1.2 -apple-system,system-ui,sans-serif;letter-spacing:-.01em}
 .di .x .tt small{display:block;font-weight:500;font-size:15px;color:#bdbdbd;margin-top:3px}
-.di.open{width:var(--law);height:150px;border-radius:44px}
+.di.open{width:var(--law);height:150px;border-radius:48px}
 .la .lsc{transition:opacity .35s}
 .la.isl .lsc{opacity:.25}
 .di.open .c{opacity:0}.di.open .x{opacity:1;transition-delay:.2s}
@@ -346,13 +346,13 @@ body.bigphone{overflow:hidden}
 .slg p{color:var(--stone);font-size:clamp(18px,1.5vw,21px);max-width:40ch;line-height:1.45}
 /* "Phone in your pocket" / "Your stop is next": the Lock Screen and the island drawn as on the
    page's iPhone block (one ride), on a 390 × 845 screen scaled into the phone */
-.rla{position:absolute;left:0;top:0;width:390px;height:845px;transform-origin:0 0;background:linear-gradient(180deg,#48484a 0%,#1c1c1e 100%);color:#fff;font-family:-apple-system,system-ui,sans-serif}
+.rla{position:absolute;left:0;top:0;width:402px;height:874px;transform-origin:0 0;background:linear-gradient(180deg,#48484a 0%,#1c1c1e 100%);color:#fff;font-family:-apple-system,system-ui,sans-serif}
 .rla .clk{position:absolute;left:0;right:0;top:120px;text-align:center;font-size:92px;font-weight:600;letter-spacing:-2px;opacity:.92}
 .rla .day{position:absolute;left:0;right:0;top:96px;text-align:center;font-size:20px;font-weight:600;opacity:.85}
-.rla .lsc{position:absolute;left:12px;right:12px;bottom:150px;width:auto}
-.rla .di{z-index:2;position:absolute;left:12px;right:12px;top:11px;width:auto;height:150px;border-radius:44px;transform:none}
+.rla .lsc{position:absolute;left:14px;right:14px;bottom:150px;width:auto}
+.rla .di{z-index:2;position:absolute;left:14px;right:14px;top:14px;width:auto;height:144px;border-radius:48px;transform:none}
 .rla .di .c{opacity:0}.rla .di .x{opacity:1;text-align:left}
-.rla .isl{position:absolute;left:50%;top:11px;width:126px;height:37px;border-radius:20px;background:#000;transform:translateX(-50%)}
+.rla .isl{position:absolute;left:50%;top:14px;width:126px;height:37px;border-radius:20px;background:#000;transform:translateX(-50%)}
 /* languages */
 .words{font-size:clamp(34px,4vw,54px);font-weight:800;letter-spacing:-.04em;height:1.2em;position:relative;width:100%;text-align:center;white-space:nowrap;
   /* only above and below are clipped (the words rise in); a long word is never cut at the sides (29.11) */
@@ -704,6 +704,26 @@ nav::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix
 @media (max-width:900px){.rphone .ph2{width:clamp(228px,calc((100lvh - 406px) / 2.045),min(350px,86vw));padding:0;border-radius:0;box-shadow:none}.rphone .slot2{border-radius:13.5%/6.21%}
   /* the words fade out before the phone, its edge never cuts a line */
   .railwin{margin-top:-46px;-webkit-mask-image:linear-gradient(transparent 17%,#000 31%,#000 72%,transparent 100%);mask-image:linear-gradient(transparent 17%,#000 31%,#000 72%,transparent 100%)}}
+
+/* «How it works», the line lying under the phone: the same line, stops and chip (LegRow × 1.6), from left to right */
+.ride3.hz{display:block;margin-top:44px}
+.hz .rphone{display:flex;justify-content:center}.hz .rphone .ph2{width:clamp(232px,calc((100vh - 350px)/2.045),340px)}
+.hcap{display:grid;text-align:center;margin:26px auto 0;max-width:620px}
+.hcap div{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}.hcap .on{opacity:1;visibility:visible}
+.hcap h3{font-size:28px;line-height:1.1;letter-spacing:-.03em;font-weight:700}.hcap p{font-size:18px;line-height:1.4;color:var(--stone);margin-top:10px;text-wrap:balance}
+.hline{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-top:22px;font-family:-apple-system,"SF Pro Text",system-ui,sans-serif}
+.hline>i{position:absolute;top:calc(26px - 2.5px*var(--k));height:calc(5px*var(--k));left:6.25%;right:6.25%;background:var(--c)}
+.hline>.hp{right:auto;width:0;background:var(--pale);z-index:1;height:calc(5px*var(--k) + 2px);top:calc(25px - 2.5px*var(--k))}
+.hs{position:relative;border:0;background:none;padding:52px 6px 0;min-height:52px;font:inherit;color:var(--stone);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hs .ld{top:26px}  /* inside a stop: the theme's background, as the app draws it (LegRow); on the watch black too (StopDot, 1.01.2027) */
+.hs.passed .ld{box-shadow:inset 0 0 0 calc(3px*var(--k)) var(--pale)}
+.hs:last-of-type .ld{width:calc(14px*var(--k));height:calc(14px*var(--k));background:var(--c);box-shadow:none}
+.hn{display:block;font-size:14px;line-height:1.25;transition:color .35s;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}.hs.cur .hn,.hs:hover .hn{color:var(--ink)}
+.hline .railveh{top:26px;left:6.25%}
+@media (max-width:900px){.ride3.hz{margin-top:28px}.hz .rphone .ph2{width:clamp(228px,calc((100lvh - 406px)/2.045),min(340px,86vw))}
+  .hcap{margin-top:20px}.hcap h3{font-size:24px}.hcap p{font-size:17px;margin-top:8px}.hline{margin-top:10px;margin-inline:-6px}
+  .hs{padding:0}.hn{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media (prefers-reduced-motion:reduce){.hcap div{transition:none}}
 </style>
 </head>
 <body>
@@ -749,28 +769,10 @@ nav::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix
   <div class="wrap">
     <h2 class="sec-h rv" data-t="howHead"></h2>
     <p class="sec-p rv" data-t="howText"></p>
-    <div class="ride3">
-      <div class="railwin" id="railwin"><div class="rail" id="rail">
-        <div class="lr step" data-i="0"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s0h"></div><div class="ldesc"><p data-t="s0p"></p></div></div></div>
-        <div class="lr step" data-i="1"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s1h"></div><div class="ldesc"><p data-t="s1p"></p></div></div></div>
-        <div class="lr step" data-i="2"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s2h"></div><div class="ldesc"><p data-t="s2p"></p></div></div></div>
-        <div class="lr step" data-i="3"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="sPinH"></div><div class="ldesc"><p data-t="sPinP"></p></div></div></div>
-        <div class="lr step" data-i="4"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s3h"></div><div class="ldesc"><p data-t="s3p"></p></div></div></div>
-        <div class="lr step" data-i="5"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s4h"></div><div class="ldesc"><p data-t="s4p"></p></div></div></div>
-        <div class="lr step" data-i="6"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s5h"></div><div class="ldesc"><p data-t="s5p"></p></div></div></div>
-        <div class="lr step" data-i="7"><div class="lg"><i class="lt"></i><i class="lb"></i><span class="ld"></span></div>
-          <div class="lc"><div class="lt1" data-t="s6h"></div><div class="ldesc"><p data-t="s6p"></p></div></div></div>
-        <i class="paleline" id="paleline"></i>
-        <span class="railveh rider" id="veh" aria-hidden="true"></span>
-      </div></div>
+    <div class="ride3 hz">
       <div class="rphone"><div class="ph2"><div class="slot2"><b data-t="shot"></b><span id="rshot"></span><img id="rimg" alt="" hidden><div class="rla" id="rla" hidden></div></div><img class="iph" src="media/phone/iphone18pro-black.webp" alt=""></div></div>
+      <div class="hcap" id="hcap"><div><h3 data-t="s0h"></h3><p data-t="s0p"></p></div><div><h3 data-t="s1h"></h3><p data-t="s1p"></p></div><div><h3 data-t="s2h"></h3><p data-t="s2p"></p></div><div><h3 data-t="sPinH"></h3><p data-t="sPinP"></p></div><div><h3 data-t="s3h"></h3><p data-t="s3p"></p></div><div><h3 data-t="s4h"></h3><p data-t="s4p"></p></div><div><h3 data-t="s5h"></h3><p data-t="s5p"></p></div><div><h3 data-t="s6h"></h3><p data-t="s6p"></p></div></div>
+      <div class="hline" id="hline"><i></i><i class="hp"></i><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s0h"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s1h"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s2h"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="sPinH"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s3h"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s4h"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s5h"></span></button><button type="button" class="hs"><span class="ld"></span><span class="hn" data-t="s6h"></span></button><span class="railveh rider" aria-hidden="true"></span></div>
     </div>
   </div>
 </section>
@@ -1979,7 +1981,7 @@ let laI = 0;
 function drawPocket(box, k) {
   // 4: the Lock Screen with the ride's card (the tram coming); 5: the island opened by the
   // "next stop is yours" alert over the Home Screen wallpaper.
-  const L = laWords(), h = howH(), sym = S(h ? MODE[h.k].sym : "tram.fill"), ln = h ? h.n : "T4", slot = box.parentNode, sc = slot.clientWidth / 390;
+  const L = laWords(), h = howH(), sym = S(h ? MODE[h.k].sym : "tram.fill"), ln = h ? h.n : "T4", slot = box.parentNode, sc = slot.clientWidth / 402;
   box.style.transform = `scale(${sc})`; box.style.height = (slot.clientHeight / sc) + "px"; box.hidden = false;
   const day = new Date(2026, 0, 3).toLocaleDateString(lang, { weekday: "long", day: "numeric", month: "long" });
   if (k === 4) {
@@ -2262,68 +2264,45 @@ if (!location.hash) scrollTo(0, 0);
 /* ---------- 1.1 draft: a tram rides down the five moments, as on the app's map ---------- */
 /* One clock for everything: the tram's position drives the pale line behind it, and a stop
    opens only when the tram stands on it – no gap between the tram and its line. */
-(function () {
-  const rail = document.getElementById("rail"); if (!rail) return;
-  { const v = document.getElementById("veh"); if (v && !v.innerHTML.trim()) v.innerHTML = FACE + "<b>H</b>"; }
-  const steps = [...rail.querySelectorAll(".step")], veh = document.getElementById("veh"), pale = document.getElementById("paleline");
-  const shots = ["s0shot", "s1shot", "s2shot", "sPinShot", "s3shot", "s4shot", "s5shot", "s6shot"];
-  steps[steps.length - 1].classList.add("exit");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let i = 0, y = 0, timer = null, anim = 0;
-  const dotY = (k) => { const rr = rail.getBoundingClientRect(), d = steps[k].querySelector(".ld").getBoundingClientRect(); return d.top + d.height / 2 - rr.top; };
-  const win = document.getElementById("railwin"), small = matchMedia("(max-width: 900px)");
-  function draw() {
-    veh.style.top = y + "px"; const top = dotY(0); pale.style.top = top + "px"; pale.style.height = Math.max(0, y - top) + "px";
-    // A stop turns grey the moment the tram has gone past it, and back to colour the moment
-    // the tram rides back above it: dots and line change together, never ahead (29.11).
-    steps.forEach((r, n) => r.classList.toggle("passed", y > dotY(n) + 2));
-    // phone: the window follows the tram (its stop a little above the window's middle)
-    rail.style.transform = small.matches ? `translateY(${-(y - win.clientHeight * .5)}px)` : "";   // phone: the window starts under the phone, so the stop sits at its middle
+/* The chip rides along the line; what it has passed turns pale, the words and the screen change as it sets off. */
+function rideLine(show) {
+  const line = document.getElementById("hline"), caps = [...document.getElementById("hcap").children], stops = [...line.querySelectorAll(".hs")], veh = line.querySelector(".railveh"), pale = line.querySelector(".hp");
+  const N = stops.length, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, at = (k) => (k + .5) / N * 100; let i = 0, x = at(0), anim = 0, timer = 0, seen = false;
+  veh.innerHTML = FACE + "<b>H</b>";
+  const draw = () => { veh.style.left = x + "%"; pale.style.width = x - at(0) + "%"; stops.forEach((s, n) => s.classList.toggle("passed", x > at(n) + .2)); };
+  const open = (k) => { i = k; caps.forEach((c, n) => c.classList.toggle("on", n === k)); stops.forEach((s, n) => { s.classList.toggle("cur", n === k); n === k ? s.setAttribute("aria-current", "step") : s.removeAttribute("aria-current"); }); show(k); };
+  const wait = () => { clearTimeout(timer); if (!reduce && seen) timer = setTimeout(() => i === N - 1 ? again() : go(i + 1), i === N - 1 ? 5200 : 4600); };
+  function again() {   // the ride starts over: the line fades and comes in with the chip at the first stop
+    const id = ++anim; line.animate([{ opacity: 1 }, { opacity: 0, offset: .45 }, { opacity: 0, offset: .5 }, { opacity: 1 }], { duration: 900, easing: "ease-in-out" });
+    setTimeout(() => { if (id !== anim) return; x = at(0); draw(); open(0); wait(); }, 430);
   }
-  let imgAsk = 0;
-  function setStep(k) {
-    // which stop is open; whether a stop is passed follows the tram itself (see draw)
-    steps.forEach((r, n) => { r.classList.toggle("cur", n === k); r.classList.remove("leaving"); });
-    const t = T[lang] || T.en; document.getElementById("rshot").textContent = t[shots[k]] || "";
+  function go(k) {
+    const id = ++anim, from = x, to = at(k), t0 = performance.now(), far = Math.abs(to - from), ms = Math.min(1500, 700 + far * 12); clearTimeout(timer); open(k);
+    if (reduce || far < .1) { x = to; draw(); return wait(); }
+    requestAnimationFrame(function f(now) {
+      if (id !== anim) return; const u = Math.min(1, Math.max(0, now - t0) / ms); x = from + (to - from) * (u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2); draw(); u < 1 ? requestAnimationFrame(f) : wait();
+    });
+  }
+  stops.forEach((s, n) => s.onclick = () => go(n)); draw();
+  new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; seen ? wait() : clearTimeout(timer); }, { threshold: .2 }).observe(line.parentNode);   // nobody looks: it stands
+  setTimeout(() => open(i), 300);
+  const before = window.railPlace; window.railPlace = () => { if (before) before(); open(i); };   // another language, country or theme
+}
+const HOWSHOTS = ["s0shot", "s1shot", "s2shot", "sPinShot", "s3shot", "s4shot", "s5shot", "s6shot"]; let imgAsk = 0;
+rideLine((k) => {
+    const t = T[lang] || T.en; document.getElementById("rshot").textContent = t[HOWSHOTS[k]] || "";
     // The real screen from the simulator (Tools/video/shots.sh → site-draft/shots-to-site.sh),
     // in the page's language and theme; the caption stays where a set is not taken yet.
     const im = document.getElementById("rimg"), name = ["live-city-2", "search-typing", "search-options", "pin-routes", "trip-walk", "la-full", "la-move", "tt-hours"][k];
     const th = typeof siteDark === "function" && siteDark() ? "dark" : "light", set = (["et", "en", "ru"].includes(lang) ? lang : "en") + "-" + th;
     const hc = howC(), hl = lang === "ru" || (hc && HOME[hc].includes(lang)) ? lang : "en";   // the country's own pictures: in its language, English or Russian
     im.onload = () => { im.hidden = false; }; im.onerror = () => { im.hidden = true; };
-    im.alt = t[shots[k]] || "";
+    im.alt = t[HOWSHOTS[k]] || "";
     const rla = document.getElementById("rla");
     if (k === 5 || k === 6) { imgAsk++; im.hidden = true; im.removeAttribute("src"); drawPocket(rla, k - 1); }   // the pin step (3) came in before them (29.11)
     else { rla.hidden = true; im.hidden = true; const own = `media/s/${set}/${name}.jpg`, id = ++imgAsk; if (!hc) im.src = own;
       else packed("how-" + hc, `${hl}-${name}--${th}`).catch(() => hl === "en" ? own : packed("how-" + hc, `en-${name}--${th}`).catch(() => own)).then((u) => { if (id === imgAsk) im.src = u; }); }
-  }
-  function hold(k, ms) { const id = ++anim, t0 = performance.now(); (function f(now) { if (id !== anim) return; y = dotY(k); draw(); if (now - t0 < ms) requestAnimationFrame(f); })(t0); }
-  function goTo(k, wrap) {
-    clearTimeout(timer);
-    if (reduce) { setStep(k); i = k; y = dotY(k); draw(); return; }
-    // Only the show starting over (last moment → first) fades and comes in again; a moment
-    // tapped above the tram is ridden to, up the line, like any other (29.11).
-    if (wrap) {
-      win.animate([{ opacity: 1 }, { opacity: 0, offset: .45 }, { opacity: 0, transform: "translateY(24px)", offset: .5 }, { opacity: 1, transform: "none" }], { duration: 900, easing: "ease-in-out" });
-      setTimeout(() => { setStep(k); i = k; hold(k, 700); }, 420); schedule(); return;
-    }
-    setStep(k);   // the text folds and opens while it rides, not after: one smooth move
-    const id = ++anim, from = y, to0 = dotY(k), t0 = performance.now(), dur = Math.min(1600, 500 + Math.abs(to0 - from) * 6);
-    const ease = (u) => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
-    (function f(now) {
-      if (id !== anim) return;
-      const u = Math.min(1, (now - t0) / dur), to = dotY(k);   // where the stop is now
-      y = from + (to - from) * ease(u); draw();
-      if (u < 1) return requestAnimationFrame(f);
-      i = k; hold(k, 200); schedule();
-    })(t0);
-  }
-  function schedule() { clearTimeout(timer); if (!reduce) timer = setTimeout(() => goTo(i === steps.length - 1 ? 0 : i + 1, i === steps.length - 1), i === steps.length - 1 ? 5200 : 4600); }
-  steps.forEach((r, n) => r.addEventListener("click", () => goTo(n)));
-  window.addEventListener("resize", () => { y = dotY(i); draw(); });
-  setTimeout(() => { setStep(0); hold(0, 700); schedule(); }, 300);
-  window.railPlace = () => { setStep(i); hold(i, 700); };
-})();
+});
 
 /* ---------- 1.1 draft: the map plays on one clock. Towns pop in here and there, each line is
    drawn as its towns come up, its stations drop in as the line reaches them; then a real zoom
