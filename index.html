@@ -649,6 +649,7 @@ footer .legal a:hover{color:#fff}
 .statm img{mix-blend-mode:lighten;transition:opacity .25s}
 .statm.dim img{opacity:.38}
 .statm.eu canvas{mix-blend-mode:lighten}
+.statm.eu.kind img{opacity:.3;filter:grayscale(1)}
 .statm.eu .stt{left:0!important;top:34%!important;width:230px}
 .statm canvas{pointer-events:none}
 .stt{position:absolute;z-index:3;pointer-events:none;background:rgba(31,31,35,.94);border-radius:20px;padding:14px 16px;width:290px;opacity:0;transition:opacity .15s}
@@ -2134,7 +2135,7 @@ function statRender() {
   $("stH").textContent = X.h; $("stP").textContent = stTouch ? X.pt : X.p; $("stD").textContent = X.date; $("stKh").textContent = X.kinds; $("stOh").textContent = X.ops;
   const row = (c, ic, v, l) => `<div style="--c:${c}"><i>${ic}</i><div><b>${nf(v, lang)}</b><span class="n">${l}</span></div></div>`;
   $("stN").innerHTML = row("#fd6a2b", S("hophio.route.svg"), n[1], X.n[1]) + row("#2f7bff", S("bus.fill"), n[0], X.n[0]) + row("#a77bff", WHEEL, n[2], X.n[2]) + row("#3fcb98", S("map.fill"), n[3], all ? X.n[4] : X.n[3]);
-  $("stK").innerHTML = SKIND.map((k, i) => n[4][i] ? `<button class="stp" type="button" data-k="${i}" aria-pressed="false"${all ? " disabled" : ""} style="--c:${SCOL[i]}"><em>${X[k] || E.m[k][0]}</em><u>${nf(n[4][i], lang)}</u></button>` : "").join("");
+  $("stK").innerHTML = SKIND.map((k, i) => n[4][i] ? `<button class="stp" type="button" data-k="${i}" aria-pressed="false" style="--c:${SCOL[i]}"><em>${X[k] || E.m[k][0]}</em><u>${nf(n[4][i], lang)}</u></button>` : "").join("");
   document.querySelectorAll("#stK .stp").forEach((b) => stWire(b, { k: +b.dataset.k }));
   $("stOw").hidden = all; if (all) $("stO").innerHTML = "";
   stCC = all ? "eu" : country; $("stM").classList.toggle("eu", all); stPin = null; stFil = null; stKey = ""; stTip(null);
@@ -2167,10 +2168,13 @@ function stFit() {
 async function stShow(f) {
   const key = f ? [f.c, f.k, f.o, f.s].join() : "-"; if (key === stKey) return; stKey = key;
   const d = await SD[stCC], cv = $("stC"), x = cv.getContext("2d"); if (!d || key !== stKey) return;
-  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height); $("stM").classList.toggle("dim", !!f && (stCC !== "eu" || !!f.c)); if (!f) return;
+  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height); $("stM").classList.toggle("dim", !!f); $("stM").classList.toggle("kind", stCC === "eu" && !!f && f.k !== undefined); if (!f) return;
   const K = cv._k || 1;
   if (stCC === "eu") {                                      // one country lit, the rest dimmed
-    if (!f.c) return;
+    if (!f.c) {                                             // one kind of transport over all the countries: a picture of its lines
+      const im = new Image(); im.src = `media/stat/eu-${f.k}.webp`; await im.decode().catch(() => 0);
+      if (key === stKey && im.naturalWidth) x.drawImage(im, 0, 0, cv.width, cv.height); return;
+    }
     const ch = String.fromCharCode(97 + d.cc.indexOf(f.c)); x.setTransform(K, 0, 0, K, 0, 0); x.fillStyle = "#fff";
     d.grid.forEach((r, j) => { for (let i = r.indexOf(ch); i >= 0; i = r.indexOf(ch, i + 1)) x.fillRect(i * d.g - .3, j * d.g - .3, d.g + .6, d.g + .6); });
     x.globalCompositeOperation = "source-in"; x.drawImage($("stI"), 0, 0, d.w, d.h); x.globalCompositeOperation = "source-over"; return;
@@ -2191,6 +2195,7 @@ async function stAt(e, tap) {
   if ((stPin || stFil) && !tap) return;
   const d = await SD[stCC]; if (!d) return; const b = $("stC").getBoundingClientRect(), m = $("stM").getBoundingClientRect(), k = b.width / d.w, x = (e.clientX - b.left) / k, y = (e.clientY - b.top) / k, tx = e.clientX - m.left, ty = e.clientY - m.top, X = STX[lang] || STX.en;
   if (stCC === "eu") {
+    if (tap && stFil) { stFil = null; document.querySelectorAll("#stK .stp").forEach((q) => q.setAttribute("aria-pressed", "false")); }
     let best = null, bd = 1e9; const gx = Math.floor(x / d.g), gy = Math.floor(y / d.g);
     for (let j = gy - 6; j <= gy + 6; j++) for (let i = gx - 6; i <= gx + 6; i++) { const ch = (d.grid[j] || "")[i]; if (!ch || ch === ".") continue; const q = (i - gx) ** 2 + (j - gy) ** 2; if (q < bd) { bd = q; best = ch; } }
     if (!best) { stTip(null); stPin = null; return stShow(null); }
