@@ -1,6 +1,6 @@
 {
   "files" : {
-    "feeds.json" : "eace5e4551cad87de14f57059f14ec75b28d993c4e39d5f20cb66640ac7fe549",
+    "feeds.json" : "cd6872c4c3e19578cadb9cdc0dbd1d1f2978f32c9a8c3073e412848f960526bb",
     "flags.json" : "9931a2e8927366795f8fdc0a645d489e0626ae8103b4bee03ed2b1530860ca46",
     "links.json" : "cd50393f9cd9358957a4e967fae18f3ae3e5edd99de701b88d3d5f19140c0d52",
     "notices.json" : "15a407d92c7fcc7dc2460f51e56587f376c011afba7330f267a57ca3da3c2e28",
@@ -8,6 +8,6 @@
     "texts.json" : "fa2c94c5be3e1582d575bc48a6b9230199b7f3af2a49a5e7300c0d545e2c2493"
   },
   "formatVersion" : 1,
-  "publishedAt" : "2027-01-02T15:29:47Z",
-  "serial" : 29
+  "publishedAt" : "2027-01-02T15:59:15Z",
+  "serial" : 30
 }
