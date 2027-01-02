@@ -188,6 +188,8 @@ body.tapped .tapme,.stage.big .tapme{opacity:0}
 .bye{margin-top:150px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .bye h3{font-size:clamp(34px,4.6vw,64px);letter-spacing:-.045em;line-height:1.02;margin-top:56px;color:#fff;max-width:16ch}
 .bye p{color:#8d8d92;font-size:20px;margin-top:14px}
+.sharebtn{margin-top:36px;background:#f5f5f7;color:#000}
+.sharebtn .sym{width:1.15em;height:1.15em;margin-top:-.16em}
 .ridecap{display:inline-flex;align-items:center;gap:14px;height:96px;padding:0 38px 0 24px;border-radius:48px;background:var(--tram);color:#fff;
   font-weight:800;font-size:52px;letter-spacing:-.02em;transform:rotate(-7deg)}
 .ridecap .face{width:50px;height:50px;transition:transform .14s ease-out}
@@ -935,7 +937,7 @@ nav::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix
     <h2 class="sec-h rv" data-t="appsHead"></h2>
     <p class="sec-p rv" data-t="appsText"></p>
     <div class="apps" id="appList"></div>
-    <div class="bye rv"><span class="ridecap" id="ridecap"></span><h3 data-t="bye"></h3><p data-t="byeS"></p></div>
+    <div class="bye rv"><span class="ridecap" id="ridecap"></span><h3 data-t="bye"></h3><p data-t="byeS"></p><button class="btn sharebtn" id="shareBtn" type="button" aria-live="polite"></button></div>
   </div>
 </section>
 <footer><div class="wrap"><span data-t="foot"></span><div class="legal" id="legal"></div><span>© <span id="year"></span> HOPHIO</span><span class="data" data-t="data"></span></div></footer>
@@ -2265,6 +2267,17 @@ document.addEventListener("click", (e) => {
   const path = STORE_TAPS[a.id] || "appstore-other-" + (app || "app").toLowerCase();
   window.goatcounter.count({ path, title: app ? "App Store: " + app : "App Store: HOPHIO", event: true });
 });
+/* Share the site: the system window where there is one, else the link is copied. */
+const SHARE_SITE = {"en": ["Share HOPHIO", "Link copied"], "et": ["Jaga HOPHIOt", "Link kopeeritud"], "ru": ["Поделиться HOPHIO", "Ссылка скопирована"], "fi": ["Jaa HOPHIO", "Linkki kopioitu"], "sv": ["Dela HOPHIO", "Länken är kopierad"], "nb": ["Del HOPHIO", "Lenken er kopiert"], "da": ["Del HOPHIO", "Linket er kopieret"], "de": ["HOPHIO teilen", "Link kopiert"], "nl": ["Deel HOPHIO", "Link gekopieerd"], "fr": ["Partager HOPHIO", "Lien copié"], "es": ["Compartir HOPHIO", "Enlace copiado"], "it": ["Condividi HOPHIO", "Link copiato"], "pt": ["Partilhar HOPHIO", "Ligação copiada"], "pl": ["Udostępnij HOPHIO", "Link skopiowany"], "cs": ["Sdílet HOPHIO", "Odkaz zkopírován"]};
+let shareT = 0;
+function shareWords(done) { $("shareBtn").innerHTML = (done ? "" : S("square.and.arrow.up")) + `<span>${(SHARE_SITE[lang] || SHARE_SITE.en)[done ? 1 : 0]}</span>`; }
+$("shareBtn").addEventListener("click", async () => {
+  const url = "https://hophioapp.github.io/";
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "share-site", title: "Share HOPHIO", event: true });
+  if (navigator.share) { try { await navigator.share({ title: "HOPHIO", url }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(url); } catch (e) { return; }
+  shareWords(true); clearTimeout(shareT); shareT = setTimeout(() => shareWords(false), 2200);
+});
 let logoTaps = [];
 
 async function ownerScreen() {
@@ -2290,6 +2303,7 @@ document.addEventListener("click", (e) => {
   if (logoTaps.length >= 6) { logoTaps = []; e.preventDefault(); ownerScreen(); }
 });
 function render() {
+  shareWords(false);
   { const g = $("navGet"); g.innerHTML = APPLE + "<span>App Store</span>"; g.setAttribute("aria-label", (T[lang] || T.en).storeCta || "App Store"); }
   ["storeBtn", "storeBtn2"].forEach((id) => { const b = document.getElementById(id); if (b) b.innerHTML = APPLE + `<span class="long">${(T[lang] || T.en).storeCta || "App Store"}</span><span class="short">App Store</span>`; });
   setTimeout(() => window.railPlace && window.railPlace(), 60);   // 1.1 draft: texts changed size
