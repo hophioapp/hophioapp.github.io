@@ -2171,6 +2171,15 @@ setInterval(() => { const c = $("ridecap"); if (!c || reduce) return; c.classLis
    logo six times quickly. */
 const GC = "hophio";
 if (GC) { const sc = document.createElement("script"); sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC}.goatcounter.com/count`; document.head.appendChild(sc); }
+/* Taps on the App Store buttons, as GoatCounter events: which button, nothing about the person. */
+const STORE_TAPS = { navGet: "appstore-menu", storeBtn: "appstore-top", storeBtn2: "appstore-bottom" };
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a[href^="https://apps.apple.com/"]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  const app = (a.querySelector("h4") || {}).textContent;
+  const path = STORE_TAPS[a.id] || "appstore-other-" + (app || "app").toLowerCase();
+  window.goatcounter.count({ path, title: app ? "App Store: " + app : "App Store: HOPHIO", event: true });
+});
 let logoTaps = [];
 async function ownerScreen() {
   let box = $("owner");
