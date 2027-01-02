@@ -265,6 +265,45 @@ body.bigphone{overflow:hidden}
 .zoom,.zoom>*{white-space:nowrap}
 .vis.big:hover .zoom,.vis.big.pulse .zoom{font-size:27px}
 .aa{position:absolute;right:22px;bottom:18px;color:var(--stone);display:flex;align-items:baseline;gap:4px;font-weight:700}
+/* Let them see you coming: the message, its card, and the app's map behind it (2.01.2027) */
+/* the chat as in Messages: white or black behind, grey for the friend, blue for you, the tail on the last one of a side */
+.vis.ride{--chat:#fff;--got:#e9e9eb;--sent:#007aff;padding:0;display:block;background:var(--chat)}
+.vis.ride::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--line);pointer-events:none}
+.vis.ride .msg{position:absolute;left:22px;right:22px;top:50%;margin-top:calc(var(--mh,260px)/-2);display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.22,.9,.28,1),opacity .4s;font-family:-apple-system,'SF Pro Text',system-ui,sans-serif}
+.vis.ride .bub{position:relative;max-width:86%;padding:8px 14px 9px;border-radius:19px;font-size:17px;line-height:21px;letter-spacing:-.2px;transform-origin:0 100%}
+.vis.ride .got{align-self:flex-start;background:var(--got);color:var(--ink)}
+.vis.ride .sent{align-self:flex-end;background:var(--sent);color:#fff;transform-origin:100% 100%;margin-top:10px}
+.vis.ride .tail::before{content:"";position:absolute;bottom:0;right:-7px;width:17px;height:21px;background:inherit;clip-path:path("M10 0C10 10 11.3 16.6 17 20.4C12.6 21.6 7.6 20.4 4 16.6L0 12V0Z");transition:opacity .2s}
+.vis.ride .got.tail::before{right:auto;left:-7px;transform:scaleX(-1)}
+.vis.ride .lnk{align-self:flex-end;position:relative;width:236px;margin-top:3px;background:var(--got);border-radius:19px;color:var(--ink);transform-origin:100% 100%}
+.vis.ride .lnk img{display:block;width:100%;aspect-ratio:800/420;border-radius:19px 19px 0 0}
+.vis.ride .lnk span{display:block;padding:7px 14px 9px;font-weight:600;font-size:13px;line-height:16px}
+.vis.ride .lnk small{display:block;font-weight:400;font-size:12px;line-height:15px;color:var(--stone)}
+/* they write: three dots, with the two small circles under the corner */
+.vis.ride .dots{position:absolute;left:0;top:0;height:38px;width:62px;border-radius:19px;background:var(--got);display:flex;gap:5px;align-items:center;justify-content:center;transform-origin:0 100%}
+.vis.ride .dots::before,.vis.ride .dots::after{content:"";position:absolute;border-radius:50%;background:inherit}
+.vis.ride .dots::before{width:12px;height:12px;left:-1px;bottom:-1px}.vis.ride .dots::after{width:6px;height:6px;left:-7px;bottom:-5px}
+.vis.ride .dots i{width:8px;height:8px;border-radius:50%;background:var(--stone);animation:rideDot 1.2s infinite both}.vis.ride .dots i:nth-child(2){animation-delay:.2s}.vis.ride .dots i:nth-child(3){animation-delay:.4s}
+@keyframes rideDot{0%,60%,100%{opacity:.35}30%{opacity:.95}}
+.vis.ride .pop{opacity:0;transform:scale(.55);transition:opacity .12s}
+.vis.ride .pop.on{opacity:1;transform:none;transition:opacity .16s,transform .48s cubic-bezier(.25,1.35,.45,1)}
+.vis.ride .sent.pop,.vis.ride .lnk.pop{transform:translateY(34px) scale(.9)}.vis.ride .sent.pop.on,.vis.ride .lnk.pop.on{transform:none}
+.vis.ride .sent.more::before{opacity:0}
+.vis.ride.press .lnk.pop.on{transform:scale(.95);transition:transform .2s}
+/* the card opens into the map */
+.vis.ride .rmap{position:absolute;inset:0;opacity:0;clip-path:inset(var(--ct,40%) var(--cr,6%) var(--cb,20%) var(--cl,40%) round 19px);overflow:hidden;transition:opacity .3s,clip-path 0s .3s}
+.vis.ride.map .rmap{opacity:1;clip-path:inset(0 0 0 0 round 30px);transition:opacity .18s,clip-path .65s cubic-bezier(.3,.85,.25,1)}
+.vis.ride.map .msg{opacity:0}
+.vis.ride .rmap img{object-position:100% 50%}
+.vis.ride svg{position:absolute;inset:0;width:100%;height:100%}
+.vis.ride svg .lbl{font:600 15px -apple-system,'SF Pro Text',system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+/* five cards under «Why HOPHIO» now: three and two, no hole */
+@media (min-width:901px){.whys{grid-template-columns:repeat(6,1fr)!important}.why:not(.wide){grid-column:span 2}.why:nth-child(n+5){grid-column:span 3}}
+@media (min-width:561px) and (max-width:900px){.why:last-child{grid-column:1/-1}}
+@media (max-width:900px){.vis.ride{height:300px!important}}
+:root[data-theme="dark"] .vis.ride{--chat:#000;--got:#26252a;--sent:#0a84ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .vis.ride{--chat:#000;--got:#26252a;--sent:#0a84ff}}
+@media (prefers-reduced-motion:reduce){.vis.ride *{transition:none!important;animation:none!important}}
 /* private */
 .vault{position:relative;flex:none;aspect-ratio:1;width:150px;height:150px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
 .vault .lk{color:var(--ink);overflow:visible;margin-top:8px}
@@ -1959,6 +1998,50 @@ function mapMotion(allStops) {
   })(last);
 }
 
+/* ---------- «Let them see you coming»: a message comes, a tap on its card, the tram drives to the stop ---------- */
+const SHARE = {"en": ["Share your ride.", "Send a message, and they see your tram or bus on the map in HOPHIO. Your own location is never sent.", "What time will you be there?", "On my way, there at 18:40"], "ru": ["Поделитесь поездкой.", "Отправьте сообщение, и близкие увидят в HOPHIO ваш трамвай или автобус на карте. Ваше местоположение никуда не уходит.", "Когда будешь?", "Еду, буду в 18:40"], "et": ["Jaga oma sõitu.", "Saada sõnum ja lähedased näevad HOPHIOs sinu trammi või bussi kaardil. Sinu enda asukohta ei saadeta.", "Millal kohal oled?", "Olen teel, kohal kell 18:40"], "fi": ["Jaa matkasi.", "Lähetä viesti, ja läheisesi näkevät HOPHIOssa raitiovaunusi tai bussisi kartalla. Omaa sijaintiasi ei lähetetä.", "Milloin olet perillä?", "Matkalla, perillä 18:40"], "sv": ["Dela din resa.", "Skicka ett meddelande, så ser de din spårvagn eller buss på kartan i HOPHIO. Din egen plats skickas aldrig.", "När är du framme?", "På väg, framme 18:40"], "nb": ["Del reisen din.", "Send en melding, så ser de trikken eller bussen din på kartet i HOPHIO. Din egen posisjon sendes aldri.", "Når er du fremme?", "På vei, fremme 18:40"], "da": ["Del din rejse.", "Send en besked, så ser de din sporvogn eller bus på kortet i HOPHIO. Din egen placering sendes aldrig.", "Hvornår er du fremme?", "På vej, der kl. 18:40"], "de": ["Teile deine Fahrt.", "Schick eine Nachricht, und deine Liebsten sehen deine Tram oder deinen Bus in HOPHIO auf der Karte. Dein eigener Standort wird nie gesendet.", "Wann bist du da?", "Unterwegs, da um 18:40"], "nl": ["Deel je rit.", "Stuur een bericht en ze zien je tram of bus op de kaart in HOPHIO. Je eigen locatie wordt nooit verstuurd.", "Hoe laat ben je er?", "Onderweg, er om 18:40"], "fr": ["Partagez votre trajet.", "Envoyez un message : vos proches voient votre tram ou votre bus sur la carte dans HOPHIO. Votre position n’est jamais envoyée.", "Tu arrives quand ?", "En route, là à 18:40"], "es": ["Comparte tu viaje.", "Envía un mensaje y verán tu tranvía o autobús en el mapa de HOPHIO. Tu ubicación nunca se envía.", "¿Cuándo llegas?", "En camino, allí 18:40"], "it": ["Condividi il tuo viaggio.", "Invia un messaggio e vedranno il tuo tram o autobus sulla mappa in HOPHIO. La tua posizione non viene mai inviata.", "Quando arrivi?", "In viaggio, arrivo 18:40"], "pt": ["Partilhe a sua viagem.", "Envie uma mensagem e verão o seu elétrico ou autocarro no mapa do HOPHIO. A sua localização nunca é enviada.", "Quando chegas?", "A caminho, lá às 18:40"], "pl": ["Udostępnij swój przejazd.", "Wyślij wiadomość, a bliscy zobaczą twój tramwaj lub autobus na mapie w HOPHIO. Twoja lokalizacja nie jest wysyłana.", "Kiedy będziesz?", "W drodze, tam o 18:40"], "cs": ["Sdílejte svou jízdu.", "Pošlete zprávu a blízcí uvidí vaši tramvaj nebo autobus na mapě v HOPHIO. Vaše poloha se nikam neposílá.", "Kdy dorazíš?", "Na cestě, tam v 18:40"]};
+const rideVisual = () => `<div class="vis ride" id="rideVis"><div class="msg"><div class="bub got tail pop">${SHARE[lang][2]}</div><div class="dots pop"><i></i><i></i><i></i></div><div class="bub sent tail pop">${SHARE[lang][3]}</div><div class="lnk tail pop"><img src="media/share/card.webp" alt=""><span>On my way<small>hophioapp.github.io</small></span></div></div><div class="rmap"><img class="mapimg light" src="media/share/map-light-2.webp" alt=""><img class="mapimg dark" src="media/share/map-dark-2.webp" alt=""><svg viewBox="0 0 500 362" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><path id="rideP" d="M-59.3 349.5 L-53.2 344.5 L-46.9 339.6 L-40.5 334.8 L-34.0 330.2 L-27.4 325.7 L-20.7 321.2 L-14.1 316.8 L-7.4 312.3 L-0.7 307.9 L5.9 303.5 L12.6 299.1 L19.3 294.7 L26.0 290.3 L32.6 285.9 L39.3 281.5 L46.0 277.1 L52.7 272.7 L59.4 268.4 L66.1 264.0 L72.9 259.7 L79.6 255.3 L86.3 251.0 L93.0 246.6 L99.7 242.3 L106.4 238.0 L113.2 233.6 L119.9 229.3 L126.6 224.9 L133.3 220.6 L140.0 216.2 L146.7 211.8 L153.4 207.4 L160.0 202.9 L166.6 198.4 L173.2 193.9 L179.8 189.3 L186.3 184.8 L192.9 180.2 L199.5 175.7 L206.1 171.2 L212.8 166.8 L219.5 162.5 L226.3 158.2 L233.1 154.1 L240.0 150.0 L246.9 146.2 L254.0 142.7 L261.2 139.6 L268.6 137.0 L276.2 134.8 L283.9 133.2 L291.7 131.9 L299.6 130.9 L307.6 130.0 L315.5 129.3 L323.5 128.7 L331.5 128.0 L339.4 127.4 L347.4 126.8 L355.4 126.2 L363.4 125.6 L371.3 125.0 L379.3 124.4 L387.3 124.0 L395.3 123.6 L403.3 123.4 L411.3 123.2 L419.3 123.2 L427.2 123.2 L435.2 123.3 L443.2 123.4 L451.2 123.4 L459.2 123.4 L467.2 123.4 L475.2 123.3 L483.2 123.4 L491.2 123.5 L499.2 123.7 L507.1 123.9 L515.1 124.3 L523.0 124.8 L530.9 125.4 L538.5 126.5 L545.9 128.2 L552.8 130.6 L559.0 134.1 L559.3 260.8 L558.8 268.8 L558.4 276.8 L558.1 284.7 L557.9 292.7 L557.8 300.7 L557.7 308.7 L557.7 316.7 L557.8 324.7 L557.9 332.7 L558.1 340.7 L558.5 348.6 L559.1 356.5" fill="none" stroke="var(--tram)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="136.7" cy="218.4" r="6.5" fill="var(--paper)" stroke="var(--tram)" stroke-width="3"/><circle cx="455.2" cy="123.4" r="6.5" fill="var(--paper)" stroke="var(--tram)" stroke-width="3"/><text class="lbl" x="172.7" y="257.4" text-anchor="middle">Viru</text><text class="lbl" x="445.2" y="157.4" text-anchor="middle">Hobujaama</text><g class="rv0" id="rideV"><rect x="-33.0" y="-15.0" width="66.0" height="30" rx="15.0" fill="var(--tram)" stroke="#fff" stroke-width="2.4"/><path id="rideA" d="M0 -6.5L5.07 5.59L0 2.93L-5.07 5.59Z" fill="#fff"/><text x="-3.0" y="6.5" font-family="-apple-system,'SF Pro Text',system-ui,sans-serif" font-weight="700" font-size="18.0" fill="#fff">T4</text></g></svg></div></div>`;
+let rideRun = 0;
+function rideFilm() {
+  const run = ++rideRun, box = $("rideVis"); if (!box) return;
+  const p = $("rideP"), v = $("rideV"), ar = $("rideA"), L = p.getTotalLength(), ax = -13.52;
+  const at = (x, y) => { let b = [0, 1e9]; for (let s = 0; s <= L; s += 1) { const q = p.getPointAtLength(s), d = Math.hypot(q.x - x, q.y - y); if (d < b[1]) b = [s, d]; } return b[0]; };
+  const s1 = at(136.7, 218.4), s2 = at(455.2, 123.4), s0 = Math.max(0, s1 - 150);
+  const ease = (t) => t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2, part = (t, a, b) => ease(Math.max(0, Math.min(1, (t - a) / (b - a))));
+  const put = (s) => {
+    const q = p.getPointAtLength(s), a = p.getPointAtLength(Math.max(0, s - 6)), b = p.getPointAtLength(Math.min(L, s + 6));
+    v.setAttribute("transform", `translate(${q.x.toFixed(2)} ${q.y.toFixed(2)})`);
+    ar.setAttribute("transform", `translate(${ax} 0) rotate(${(Math.atan2(b.x - a.x, a.y - b.y) * 180 / Math.PI).toFixed(1)})`);
+  };
+  put(s0);
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) { put((s1 + s2) / 2); box.classList.add("map"); return; }
+  // ms: they write 500, the question 2000, «On my way» 3500, its card 4500, the tap 6700, the map 6950, the tram 7500–9500 to Viru, 10300–14100 to Hobujaama, again at 16600
+  const m = box.querySelector(".msg"), [ask, dots, say, card] = [".got", ".dots", ".sent", ".lnk"].map((c) => box.querySelector(c));
+  const fit = () => box.style.setProperty("--mh", m.offsetHeight + "px");
+  const end = (e) => e.offsetTop + e.offsetHeight;
+  let t = 0, last = performance.now(), seen = false, stage = "";
+  function show(t) {
+    const now = t < 500 ? 0 : t < 2000 ? 1 : t < 3500 ? 2 : t < 4500 ? 3 : t < 6700 ? 4 : t < 6950 ? 5 : 6, key = now + "|" + box.clientWidth + "|" + m.offsetHeight;
+    if (key === stage) return; stage = key; fit();
+    dots.classList.toggle("on", now === 1); ask.classList.toggle("on", now > 1); say.classList.toggle("on", now > 2); card.classList.toggle("on", now > 3);
+    say.classList.toggle("more", now > 3); box.classList.toggle("press", now === 5); box.classList.toggle("map", now === 6);
+    m.style.transform = `translateY(${(m.offsetHeight - end(now > 3 ? card : now > 2 ? say : ask)) / 2}px)`;
+    const W = box.clientWidth, H = box.clientHeight, x = m.offsetLeft + card.offsetLeft, y = m.offsetTop + card.offsetTop;
+    for (const [k, n] of [["--ct", y], ["--cl", x], ["--cr", W - x - card.offsetWidth], ["--cb", H - y - card.offsetHeight]]) box.style.setProperty(k, n + "px");
+  }
+  show(0);
+  (function tick(now) {
+    if (run !== rideRun || !box.isConnected) return;
+    const r = box.getBoundingClientRect(), on = r.bottom > 60 && r.top < innerHeight - 60;
+    if (on && !seen) { seen = true; t = 0; }
+    if (on) t += Math.min(100, now - last); last = now;
+    if (t > 16600) t = 0;
+    show(t);
+    if (t >= 6700) put(t < 10300 ? s0 + (s1 - s0) * part(t, 7500, 9500) : s1 + (s2 - s1) * part(t, 10300, 14100));
+    requestAnimationFrame(tick);
+  })(last);
+}
+
 /* ---------- the rows' pictures ---------- */
 function hopWidget(h) {
   const n = `<span class="n" style="background:${h.c};color:${h.ci}">${h.n.length > 3 ? S(MODE[h.k].sym) : h.n}</span>`;
@@ -2146,7 +2229,7 @@ function render() {
   cityMap();
   const WHY = [["dot.radiowaves.left.and.right", "var(--bus)", "var(--busInk)"], ["bell.fill", "var(--tram)", "#fff"], ["lock.iphone", "var(--ink)", "var(--paper)"], ["wifi.slash", "var(--trolley)", "#fff"], ["bell.fill", "var(--county)", "#fff"], ["hophio.calendar", "#ff3b30", "#fff"], ["square.and.arrow.up", "var(--bus)", "var(--busInk)"], ["apps.iphone", "var(--trolley)", "#fff"], ["wheelchair.svg", "#0a84ff", "#fff"], ["location.fill", "var(--tram)", "#fff"]];
   // Six that the page says nowhere else (exit alert, Lock Screen and widget have their own places).
-  const KEEP = [9, 0, 3, 4, 5, 6, 8];
+  const KEEP = [9, 0, 3, 4, 5, 8];   // 6, «On my way», has its own row now
   t.whys[9] = [t.oopsWhyH, t.oopsP];   // "Lost your way?", moved here from under "How it works" (29.11); on hover its arrow turns into the app's route icon
   if (!["all", "ee", "fi", "se", "no"].includes(country)) WHY[0][0] = "clock.fill";   // by the timetable, not live
   $("whys").innerHTML = KEEP.map((i) => [t.whys[i], i]).map(([[h, p], i]) => `<div class="why rv${i === 9 ? " wide" : ""}"><div class="ic" style="--c:${WHY[i][1]};--ci:${WHY[i][2]}">${WHY[i][0] === "hophio.calendar" ? `<span class="calg">${S("hophio.calendar")}${S("hophio.calendar.open")}</span>` : i === 9 ? `<span class="calg">${S("location.fill")}${S("hophio.route.svg")}</span>` : S(WHY[i][0])}</div><h4>${h}</h4><p>${p}</p></div>`).join("");
@@ -2156,7 +2239,8 @@ function render() {
   $("nexts").innerHTML = t.nexts.map(([sy, h, p]) => `<div class="nx rv"><span class="ic">${S(sy)}</span><div><h4>${h}</h4><p>${p}</p></div></div>`).join("");
   $("plans").innerHTML = t.plans.map(([n, pr, per, items], i) => `<div class="plan rv${i ? " plus" : ""}"><div class="nm">${i ? `<img src="media/apps/hophio.png" alt="" width="30" height="30" style="border-radius:8px">` : ""}${n}</div>
       <div class="pr">${pr}${per ? `<small>${per}</small>` : ""}</div><ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul></div>`).join("");
-  $("rows").innerHTML = t.rows.map(([h, p], i) => `<div class="row rv"><div><h3>${h}</h3><p>${p}</p></div>${rowVisual(i)}</div>`).join("");
+  $("rows").innerHTML = t.rows.map(([h, p], i) => `<div class="row rv"><div><h3>${h}</h3><p>${p}</p></div>${rowVisual(i)}</div>` + (i === 1 ? `<div class="row rv"><div><h3>${SHARE[lang][0]}</h3><p>${SHARE[lang][1]}</p></div>${rideVisual()}</div>` : "")).join("");
+  rideFilm();
   setTimeout(() => { laI = Math.max(0, laI - 1); laStep(); }, 0);
   renderApps(t);
   observeReveal();
