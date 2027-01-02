@@ -1007,8 +1007,8 @@
   {
    "id": "ferry-tallinn-helsinki",
    "url": "https://github.com/hophioapp/hophio-data/releases/download/latest/ferry-tallinn-helsinki.zip",
-   "publisher": "Tallink (booking timetables)",
-   "attribution": "Ferries Tallinn – Helsinki: Tallink, Viking Line and Eckerö Line timetables",
+   "publisher": "Tallink, Viking Line, Eckerö Line",
+   "attribution": "Ferries Tallinn – Helsinki: Tallink and Viking Line, CC BY 4.0 (creativecommons.org/licenses/by/4.0), changed by HOPHIO; Eckerö Line timetable",
    "maxAgeDays": 2,
    "approximateMegabytes": 0.1,
    "country": "EE",
